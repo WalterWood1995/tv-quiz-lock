@@ -4138,5 +4138,185 @@
   "hint": "Im britischen Englisch ist ein „jumper“ ein Kleidungsstück.",
   "explanation": "„wear“ heißt „tragen“ und „jumper“ ist im britischen Englisch ein Pullover.",
   "more": "Die Amerikaner sagen „sweater“ statt „jumper“. Viele Wörter sind in Großbritannien und den USA verschieden!"
+ },
+ {
+  "id": "de-englisch-231",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Schulter“ auf Englisch?",
+  "options": [
+   "elbow",
+   "shoulder",
+   "finger",
+   "stomach"
+  ],
+  "answer": "B",
+  "hint": "Das Wort fängt wie „shine“ mit „sh“ an.",
+  "explanation": "Schulter = shoulder.",
+  "more": "Die Schulter hängt direkt an Arm und Hals. Mit „Shoulder to shoulder“ meinen Engländer, dass Menschen eng zusammenstehen und sich unterstützen."
+ },
+ {
+  "id": "de-englisch-232",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „purple“?",
+  "options": [
+   "orange",
+   "braun",
+   "rosa",
+   "lila"
+  ],
+  "answer": "D",
+  "hint": "Mischt man Rot und Blau, entsteht diese Farbe.",
+  "explanation": "purple = lila.",
+  "more": "Im Englischen heißt rosa „pink“, und Lila wird „purple“ genannt. Königsgewänder waren früher oft purple, weil die Farbe so teuer war."
+ },
+ {
+  "id": "de-englisch-233",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Knie“ auf Englisch?",
+  "options": [
+   "knee",
+   "chin",
+   "neck",
+   "wrist"
+  ],
+  "answer": "A",
+  "hint": "Das „k“ am Anfang spricht man nicht mit.",
+  "explanation": "Knie = knee. Das „k“ ist stumm.",
+  "more": "Im Englischen gibt es viele stumme Buchstaben: Auch in knife (Messer) und know (wissen) spricht man das k nicht mit."
+ },
+ {
+  "id": "de-englisch-234",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Krankenhaus“ auf Englisch?",
+  "options": [
+   "hotel",
+   "school",
+   "hospital",
+   "station"
+  ],
+  "answer": "C",
+  "hint": "Hier arbeiten Ärzte und Krankenschwestern.",
+  "explanation": "Krankenhaus = hospital.",
+  "more": "Der Rettungswagen heißt auf Englisch „ambulance“. In Großbritannien erreicht man ihn im Notfall unter 999."
+ },
+ {
+  "id": "de-englisch-235",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort benutzt man im britischen Englisch für „Bürgersteig“?",
+  "options": [
+   "pavement",
+   "sidewalk",
+   "highway",
+   "crossing"
+  ],
+  "answer": "A",
+  "hint": "Dieses Wort passt zu „Gehweg“. Die Amerikaner sagen dazu „sidewalk“.",
+  "explanation": "In Großbritannien heißt der Gehweg „pavement“, in den USA „sidewalk“.",
+  "more": "Das Wort für Auto ist in beiden Ländern gleich, doch viele Dinge haben zwei Namen: Der Aufzug heißt britisch „lift“ und amerikanisch „elevator“."
+ },
+ {
+  "id": "de-englisch-236",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „biscuit“ im britischen Englisch?",
+  "options": [
+   "Brötchen",
+   "Keks",
+   "Kuchenstück",
+   "Schokolade"
+  ],
+  "answer": "B",
+  "hint": "Man tunkt es in Großbritannien gern in den Tee.",
+  "explanation": "In Großbritannien heißt ein Keks „biscuit“. Die Amerikaner sagen dazu „cookie“.",
+  "more": "Zum Tee knabbert man in England gern „digestive biscuits“. Und mit „scone“ ist ein kleines, weiches Teegebäck gemeint, das man mit Marmelade isst."
+ },
+ {
+  "id": "de-englisch-237",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet „lorry“ im britischen Englisch?",
+  "options": [
+   "Linienbus",
+   "Fahrrad",
+   "Straßenbahn",
+   "Lastwagen"
+  ],
+  "answer": "D",
+  "hint": "Dieses Fahrzeug transportiert schwere Ladung.",
+  "explanation": "„Lorry“ ist das britische Wort für Lastwagen, die Amerikaner sagen „truck“.",
+  "more": "Ein Doppeldeckerbus heißt „double-decker“. Die berühmten roten Busse in London sind genau solche Doppeldecker."
+ },
+ {
+  "id": "de-englisch-238",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie verneint man „He has got a bike.“?",
+  "options": [
+   "He haven't got a bike.",
+   "He doesn't got a bike.",
+   "He hasn't got a bike.",
+   "He not has got a bike."
+  ],
+  "answer": "C",
+  "hint": "Zu „he“ passt „has“. Die Verneinung hängt „not“ an dieses Wort.",
+  "explanation": "Zu „he/she/it“ gehört „has“, verneint heißt es „hasn't got“.",
+  "more": "Bei „I, you, we, they“ sagt man „haven't got“: We haven't got a car. Das Wort „got“ bleibt immer unverändert."
+ },
+ {
+  "id": "de-englisch-239",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Antwort passt zu „Would you like some tea?“",
+  "options": [
+   "Yes, I like.",
+   "Yes, please.",
+   "Yes, I would tea.",
+   "I'm tea."
+  ],
+  "answer": "B",
+  "hint": "Mit dieser höflichen Antwort sagst du Ja.",
+  "explanation": "„Yes, please.“ ist die höfliche Antwort auf ein Angebot. Mit „No, thank you.“ lehnt man freundlich ab.",
+  "more": "Die Briten trinken sehr viel Tee, mit Milch und manchmal mit Zucker. Der „afternoon tea“ am Nachmittag ist eine richtige Tradition."
+ },
+ {
+  "id": "de-englisch-240",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „She ___ her bike to school yesterday.“",
+  "options": [
+   "ridden",
+   "ride",
+   "rides",
+   "rode"
+  ],
+  "answer": "D",
+  "hint": "Es ist gestern passiert, und „ride“ ist ein unregelmäßiges Verb.",
+  "explanation": "Die Vergangenheitsform von „ride“ (fahren, reiten) lautet „rode“.",
+  "more": "Viele häufige Verben ändern sich in der Vergangenheit unregelmäßig: go – went, eat – ate, buy – bought. Probiere, sie dir mit kleinen Sätzen zu merken!"
  }
 ]
