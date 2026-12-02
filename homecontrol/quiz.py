@@ -44,6 +44,8 @@ LANGUAGES = {
             "must_read": "先看完讲解，还有 {s} 秒",
             "repeat_penalty": "（这题第 {n} 次出现，答错扣一半分值）",
             "repeat_seen": "（这题第 {n} 次出现）",
+            "reading_held": " 这篇还有 {n} 道小题，全部答完再算总成绩。",
+            "reading_total": " 这篇答完了：{c}/{n} 道对，总成绩 {d} 分钟。",
         },
     },
     "de": {
@@ -72,6 +74,8 @@ LANGUAGES = {
             "must_read": "Lies zuerst die Erklärung, noch {s} Sekunden.",
             "repeat_penalty": " (Diese Aufgabe kommt zum {n}. Mal – Fehler kostet die Hälfte des Werts.)",
             "repeat_seen": " (Diese Aufgabe kommt zum {n}. Mal.)",
+            "reading_held": " Zu diesem Text kommen noch {n} Fragen – abgerechnet wird erst am Ende.",
+            "reading_total": " Text geschafft: {c} von {n} richtig, zusammen {d} Minuten.",
         },
     },
 }
@@ -663,6 +667,7 @@ class QuizEngine:
         self.cooldown_until = 0
         self.read_until = 0  # 跳过后必须看讲解到这个时间
         self.queue = []  # 阅读理解同组剩下的小题
+        self.held = []  # 阅读理解这一篇已答小题的 (对错, 分数)，全部答完才结算
         # 每题记录 [作答次数, 答对次数, 连续答对]；答对 5 次或连续答对 3 次就退休不再出
         self.stats_path = Path(stats_path) if stats_path else None
         self.stats = {}
@@ -715,8 +720,28 @@ class QuizEngine:
         self.read_until = time.time() + wait
         cost = self.rules.reward["easy"]
         delta = -min(cost, max(0, remaining - self.rules.min_balance)) if remaining is not None else 0
-        return {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation, "more": q.more,
-                "delta": delta, "wait": wait, "message": self.lang["msg"]["skipped"].format(s=wait, d=f"{-delta:g}")}
+        return self._hold(q, {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation,
+                              "more": q.more, "delta": delta, "wait": wait,
+                              "message": self.lang["msg"]["skipped"].format(s=wait, d=f"{-delta:g}")}, remaining)
+
+    def _hold(self, q, result, remaining):
+        """阅读理解：每道小题的加减分先记着，整篇的小题全部答完才一次算总成绩。"""
+        if not q.group:
+            return result
+        self.held.append((result["correct"], result["delta"]))
+        msg = self.lang["msg"]
+        if self.queue:
+            result["delta"] = 0
+            result["message"] += msg["reading_held"].format(n=len(self.queue))
+            return result
+        total = sum(d for _, d in self.held)
+        if total < 0 and remaining is not None:
+            total = -min(-total, max(0, remaining - self.rules.min_balance))
+        result["delta"] = total
+        result["message"] += msg["reading_total"].format(c=sum(1 for c, _ in self.held if c), n=len(self.held),
+                                                         d=f"{total:+g}")
+        self.held = []
+        return result
 
     def _issue(self, q):
         self.recent.add(q.id)
@@ -734,6 +759,7 @@ class QuizEngine:
             return None
         qs = sorted(groups[self.rng.choice(fresh)], key=lambda x: x.id)
         self.queue = qs[1:]
+        self.held = []
         return qs[0]
 
     def _pick_subject(self, subjects, reading):
@@ -806,5 +832,5 @@ class QuizEngine:
             self.wrong_streak = 0
             self.cooldown_until = time.time() + self.COOLDOWN
             message += self.lang["msg"]["streak"]
-        return {"correct": correct, "answer": q.answer, "explanation": q.explanation, "more": q.more,
-                "delta": delta, "message": message, "cooldown": self.cooling_down()}
+        return self._hold(q, {"correct": correct, "answer": q.answer, "explanation": q.explanation, "more": q.more,
+                              "delta": delta, "message": message, "cooldown": self.cooling_down()}, remaining)

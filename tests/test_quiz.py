@@ -597,7 +597,8 @@ class ReadingSkipPenaltyTest(unittest.TestCase):
         self.assertTrue(q2.id.endswith("-2"))
         self.assertEqual(evaluate(rules, q2, True, 10, 0, 50)[0], 2)
         r = e.skip(q2.id, 50)
-        self.assertTrue(r["skipped"] and r["wait"] >= 12 and r["delta"] == -1)  # 扣一道简单题的分值
+        self.assertTrue(r["skipped"] and r["wait"] >= 12 and r["delta"] == 0)  # 阅读小题的扣分先记着
+        self.assertEqual(e.held, [(False, -1)])  # 扣一道简单题的分值，整篇答完再算
         self.assertIn("error", e.next_question("medium"))
         e.read_until = 0
         self.assertTrue(e.next_question("medium").id.endswith("-3"))
@@ -669,3 +670,26 @@ class FocusSubjectTest(unittest.TestCase):
             n += 1
             reading += q.subject == "lesen"
         self.assertTrue(0.7 < reading / n < 0.9, reading / n)
+
+
+class ReadingTotalTest(unittest.TestCase):
+    def test_reading_score_is_given_only_after_the_last_sub_question(self):
+        import random as _r
+        from homecontrol.quiz import QuizEngine, Rules
+        rules = Rules(grade=4, subjects=["lesen"], min_answer_seconds=0, reading_speed=1e9)
+        bank = Path(__file__).resolve().parent.parent / "assets" / "quiz_bank_de"
+        e = QuizEngine(rules, str(bank), rng=_r.Random(3))
+        deltas = []
+        q = e.next_question("medium")
+        n = len(e.queue) + 1
+        for i in range(n):
+            wrong = (q.answer + 1) % 4 if i == 0 else q.answer  # 第 1 小题故意答错
+            r = e.answer(q.id, wrong, 0, 10)
+            deltas.append(r["delta"])
+            e.read_until = e.cooldown_until = 0
+            if i < n - 1:
+                q = e.next_question("medium")
+                self.assertEqual(q.group, e.held and q.group)
+        self.assertEqual(deltas[:-1], [0] * (n - 1))
+        self.assertEqual(deltas[-1], rules.reward_reading * (n - 1) - rules.reward_reading)
+        self.assertEqual(e.held, [])
