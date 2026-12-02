@@ -693,3 +693,13 @@ class ReadingTotalTest(unittest.TestCase):
         self.assertEqual(deltas[:-1], [0] * (n - 1))
         self.assertEqual(deltas[-1], rules.reward_reading * (n - 1) - rules.reward_reading)
         self.assertEqual(e.held, [])
+
+
+class GradeFiveTest(unittest.TestCase):
+    def test_grades_5_and_6_still_have_questions(self):
+        from homecontrol.quiz import QuizEngine, Rules
+        for g in (5, 6):
+            e = QuizEngine(Rules(grade=g, harder=True, language="de", subjects=["deutsch", "lesen_englisch"]))
+            self.assertGreater(len(e.static), 50)
+            self.assertEqual({q.grade for q in e.static}, {4})
+        self.assertTrue(QuizEngine(Rules(grade=8, language="de", subjects=["deutsch"])).static)

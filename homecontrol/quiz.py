@@ -7,7 +7,7 @@
 两套内容，由 [quiz] language 选择：
 - zh：中国初中（数学、英语、语文/常识），题库读 App 的免费题库；
 - de：德国小学 1–4 年级（Mathe、Deutsch、Sachunterricht、Englisch），题库在 assets/quiz_bank_de；
-  [quiz] grade ≥ 5 时换成巴符州文理中学 8 年级，题库在 assets/quiz_bank_de8，数学用 GymnasiumMathe。
+  [quiz] grade ≥ 7 时换成巴符州文理中学 8 年级，题库在 assets/quiz_bank_de8，数学用 GymnasiumMathe。
 
 题库文件改了不用重启：每次出题前看一眼文件有没有变，变了就重新读。
 """
@@ -21,7 +21,7 @@ from pathlib import Path
 
 DEFAULT_BANK_DIR = Path.home() / "Documents" / "防手机沉迷APP" / "apps" / "child_app" / "assets" / "question_bank"
 DE_BANK_DIR = Path(__file__).resolve().parent.parent / "assets" / "quiz_bank_de"
-DE8_BANK_DIR = DE_BANK_DIR.with_name("quiz_bank_de8")  # 巴符州文理中学 7–8 年级，grade ≥ 5 时用
+DE8_BANK_DIR = DE_BANK_DIR.with_name("quiz_bank_de8")  # 巴符州文理中学 7–8 年级，grade ≥ 7 时用
 
 SUBJECTS = {"math": "数学", "english": "英语", "chinese": "语文/常识"}
 DIFFICULTIES = {"easy": "简单", "medium": "中等", "hard": "困难"}
@@ -655,7 +655,7 @@ class QuizEngine:
         self.rules = rules
         self.lang = LANGUAGES[rules.language]
         self.rng = rng or random.Random()
-        senior = rules.language == "de" and rules.grade >= 5
+        senior = rules.language == "de" and rules.grade >= 7  # 5–6 年级还用小学题库，只出最高年级的题
         self.bank_dir = Path(bank_dir) if bank_dir else DE8_BANK_DIR if senior else self.lang["bank"]
         self.bank_signature = None
         self.static = []
@@ -700,8 +700,16 @@ class QuizEngine:
         except (ValueError, KeyError, OSError):
             return False
         limits = self.lang.get("subject_grades", {})
-        self.static = [q for q in bank if q.grade <= limits.get(q.subject, self.rules.grade)
-                       and (not self.rules.harder or q.grade >= limits.get(q.subject, self.rules.grade) - 1)]
+        top = {}  # 每个科目题库里的最高年级
+        for q in bank:
+            top[q.subject] = max(top.get(q.subject, 0), q.grade)
+
+        def fits(q):
+            want = limits.get(q.subject, self.rules.grade)
+            if want > top[q.subject]:  # 设的年级比题库还高：只出题库里最高年级的题，不能一道都选不出来
+                return q.grade == top[q.subject]
+            return q.grade <= want and (not self.rules.harder or q.grade >= want - 1)
+        self.static = [q for q in bank if fits(q)]
         self.bank_signature = signature
         return True
 
