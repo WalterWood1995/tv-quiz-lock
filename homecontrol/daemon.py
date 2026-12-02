@@ -21,6 +21,12 @@ from . import ytpick
 from .tv import SamsungTV
 
 STATE = Path(__file__).resolve().parent.parent / "data" / "usage.json"
+# 家长面板里科目的中文名（孩子的答题页还是用 quiz 语言的名字）
+SUBJECT_ZH = {"mathe": "数学", "deutsch": "德语语法和词汇", "sachunterricht": "常识", "englisch": "英语",
+              "franzoesisch": "法语", "englisch_alltag": "英语日常口语", "chinesisch": "中文", "physik": "物理",
+              "chemie": "化学", "biologie": "生物", "geographie": "地理", "geschichte": "历史",
+              "gemeinschaftskunde": "社会", "wettbewerb": "数学竞赛", "lesen": "德语阅读",
+              "lesen_englisch": "英语阅读", "lesen_chinesisch": "中文阅读", "math": "数学"}
 PORT = 8765
 QUIZ_PORT = 8767
 HEARTBEAT_TIMEOUT = 12  # 答题页超过这么多秒没心跳，就认为被切走了
@@ -603,7 +609,8 @@ class Watcher:
         known = LANGUAGES[self.quiz_lang]["subjects"]
         return {"grade": self.rules.grade, "harder": self.rules.harder, "dailyMinutes": self.limit,
                 "dailyEarnCap": self.rules.daily_earn_cap, "subjects": self.rules.subjects,
-                "allSubjects": [{"key": k, "label": v} for k, v in known.items()],
+                "allSubjects": [{"key": k, "label": f"{SUBJECT_ZH[k]}（{v}）" if SUBJECT_ZH.get(k, v) != v else v}
+                                for k, v in known.items()],
                 "rewards": self.rules.reward, "rewardReading": self.rules.reward_reading,
                 "bankSize": len(self.engine.static)}
 
