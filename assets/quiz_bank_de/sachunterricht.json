@@ -3598,5 +3598,185 @@
   "hint": "Dieses Organ umhüllt deinen ganzen Körper.",
   "explanation": "Die Haut hat viele kleine Fühler, mit denen wir Wärme, Kälte, Druck und Schmerz spüren.",
   "more": "Deine Haut ist das größte Organ deines Körpers. Bei einem Erwachsenen wiegt sie etwa 3 bis 4 Kilogramm!"
+ },
+ {
+  "id": "de-sachunterricht-201",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Gemüse wächst unter der Erde?",
+  "options": [
+   "Möhre",
+   "Gurke",
+   "Tomate",
+   "Kürbis"
+  ],
+  "answer": "A",
+  "hint": "Dieses Gemüse zieht man aus dem Boden, die anderen hängen an der Pflanze.",
+  "explanation": "Die Möhre ist die verdickte Wurzel der Pflanze und wächst unter der Erde. Gurke, Tomate und Kürbis wachsen über dem Boden.",
+  "more": "Möhren sind nicht nur orange, es gibt sie auch in Gelb, Weiß und Lila. Zuerst bildet die Pflanze im Boden die Wurzel, die wir dann essen."
+ },
+ {
+  "id": "de-sachunterricht-202",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Tier baut mit Ästen Dämme in Bächen?",
+  "options": [
+   "Igel",
+   "Biber",
+   "Hase",
+   "Reh"
+  ],
+  "answer": "B",
+  "hint": "Es nagt Bäume um und lebt am Wasser.",
+  "explanation": "Der Biber nagt Bäume mit seinen starken Zähnen um und baut damit Dämme und Burgen im Wasser.",
+  "more": "Die Zähne des Bibers sind orange und wachsen ein Leben lang nach. Mit seiner flachen Schwanzkelle, der „Kelle“, klatscht er bei Gefahr aufs Wasser."
+ },
+ {
+  "id": "de-sachunterricht-203",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Auf welchem Kontinent liegt Deutschland?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Südamerika"
+  ],
+  "answer": "C",
+  "hint": "Schau auf einen Globus: Wo liegen Deutschland und seine Nachbarn?",
+  "explanation": "Deutschland liegt mitten in Europa.",
+  "more": "Der größte Kontinent der Erde ist Asien. Dort leben mehr Menschen als auf allen anderen Kontinenten zusammen."
+ },
+ {
+  "id": "de-sachunterricht-204",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wer legt in einem Bienenvolk die Eier?",
+  "options": [
+   "die Drohne",
+   "der Imker",
+   "der Honigtopf",
+   "die Königin"
+  ],
+  "answer": "D",
+  "hint": "Es ist die wichtigste Biene im Stock, es gibt nur eine davon.",
+  "explanation": "Die Bienenkönigin legt im Sommer bis zu 2.000 Eier am Tag. Die Arbeiterinnen kümmern sich um Nahrung und Brut.",
+  "more": "Im Bienenstock leben im Sommer bis zu 50.000 Bienen! Fast alle sind Arbeiterinnen, die Honig sammeln, den Stock putzen und die Brut füttern."
+ },
+ {
+  "id": "de-sachunterricht-205",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man es, wenn Wasserdampf an einer kalten Fläche zu kleinen Wassertropfen wird?",
+  "options": [
+   "Kondensieren",
+   "Verdunsten",
+   "Gefrieren",
+   "Schmelzen"
+  ],
+  "answer": "A",
+  "hint": "Denke an ein Fenster im Bad nach dem Duschen.",
+  "explanation": "Beim Kondensieren kühlt Wasserdampf ab und wird wieder flüssig. So beschlägt ein Spiegel im Badezimmer.",
+  "more": "Auch Wolken und Tau entstehen so: Wenn feuchte Luft abkühlt, bilden sich winzige Wassertröpfchen. Am Morgen siehst du sie als Tautropfen auf der Wiese."
+ },
+ {
+  "id": "de-sachunterricht-206",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Nummer wählst du in Deutschland, wenn die Feuerwehr oder ein Rettungswagen gebraucht wird?",
+  "options": [
+   "110",
+   "112",
+   "911",
+   "100"
+  ],
+  "answer": "B",
+  "hint": "Es ist die Notrufnummer für Feuer und Unfälle, nicht die der Polizei.",
+  "explanation": "Der Notruf 112 ruft Feuerwehr und Rettungsdienst. Die Polizei erreichst du unter 110.",
+  "more": "Beide Nummern sind kostenlos und gelten überall in Deutschland, auch mit dem Handy. Wähle sie nur im echten Notfall und bleibe ruhig am Telefon."
+ },
+ {
+  "id": "de-sachunterricht-207",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Gas geben grüne Pflanzen bei der Fotosynthese an die Luft ab?",
+  "options": [
+   "Stickstoff",
+   "Helium",
+   "Sauerstoff",
+   "Wasserstoff"
+  ],
+  "answer": "C",
+  "hint": "Dieses Gas brauchst du selbst zum Atmen.",
+  "explanation": "Pflanzen stellen mit Licht aus Wasser und Kohlenstoffdioxid Zucker her. Dabei geben sie Sauerstoff ab.",
+  "more": "Darum sind Wälder so wichtig für uns: Ihre Blätter machen aus Licht, Wasser und Kohlenstoffdioxid Traubenzucker und sorgen so für frische Luft."
+ },
+ {
+  "id": "de-sachunterricht-208",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie hieß die Grenzbefestigung, die die Römer in Germanien bauten?",
+  "options": [
+   "Rialto",
+   "Kolosseum",
+   "Pantheon",
+   "Limes"
+  ],
+  "answer": "D",
+  "hint": "Es war eine lange Linie aus Wall, Gräben und Wachtürmen.",
+  "explanation": "Der Limes war eine Grenze aus Wall, Gräben und Wachtürmen, mit der die Römer ihr Reich schützten.",
+  "more": "Der Obergermanisch-Raetische Limes war rund 550 Kilometer lang. Reste davon kann man heute noch besuchen, er gehört zum UNESCO-Welterbe."
+ },
+ {
+  "id": "de-sachunterricht-209",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie heißt die größte Insel Deutschlands?",
+  "options": [
+   "Rügen",
+   "Sylt",
+   "Helgoland",
+   "Usedom"
+  ],
+  "answer": "A",
+  "hint": "Sie liegt in der Ostsee und ist berühmt für ihre Kreidefelsen.",
+  "explanation": "Rügen in der Ostsee ist mit rund 926 Quadratkilometern die größte Insel Deutschlands.",
+  "more": "Rügen ist berühmt für ihre weißen Kreidefelsen. Der bekannteste Felsen heißt Königsstuhl und ragt über 100 Meter hoch aus dem Meer!"
+ },
+ {
+  "id": "de-sachunterricht-210",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie nennt man die Stelle, an der ein Fluss ins Meer fließt?",
+  "options": [
+   "Quelle",
+   "Mündung",
+   "Ufer",
+   "Flussbett"
+  ],
+  "answer": "B",
+  "hint": "Das Gegenteil davon ist die Stelle, an der der Fluss entspringt.",
+  "explanation": "Dort, wo ein Fluss ins Meer fließt, ist seine Mündung. Seinen Anfang nennt man Quelle.",
+  "more": "Der Rhein entspringt in den Schweizer Alpen und mündet in den Niederlanden in die Nordsee. Auf dem Weg dorthin fließt er durch viele Städte."
  }
 ]

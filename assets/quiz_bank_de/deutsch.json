@@ -3598,5 +3598,185 @@
   "hint": "Die Endung „-chen“ macht Wörter klein, und der Selbstlaut bekommt Pünktchen.",
   "explanation": "Mit der Nachsilbe „-chen“ wird aus „Katze“ das Wort „Kätzchen“ und aus „a“ wird „ä“.",
   "more": "Neben „-chen“ gibt es auch die Endung „-lein“, zum Beispiel bei „Fräulein“ oder „Büchlein“. Die Endung macht immer ein neutrales Wort!"
+ },
+ {
+  "id": "de-deutsch-201",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welcher Buchstabe kommt im Alphabet direkt nach K?",
+  "options": [
+   "L",
+   "J",
+   "M",
+   "N"
+  ],
+  "answer": "A",
+  "hint": "Sprich das Alphabet leise vor: … I, J, K, …",
+  "explanation": "Im Alphabet folgt auf K der Buchstabe L.",
+  "more": "Unser Alphabet hat 26 Buchstaben, dazu kommen die Umlaute Ä, Ö, Ü und das ß. Im Wörterbuch sind alle Wörter nach dieser Reihenfolge sortiert."
+ },
+ {
+  "id": "de-deutsch-202",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Wort passt nicht in die Reihe: Hammer, Säge, Zange, Teller?",
+  "options": [
+   "Hammer",
+   "Teller",
+   "Säge",
+   "Zange"
+  ],
+  "answer": "B",
+  "hint": "Drei Wörter sind Werkzeuge. Welches gehört zu etwas anderem?",
+  "explanation": "Hammer, Säge und Zange sind Werkzeuge. Ein Teller gehört zum Geschirr.",
+  "more": "Wörter, die zusammengehören, kann man mit einem Oberbegriff benennen: Hammer, Säge und Zange sind Werkzeuge, Teller, Tasse und Löffel gehören zum Geschirr."
+ },
+ {
+  "id": "de-deutsch-203",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Regel gilt für Wörter wie „Mutter“, „Sonne“ und „kommen“?",
+  "options": [
+   "Nach einem langen Selbstlaut folgen zwei gleiche Mitlaute.",
+   "Sie werden immer mit Dehnungs-h geschrieben.",
+   "Nach einem kurzen Selbstlaut folgen zwei gleiche Mitlaute.",
+   "Sie sind alle Verben."
+  ],
+  "answer": "C",
+  "hint": "Sprich die Wörter laut: Ist der Selbstlaut vor dem Doppelbuchstaben kurz oder lang?",
+  "explanation": "In „Mutter“, „Sonne“ und „kommen“ ist der Selbstlaut kurz, darum steht danach ein Doppelkonsonant.",
+  "more": "Wenn du dir unsicher bist, sprich das Wort langsam: Bei „Hüte“ ist das ü lang, bei „Hütte“ kurz – und schon weißt du, wie viele t du brauchst!"
+ },
+ {
+  "id": "de-deutsch-204",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort hat den Artikel „die“?",
+  "options": [
+   "Handschuh",
+   "Fußball",
+   "Bauernhof",
+   "Schultasche"
+  ],
+  "answer": "D",
+  "hint": "Bei zusammengesetzten Nomen zählt das letzte Wort. Schau dir nur dieses an.",
+  "explanation": "Schultasche heißt „die Schultasche“, denn das letzte Wort ist „die Tasche“. Der Handschuh, der Fußball und der Bauernhof sind männlich.",
+  "more": "Bei zusammengesetzten Nomen bestimmt immer das letzte Wort den Artikel: der Ball, also der Fußball; das Haus, also das Hochhaus."
+ },
+ {
+  "id": "de-deutsch-205",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz ist richtig geschrieben?",
+  "options": [
+   "Das Lesen macht mir Spaß.",
+   "Das lesen macht mir Spaß.",
+   "das Lesen macht mir Spaß.",
+   "Das Lesen macht mir spaß."
+  ],
+  "answer": "A",
+  "hint": "Nach „das“ kann ein Verb zum Namenwort werden. Wie schreibt man dann?",
+  "explanation": "Hier ist „Lesen“ ein Nomen, das aus einem Verb entstanden ist, darum schreibt man es groß. Auch „Spaß“ ist ein Nomen, und der Satzanfang wird großgeschrieben.",
+  "more": "Solche Nomen erkennst du oft am Begleiter davor: das Lesen, das Singen, beim Schwimmen, zum Malen. Dann wird das Verb großgeschrieben."
+ },
+ {
+  "id": "de-deutsch-206",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Textart erklärt dir Schritt für Schritt, wie man etwas macht?",
+  "options": [
+   "Märchen",
+   "Anleitung",
+   "Gedicht",
+   "Witz"
+  ],
+  "answer": "B",
+  "hint": "Denke an ein Rezept oder eine Bastelvorlage.",
+  "explanation": "Eine Anleitung beschreibt in der richtigen Reihenfolge, was man tun muss, zum Beispiel beim Backen oder Basteln.",
+  "more": "Gute Anleitungen nutzen Wörter wie „zuerst“, „dann“ und „zum Schluss“. Die Schritte stehen dabei in der Reihenfolge, in der man sie ausführt."
+ },
+ {
+  "id": "de-deutsch-207",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet die Redewendung „Tomaten auf den Augen haben“?",
+  "options": [
+   "Gern Tomatensalat essen.",
+   "Sehr müde sein.",
+   "Etwas Offensichtliches nicht bemerken.",
+   "Ein rotes Gesicht haben."
+  ],
+  "answer": "C",
+  "hint": "Wer wirklich Tomaten auf den Augen hätte, könnte nichts mehr sehen.",
+  "explanation": "Die Redewendung sagt: Jemand übersieht etwas, das eigentlich leicht zu sehen ist.",
+  "more": "Redewendungen darf man nicht wörtlich nehmen. „Jemandem den Daumen drücken“ heißt auch nicht, dass man sich wirklich weh tut, sondern: Man wünscht Glück."
+ },
+ {
+  "id": "de-deutsch-208",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wofür steht die Abkürzung „z. B.“?",
+  "options": [
+   "zurzeit",
+   "zu Besuch",
+   "zuletzt",
+   "zum Beispiel"
+  ],
+  "answer": "D",
+  "hint": "Mit dieser Abkürzung kündigt man ein Beispiel an.",
+  "explanation": "„z. B.“ ist die Abkürzung für „zum Beispiel“.",
+  "more": "Es gibt noch mehr Abkürzungen: „usw.“ heißt „und so weiter“, „ca.“ heißt „circa“ (ungefähr) und „bzw.“ heißt „beziehungsweise“."
+ },
+ {
+  "id": "de-deutsch-209",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie heißt es richtig? „Du ___ gern Eis.“",
+  "options": [
+   "isst",
+   "esst",
+   "esse",
+   "essen"
+  ],
+  "answer": "A",
+  "hint": "Das Verb passt sich an das Wort „du“ an.",
+  "explanation": "Zu „du“ gehört die Form „isst“: ich esse, du isst, er isst.",
+  "more": "Manche Verben ändern in der du-Form den Selbstlaut: du siehst, du liest, du nimmst. Schau dir bei solchen Verben immer die Endung genau an."
+ },
+ {
+  "id": "de-deutsch-210",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Mit welchem Satz fängt ein Märchen oft an?",
+  "options": [
+   "Liebe Oma,",
+   "Es war einmal …",
+   "Zutaten: zwei Eier",
+   "Heute ist Montag."
+  ],
+  "answer": "B",
+  "hint": "Denke an Rotkäppchen oder Hänsel und Gretel.",
+  "explanation": "Viele Märchen beginnen mit „Es war einmal …“. Ein Brief beginnt mit einer Anrede, ein Rezept mit einer Zutatenliste.",
+  "more": "Die Brüder Grimm haben im 19. Jahrhundert viele deutsche Märchen gesammelt und aufgeschrieben, zum Beispiel „Aschenputtel“ und „Der Froschkönig“."
  }
 ]

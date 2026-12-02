@@ -2716,5 +2716,185 @@
   "hint": "Denk daran, wie viele Schritte du für die Länge eines Autos brauchst.",
   "explanation": "Ein normales Auto ist ungefähr 4 Meter lang. 40 cm wären viel zu kurz und 40 m viel zu lang.",
   "more": "Ein Blauwal ist mit etwa 30 Metern länger als sieben Autos hintereinander. Er ist das größte Tier der Erde!"
+ },
+ {
+  "id": "de-mathe-152",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Wie viele Beine haben 3 Hühner und 2 Kühe zusammen?",
+  "options": [
+   "12",
+   "16",
+   "14",
+   "20"
+  ],
+  "answer": "C",
+  "hint": "Ein Huhn hat zwei Beine, eine Kuh vier. Rechne beide Tiere getrennt.",
+  "explanation": "3 · 2 = 6 Beine und 2 · 4 = 8 Beine, zusammen 6 + 8 = 14 Beine.",
+  "more": "Hühner sind Vögel mit zwei Beinen, Kühe sind Säugetiere mit vier. Insekten haben sechs Beine und Spinnen sogar acht!"
+ },
+ {
+  "id": "de-mathe-153",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Wie viele Räder haben 4 Fahrräder zusammen?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "10"
+  ],
+  "answer": "A",
+  "hint": "Jedes Fahrrad hat zwei Räder – zähle in Zweierschritten.",
+  "explanation": "Jedes Fahrrad hat 2 Räder, also 4 · 2 = 8 Räder.",
+  "more": "Ein Dreirad hat natürlich drei Räder, ein Einrad nur eins. Zirkusartisten fahren sogar auf Einrädern, die höher sind als sie selbst!"
+ },
+ {
+  "id": "de-mathe-154",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Der 1. Mai ist ein Montag. Welcher Wochentag ist der 8. Mai?",
+  "options": [
+   "Sonntag",
+   "Montag",
+   "Dienstag",
+   "Freitag"
+  ],
+  "answer": "B",
+  "hint": "Eine Woche hat sieben Tage. Wie viele Tage liegen zwischen dem 1. und dem 8. Mai?",
+  "explanation": "Zwischen dem 1. und dem 8. Mai liegen genau 7 Tage, also eine ganze Woche. Der Wochentag ist derselbe: Montag.",
+  "more": "Mit diesem Trick findest du jeden Wochentag im Kalender: Alle sieben Tage kommt derselbe Wochentag wieder. Der 15. und der 22. Mai sind also auch Montage."
+ },
+ {
+  "id": "de-mathe-155",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Lena kauft 2 Brezeln für je 1,10 € und bezahlt mit einem 5-€-Schein. Wie viel Rückgeld bekommt sie?",
+  "options": [
+   "2,20 €",
+   "3,80 €",
+   "3,90 €",
+   "2,80 €"
+  ],
+  "answer": "D",
+  "hint": "Rechne erst aus, was beide Brezeln zusammen kosten, und ziehe es dann von 5 € ab.",
+  "explanation": "2 · 1,10 € = 2,20 €, und 5,00 € − 2,20 € = 2,80 €.",
+  "more": "Verkäufer zählen das Rückgeld oft nach oben: Von 2,20 € bis 3 €, dann bis 5 €. Probiere das mal selbst aus, so rechnest du ganz ohne Aufschreiben!"
+ },
+ {
+  "id": "de-mathe-156",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Auf welchen Zehner rundet man die Zahl 76?",
+  "options": [
+   "70",
+   "60",
+   "80",
+   "100"
+  ],
+  "answer": "C",
+  "hint": "Schau auf die Einerstelle: Ab der 5 rundet man auf.",
+  "explanation": "Die Einerstelle ist 6, das ist mehr als 5, darum wird zur 80 aufgerundet.",
+  "more": "Gerundete Zahlen benutzt man beim Schätzen. Bei einem Fußballspiel sagt man zum Beispiel „etwa 76.000 Zuschauer“ statt der ganz genauen Zahl."
+ },
+ {
+  "id": "de-mathe-157",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Meter sind ein halber Kilometer?",
+  "options": [
+   "50 m",
+   "5.000 m",
+   "250 m",
+   "500 m"
+  ],
+  "answer": "D",
+  "hint": "Ein Kilometer hat 1.000 Meter. Und dann halbieren.",
+  "explanation": "1 km = 1.000 m, und die Hälfte davon sind 500 m.",
+  "more": "Zu Fuß brauchst du für einen Kilometer ungefähr 12 bis 15 Minuten. Ein halber Kilometer ist also ein kurzer Spaziergang bis zum nächsten Spielplatz."
+ },
+ {
+  "id": "de-mathe-158",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Zentimeter sind 2 m 30 cm?",
+  "options": [
+   "230 cm",
+   "203 cm",
+   "2.030 cm",
+   "23 cm"
+  ],
+  "answer": "A",
+  "hint": "Ein Meter hat 100 Zentimeter.",
+  "explanation": "2 m = 200 cm, und dazu kommen 30 cm: 200 cm + 30 cm = 230 cm.",
+  "more": "Beim Messen schreibt man oft in Metern und Zentimetern, zum Beispiel „1 m 40 cm“. Das ist dasselbe wie 140 cm oder 1,40 m."
+ },
+ {
+  "id": "de-mathe-159",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Zahl fehlt? 1.000, 1.250, 1.500, __, 2.000",
+  "options": [
+   "1.600",
+   "1.750",
+   "1.700",
+   "1.800"
+  ],
+  "answer": "B",
+  "hint": "Wie groß ist der Schritt von einer Zahl zur nächsten?",
+  "explanation": "Es geht immer um 250 weiter: 1.500 + 250 = 1.750, und 1.750 + 250 = 2.000.",
+  "more": "Zahlenfolgen findest du überall, zum Beispiel beim Sparen: Wer jede Woche gleich viel zurücklegt, bekommt genau so eine Folge."
+ },
+ {
+  "id": "de-mathe-160",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Ein Kuchen ist in 8 gleich große Stücke geschnitten. Tim isst 3 Stücke. Welcher Teil des Kuchens ist noch übrig?",
+  "options": [
+   "5/8",
+   "3/8",
+   "3/5",
+   "1/8"
+  ],
+  "answer": "A",
+  "hint": "Zähle zuerst, wie viele Stücke übrig sind. Das ist die Zahl über dem Bruchstrich.",
+  "explanation": "8 − 3 = 5 Stücke bleiben übrig. Das sind fünf Achtel, also 5/8.",
+  "more": "Der Nenner zeigt, in wie viele gleiche Teile das Ganze geteilt ist. Wenn du alle acht Achtel zusammensetzt, hast du wieder den ganzen Kuchen!"
+ },
+ {
+  "id": "de-mathe-161",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "5 Brötchen kosten zusammen 2 €. Wie viel kosten 15 Brötchen?",
+  "options": [
+   "4 €",
+   "7 €",
+   "10 €",
+   "6 €"
+  ],
+  "answer": "D",
+  "hint": "15 Brötchen sind wie oft so viele wie 5 Brötchen?",
+  "explanation": "15 : 5 = 3, also kostet alles dreimal so viel: 3 · 2 € = 6 €.",
+  "more": "Du kannst auch erst den Preis für ein Brötchen ausrechnen: 2 € : 5 = 0,40 €. Mal 15 kommst du ebenfalls auf 6 €."
  }
 ]
