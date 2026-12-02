@@ -89,6 +89,7 @@ class Watcher:
         self.video_stay = False
         self.video_id = None
         self.video_away = 0
+        self.pause_open = False  # 家长暂停期间给电视开了网，到点要补断
         # 必看科普视频：答几道题后随机插一个，在电视自带的 YouTube 应用里放，不能跳过
         self.video_mode = None  # "youtube" 表示正在放必看视频
         self.forced_info = None
@@ -258,6 +259,12 @@ class Watcher:
             if self.video_until:
                 self.check_video()
                 continue
+            if self.pause_open and not self.paused():  # 暂停到点了：锁着的话重新断网
+                self.pause_open = False
+                self.last_heartbeat = 0
+                if self.locked:
+                    self._set_tv_internet(True)
+                    log("暂停结束：电视重新断网，回到答题页")
             if not self.locked or self.paused():
                 continue
             now = time.time()
@@ -521,8 +528,24 @@ class Watcher:
         self.pause_until = time.time() + minutes * 60 if minutes else 0
         log(f"家长面板：暂停刷题 {minutes} 分钟" if minutes else "家长面板：恢复刷题")
         if not minutes:
-            self.last_heartbeat = 0  # 锁着就马上调回答题页
+            self.last_heartbeat = 0  # 锁着就马上调回答题页（断网由答题页循环补上）
+        else:
+            threading.Thread(target=self._open_for_pause, daemon=True).start()
         return self.parent_state()
+
+    def _open_for_pause(self):
+        """暂停期间电视要能正常用：恢复上网，并把答题页关掉。"""
+        self.pause_open = True
+        if self.locked and self._set_tv_internet(False):
+            log("暂停刷题：电视恢复上网")
+        app = self.cfg.get("quiz", "tv_app", fallback="").strip()
+        try:
+            tv = self.tv or self._tv()
+            if app and tv and tv.power_state() == "on" and tv.app_visible(app):
+                tv.close_app(app)
+                log("暂停刷题：已关掉电视上的答题页")
+        except Exception as e:
+            log(f"暂停刷题：关答题页失败：{e}")
 
     # ---- 答题记录和统计 ----
 
