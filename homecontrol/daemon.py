@@ -262,7 +262,7 @@ class Watcher:
             if self.pause_open and not self.paused():  # 暂停到点了：锁着的话重新断网
                 self.pause_open = False
                 self.last_heartbeat = 0
-                if self.locked:
+                if self.locked or load_state().get("tv_locked"):
                     self._set_tv_internet(True)
                     log("暂停结束：电视重新断网，回到答题页")
             if not self.locked or self.paused():
@@ -536,7 +536,7 @@ class Watcher:
     def _open_for_pause(self):
         """暂停期间电视要能正常用：恢复上网，并把答题页关掉。"""
         self.pause_open = True
-        if self.locked and self._set_tv_internet(False):
+        if self._set_tv_internet(False):  # 不看 self.locked：程序刚重启时它还不知道电视断着网
             log("暂停刷题：电视恢复上网")
         app = self.cfg.get("quiz", "tv_app", fallback="").strip()
         try:
