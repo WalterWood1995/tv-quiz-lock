@@ -108,7 +108,22 @@
       <div class="field"><span>加难（只出本年级和上一年级、难度往上挪一档）</span><input type="checkbox" id="harder"></div>
       <div class="field"><span>每天基础时间（分钟，不答题就能看）</span><input type="number" id="dailyMinutes" min="0" max="600"></div>
       <div class="field"><span>每天答题最多赚（分钟，0 = 不限）</span><input type="number" id="dailyEarnCap" min="0" max="600"></div>
+    </div>
+    <div class="card">
+      <h2>题目分值（答对加几分钟）</h2>
+      <div class="field"><span>简单题</span><input type="number" id="rewardEasy" min="0" max="30" step="0.5"></div>
+      <div class="field"><span>中等题</span><input type="number" id="rewardMedium" min="0" max="30" step="0.5"></div>
+      <div class="field"><span>难题</span><input type="number" id="rewardHard" min="0" max="30" step="0.5"></div>
+      <div class="field"><span>阅读每小题</span><input type="number" id="rewardReading" min="0" max="30" step="0.5"></div>
+      <div class="field" id="focusRow"><span id="focusLabel">重点科目占比（%）</span><input type="number" id="focusShare" min="0" max="100" step="5"></div>
       <div class="muted" id="scoring"></div>
+    </div>
+    <div class="card">
+      <h2>必看科普视频</h2>
+      <div class="field"><span>答题中间插入必看视频</span><input type="checkbox" id="videos"></div>
+      <div class="field"><span>每答几道题出一个</span><input type="number" id="videoEvery" min="1" max="100"></div>
+      <div class="field"><span>每天最多几个</span><input type="number" id="videosPerDay" min="0" max="50"></div>
+      <div class="field"><span>看完一个奖励（分钟）</span><input type="number" id="videoReward" min="0" max="30" step="0.5"></div>
     </div>
     <div class="card">
       <h2>科目</h2>
@@ -205,9 +220,15 @@
         return "<label class=chk><input type=checkbox value='" + esc(x.key) + "'" + (s.subjects.indexOf(x.key) >= 0 ? " checked" : "")
           + "> " + esc(x.label) + "</label>"; }).join("");
       var r = s.rewards;
-      $("scoring").textContent = "计分：简单 +" + fmt(r.easy) + " / −" + fmt(r.easy * 2) + "，中等 +" + fmt(r.medium) + " / −" + fmt(r.medium)
-        + "，难 +" + fmt(r.hard) + " / −" + fmt(r.hard / 2) + "，阅读每小题 +" + fmt(s.rewardReading) + " / −" + fmt(s.rewardReading)
-        + "，跳过 −" + fmt(r.easy) + "（和手机一样）。";
+      $("rewardEasy").value = r.easy; $("rewardMedium").value = r.medium; $("rewardHard").value = r.hard;
+      $("rewardReading").value = s.rewardReading; $("focusShare").value = s.focusShare;
+      var fl = s.allSubjects.filter(function (x) { return x.key === s.focusSubject; })[0];
+      $("focusRow").style.display = fl ? "" : "none";
+      if (fl) $("focusLabel").textContent = fl.label + " 占全部题目的比例（%）";
+      $("videos").checked = s.videos; $("videoEvery").value = s.videoEvery;
+      $("videosPerDay").value = s.videosPerDay; $("videoReward").value = s.videoReward;
+      $("scoring").textContent = "答错扣分：简单 −" + fmt(r.easy * 2) + "，中等 −" + fmt(r.medium) + "，难 −" + fmt(r.hard / 2)
+        + "，阅读每小题 −" + fmt(s.rewardReading) + "，跳过 −" + fmt(r.easy) + "（按上面的分值自动算，和手机一样）。";
       $("bankInfo").textContent = "现在题库里能出的题：" + s.bankSize + " 道（另有数学自动出题）。";
     });
   }
@@ -215,7 +236,11 @@
     var subs = Array.prototype.map.call(document.querySelectorAll("#subjectList input:checked"), function (x) { return x.value; });
     $("save").disabled = true;
     api("/api/parent/settings", { grade: +$("grade").value, harder: $("harder").checked, subjects: subs,
-      dailyMinutes: +$("dailyMinutes").value, dailyEarnCap: +$("dailyEarnCap").value }).then(function (s) {
+      dailyMinutes: +$("dailyMinutes").value, dailyEarnCap: +$("dailyEarnCap").value,
+      rewardEasy: +$("rewardEasy").value, rewardMedium: +$("rewardMedium").value, rewardHard: +$("rewardHard").value,
+      rewardReading: +$("rewardReading").value, focusShare: +$("focusShare").value,
+      videos: $("videos").checked, videoEvery: +$("videoEvery").value, videosPerDay: +$("videosPerDay").value,
+      videoReward: +$("videoReward").value }).then(function (s) {
       $("save").disabled = false;
       $("bankErr").innerHTML = s.error ? esc(s.error) : "<span class=ok>已保存，下一题就按新设置出。</span>";
       if (!s.error) loadSettings();

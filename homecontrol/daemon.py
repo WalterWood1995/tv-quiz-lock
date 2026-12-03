@@ -627,7 +627,10 @@ class Watcher:
                 "allSubjects": [{"key": k, "label": f"{SUBJECT_ZH[k]}（{v}）" if SUBJECT_ZH.get(k, v) != v else v}
                                 for k, v in known.items()],
                 "rewards": self.rules.reward, "rewardReading": self.rules.reward_reading,
-                "bankSize": len(self.engine.static)}
+                "bankSize": len(self.engine.static),
+                "videos": self.forced_on, "videosPerDay": self.forced_per_day, "videoEvery": self.forced_every[0],
+                "videoReward": self.cfg.getfloat("quiz", "forced_video_reward", fallback=2),
+                "focusShare": round(self.rules.focus_share * 100), "focusSubject": self.rules.focus_subject}
 
     def parent_save_settings(self, body):
         """家长面板改设置：写回 config.local.ini（保留注释），马上换新题库，不用重启。"""
@@ -646,12 +649,32 @@ class Watcher:
             changes[("limits", "daily_minutes")] = str(max(0, min(600, int(body["dailyMinutes"]))))
         if "dailyEarnCap" in body:
             changes[("quiz", "daily_earn_cap")] = str(max(0, min(600, int(body["dailyEarnCap"]))))
+        num = lambda key, lo, hi: max(lo, min(hi, float(body[key])))
+        for key, opt, hi in (("rewardEasy", "reward_easy", 30), ("rewardMedium", "reward_medium", 30),
+                             ("rewardHard", "reward_hard", 30), ("rewardReading", "reward_reading", 30),
+                             ("videoReward", "forced_video_reward", 30)):
+            if key in body:
+                changes[("quiz", opt)] = f"{num(key, 0, hi):g}"
+        if "videos" in body:
+            changes[("quiz", "forced_videos")] = "true" if body["videos"] else "false"
+        if "videosPerDay" in body:
+            changes[("quiz", "forced_videos_per_day")] = str(int(num("videosPerDay", 0, 50)))
+        if "videoEvery" in body:
+            n = str(int(num("videoEvery", 1, 100)))
+            changes[("quiz", "forced_video_min_questions")] = changes[("quiz", "forced_video_max_questions")] = n
+        if "focusShare" in body:
+            changes[("quiz", "focus_share")] = f"{num('focusShare', 0, 100) / 100:g}"
         with self.lock:
             write_config(changes)
             for (sec, key), value in changes.items():
                 self.cfg.set(sec, key, value)
             self.limit = self.cfg["limits"].getint("daily_minutes", 60)
             self.rules = Rules.from_config(self.cfg)
+            self.forced_on = self.cfg.getboolean("quiz", "forced_videos", fallback=True)
+            self.forced_per_day = self.cfg.getint("quiz", "forced_videos_per_day", fallback=3)
+            self.forced_every = (self.cfg.getint("quiz", "forced_video_min_questions", fallback=4),
+                                 self.cfg.getint("quiz", "forced_video_max_questions", fallback=8))
+            self.next_video_after = min(self.next_video_after, self.forced_every[1])
             stats = self.engine.stats
             self.engine = QuizEngine(self.rules, self.cfg.get("quiz", "bank_dir", fallback="").strip() or None,
                                      stats_path=STATE.with_name("question_stats.json"))
@@ -766,15 +789,15 @@ class Watcher:
     def _video_pool_loop(self):
         while True:
             try:
-                ytpick.refresh_pool(self.video_channels, log=log)
+                if self.forced_on:  # 面板里随时可能打开，所以线程一直在
+                    ytpick.refresh_pool(self.video_channels, log=log)
             except Exception as e:
                 log(f"刷新科普视频池失败：{e}")
-            time.sleep(3 * 3600)
+            time.sleep(3 * 3600 if self.forced_on else 300)
 
     def start_quiz(self):
         start_quiz_server(self, self.quiz_port)
-        if self.forced_on:
-            threading.Thread(target=self._video_pool_loop, daemon=True).start()
+        threading.Thread(target=self._video_pool_loop, daemon=True).start()
         threading.Thread(target=self.enforce_loop, daemon=True).start()
         log(f"答题屏保已启用，答题页端口 {self.quiz_port}，题库 {len(self.engine.static)} 道选择题 + 数学自动出题")
 
