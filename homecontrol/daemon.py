@@ -95,6 +95,7 @@ class Watcher:
         self.video_stay = False
         self.video_id = None
         self.video_away = 0
+        self.video_abandoned = self.video_failed = False  # 必看视频没看完 / 没放出来：不给奖励
         self.pause_open = False  # 家长暂停期间给电视开了网，到点要补断
         # 必看科普视频：答几道题后随机插一个，在电视自带的 YouTube 应用里放，不能跳过
         self.video_mode = None  # "youtube" 表示正在放必看视频
@@ -151,7 +152,8 @@ class Watcher:
 
     def remaining(self, state):
         q = state["quiz"]
-        return self.limit + q["earned"] - q["penalty"] - self.used(state)
+        # bonus：看完必看视频的奖励，单独记，不占答题成绩（不算进每天答题上限）
+        return self.limit + q["earned"] + q.get("bonus", 0) - q["penalty"] - self.used(state)
 
     def measure(self):
         """问路由器、FRITZ!Box 和电视这一分钟的使用情况。这些请求很慢（偶尔超时 10 秒以上），
@@ -199,6 +201,7 @@ class Watcher:
         detail = ", ".join(f"{n} {mins.get(n, 0)}" for n in self.track)
         q = state["quiz"]
         bonus = f"，答题 +{q['earned']} -{q['penalty']}" if q["earned"] or q["penalty"] else ""
+        bonus += f"，视频奖励 +{q['bonus']:g}" if q.get("bonus") else ""
         log(f"今日 {total}/{self.limit} 分钟 ({detail}){bonus}，余额 {self.remaining(state)}")
         if self.quiz_on:
             return self.lock_transition(state)
@@ -392,6 +395,7 @@ class Watcher:
                 s["video_seconds"] = max(0, s.get("video_seconds", 0) - video["seconds"])
                 s["videos_seen"] = [x for x in s.get("videos_seen", []) if x != video["id"]]
                 save_state(s)
+            self.video_failed = True
             self.video_until = 1
 
         def go():
@@ -440,7 +444,8 @@ class Watcher:
             if self.video_away >= VIDEO_AWAY_CHECKS:
                 self.video_away = 0
                 if self.video_relaunches >= 5:
-                    log("必看视频：多次离开 YouTube，结束")
+                    log("必看视频：多次离开 YouTube，结束（没看完，不给奖励）")
+                    self.video_abandoned = True
                     return True
                 self.video_relaunches += 1
                 left = int(self.video_until - now)
@@ -464,7 +469,17 @@ class Watcher:
             self.video_until = 0
             self.video_mode = None
             self.last_heartbeat = 0
-            log("必看视频看完了，回答题页")
+            reward = self.cfg.getfloat("quiz", "forced_video_reward", fallback=2)
+            if reward and not self.video_abandoned and not self.video_failed:
+                with self.lock:
+                    state = load_state()
+                    state["quiz"]["bonus"] = state["quiz"].get("bonus", 0) + reward
+                    action = self.lock_transition(state) if self.quiz_on else None
+                    save_state(state)
+                    log(f"必看视频看完了，奖励 +{reward:g} 分钟，余额 {self.remaining(state)}")
+                self.apply_router(action)
+            self.video_abandoned = self.video_failed = False
+            log("必看视频结束，回答题页")
             app = self.cfg.get("quiz", "tv_app", fallback="").strip()
             try:
                 if tv and tv.power_state() == "on":

@@ -647,7 +647,9 @@ class ForcedVideoTest(VideoTests):
         with mock.patch.object(d.time, "sleep"):
             self.w.check_video()
         self.assertIsNone(self.w.video_mode)
-        self.w._set_tv_internet.assert_called_with(True)
+        self.w._set_tv_internet.assert_any_call(True)
+        q = d.load_state()["quiz"]
+        self.assertEqual((q.get("bonus"), q["earned"]), (2, 0))  # 看完奖励 2 分钟，单独记，不算答题成绩
         self.w.tv.close_youtube.assert_called_once()
         self.w.tv.launch_app.assert_called_with("X.Y")
         self.assertEqual(d.load_state()["forced_videos"], 1)
