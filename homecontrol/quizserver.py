@@ -41,8 +41,8 @@ class QuizHandler(BaseHTTPRequestHandler):
         self._send(code, json.dumps(obj, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
 
     def _parent(self):
-        """家长面板只给家长的电脑用（[quiz] parent_ips），电视和孩子的设备打不开。"""
-        if self.client_address[0] in self.host.parent_ips:
+        """家长面板只给家长的设备用（[quiz] parent_ips / parent_macs），电视和孩子的设备打不开。"""
+        if self.host.is_parent(self.client_address[0]):
             return True
         self._json({"error": "只有家长的电脑能打开家长面板"}, 403)
         return False

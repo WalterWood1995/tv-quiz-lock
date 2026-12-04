@@ -87,6 +87,9 @@ class Watcher:
         self.pause_until = 0  # 家长面板暂停刷题：到这个时间前不调答题页、不计电视时间
         self.parent_ips = {ip.strip() for ip in cfg.get("quiz", "parent_ips", fallback=(
             "127.0.0.1, 192.168.178.113, 192.168.178.44, 192.168.178.46")).split(",") if ip.strip()}
+        # 家长的手机：IP 会变，所以按 MAC 认（经放大器时前 3 段会被改写，只比后 3 段）
+        self.parent_macs = {m.strip().upper().replace("-", ":")[-8:] for m in
+                            cfg.get("quiz", "parent_macs", fallback="").split(",") if m.strip()}
         self.last_launch = 0
         self.video_limit = cfg.getint("quiz", "daily_video_minutes", fallback=30)
         self.gesture_on = cfg.getboolean("quiz", "gesture", fallback=False)  # 实测开摄像头后平板掉线，默认关
@@ -252,6 +255,20 @@ class Watcher:
 
     def update_lock(self, state):
         self.apply_router(self.lock_transition(state))
+
+    def is_parent(self, ip):
+        if ip in self.parent_ips:
+            return True
+        if not self.parent_macs:
+            return False
+        try:  # 服务器自己的邻居表（Linux），连进来的设备一定在里面
+            for line in open("/proc/net/arp", encoding="ascii", errors="replace").read().splitlines()[1:]:
+                f = line.split()
+                if len(f) >= 4 and f[0] == ip:
+                    return f[3].upper()[-8:] in self.parent_macs
+        except OSError:
+            pass
+        return False
 
     def quiz_url(self, tv):
         return f"http://{local_ip(tv.ip)}:{self.quiz_port}/quiz"
