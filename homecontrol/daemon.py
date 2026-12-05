@@ -313,8 +313,16 @@ class Watcher:
                     continue
                 # 应用已经在前台但还没心跳：多半在扫网段找服务器（换了 IP 后要十几秒），
                 # 这时重开会让它从头再扫，永远连不上。给它 60 秒。
-                if now - self.last_launch < SCAN_GRACE and tv.app_visible(browser):
+                visible = tv.app_visible(browser)
+                if now - self.last_launch < SCAN_GRACE and visible:
                     continue
+                if visible:  # 60 秒还没心跳：页面卡在旧的服务器地址上了，关掉重开让它重新找
+                    try:
+                        tv.close_app(browser)
+                        time.sleep(2)
+                        log("答题应用在前台但连不上服务器，已关掉重开")
+                    except OSError:
+                        pass
                 self.last_launch = now
                 tv.launch_app(browser)
                 log(f"答题页不在前台，已在电视上启动 {browser}")
