@@ -30,6 +30,7 @@ SUBJECT_ZH = {"mathe": "数学", "deutsch": "德语语法和词汇", "sachunterr
 PORT = 8765
 QUIZ_PORT = 8767
 HEARTBEAT_TIMEOUT = 12  # 答题页超过这么多秒没心跳，就认为被切走了
+SCAN_GRACE = 60         # 答题应用在前台但没心跳时，最多等这么久再重开
 RELAUNCH_GAP = 15       # 两次重新打开答题页之间至少间隔
 VIDEOS = Path(__file__).resolve().parent.parent / "assets" / "videos.json"  # 家长批准的视频，只放这些
 VIDEO_MARGIN = 30       # 缓冲、广告的余量（秒），到点就断网
@@ -309,6 +310,10 @@ class Watcher:
                 browser = browser or next((b for b in BROWSER_IDS if tv.app_visible(b) is not None), None)
                 if browser is None:
                     log("电视上找不到答题应用或浏览器")
+                    continue
+                # 应用已经在前台但还没心跳：多半在扫网段找服务器（换了 IP 后要十几秒），
+                # 这时重开会让它从头再扫，永远连不上。给它 60 秒。
+                if now - self.last_launch < SCAN_GRACE and tv.app_visible(browser):
                     continue
                 self.last_launch = now
                 tv.launch_app(browser)
