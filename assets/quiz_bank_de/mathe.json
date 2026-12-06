@@ -2896,5 +2896,185 @@
   "hint": "15 Brötchen sind wie oft so viele wie 5 Brötchen?",
   "explanation": "15 : 5 = 3, also kostet alles dreimal so viel: 3 · 2 € = 6 €.",
   "more": "Du kannst auch erst den Preis für ein Brötchen ausrechnen: 2 € : 5 = 0,40 €. Mal 15 kommst du ebenfalls auf 6 €."
+ },
+ {
+  "id": "de-mathe-162",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Welche Zahl kommt direkt vor 40?",
+  "options": [
+   "41",
+   "30",
+   "39",
+   "38"
+  ],
+  "answer": "C",
+  "hint": "Zähle von 40 aus einen Schritt rückwärts.",
+  "explanation": "Vor 40 kommt 39, denn 39 + 1 = 40.",
+  "more": "Die Zahl direkt davor heißt Vorgänger, die Zahl direkt danach Nachfolger. Der Vorgänger von 40 ist 39, der Nachfolger ist 41."
+ },
+ {
+  "id": "de-mathe-163",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Ein Dutzend Eier sind wie viele Eier?",
+  "options": [
+   "10",
+   "12",
+   "6",
+   "20"
+  ],
+  "answer": "B",
+  "hint": "Dieses Wort benutzt man oft für eine bestimmte Stückzahl, zum Beispiel bei Eiern.",
+  "explanation": "Ein Dutzend bedeutet 12 Stück.",
+  "more": "Ein halbes Dutzend sind 6 Stück. Ein Dutzend Dutzend nennt man sogar ein Gros, das sind 144 Stück!"
+ },
+ {
+  "id": "de-mathe-164",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Tim spart jede Woche 2 € Taschengeld. Nach wie vielen Wochen hat er 14 € gespart?",
+  "options": [
+   "6 Wochen",
+   "8 Wochen",
+   "12 Wochen",
+   "7 Wochen"
+  ],
+  "answer": "D",
+  "hint": "Wie oft passen 2 € in 14 €?",
+  "explanation": "2 € · 7 = 14 €, also 14 : 2 = 7. Tim braucht 7 Wochen.",
+  "more": "Wer regelmäßig etwas zur Seite legt, kann auch teure Wünsche erfüllen. Ein Jahr hat 52 Wochen, das wären dann schon 104 €."
+ },
+ {
+  "id": "de-mathe-165",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl bedeutet die römische Zahl XII?",
+  "options": [
+   "12",
+   "7",
+   "21",
+   "102"
+  ],
+  "answer": "A",
+  "hint": "X ist die römische Zehn, I ist die römische Eins.",
+  "explanation": "X ist 10 und II ist 2, zusammen ergibt das 12.",
+  "more": "Römische Zahlen siehst du auf Uhren und an alten Gebäuden. Das Jahr 2024 schreibt man zum Beispiel MMXXIV."
+ },
+ {
+  "id": "de-mathe-166",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Die erste Schulstunde beginnt um 8:00 Uhr und dauert 45 Minuten. Danach ist 15 Minuten Pause. Wann beginnt die zweite Stunde?",
+  "options": [
+   "8:45 Uhr",
+   "9:15 Uhr",
+   "9:00 Uhr",
+   "8:15 Uhr"
+  ],
+  "answer": "C",
+  "hint": "Rechne erst die Stunde und dann die Pause zur Anfangszeit dazu.",
+  "explanation": "45 + 15 = 60 Minuten, das ist genau eine Stunde. Also beginnt die zweite Stunde um 9:00 Uhr.",
+  "more": "Eine Stunde hat 60 Minuten. Zwei Schulstunden à 45 Minuten dauern zusammen 90 Minuten, das sind anderthalb Stunden."
+ },
+ {
+  "id": "de-mathe-167",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Am Morgen sind es −3 °C. Mittags sind es 5 °C. Um wie viele Grad ist es wärmer geworden?",
+  "options": [
+   "2 Grad",
+   "8 Grad",
+   "3 Grad",
+   "5 Grad"
+  ],
+  "answer": "B",
+  "hint": "Zähle erst von −3 bis 0 und dann von 0 bis 5.",
+  "explanation": "Von −3 °C bis 0 °C sind es 3 Grad, von 0 °C bis 5 °C noch einmal 5 Grad. 3 + 5 = 8.",
+  "more": "Bei 0 °C gefriert Wasser zu Eis. Bei Minusgraden gibt es deshalb Frost und manchmal glatte Straßen."
+ },
+ {
+  "id": "de-mathe-168",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl kommt als Nächstes? 5, 10, 20, 40, …",
+  "options": [
+   "80",
+   "60",
+   "50",
+   "45"
+  ],
+  "answer": "A",
+  "hint": "Prüfe, wie du von einer Zahl zur nächsten kommst.",
+  "explanation": "Jede Zahl wird verdoppelt: 5 · 2 = 10, 10 · 2 = 20, 20 · 2 = 40, 40 · 2 = 80.",
+  "more": "Wenn man immer wieder verdoppelt, wachsen Zahlen rasend schnell: 1, 2, 4, 8, 16, 32, 64, 128 …"
+ },
+ {
+  "id": "de-mathe-169",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Ein Lkw hat 3 t Sand geladen. Wie viele Kilogramm sind das?",
+  "options": [
+   "300 kg",
+   "30.000 kg",
+   "30 kg",
+   "3.000 kg"
+  ],
+  "answer": "D",
+  "hint": "Überlege, wie viele Kilogramm eine Tonne hat.",
+  "explanation": "1 t = 1.000 kg, also sind 3 t = 3 · 1.000 kg = 3.000 kg.",
+  "more": "Ein Kleinwagen wiegt etwa eine Tonne. Ein Afrikanischer Elefant kann sogar bis zu 6 Tonnen schwer werden."
+ },
+ {
+  "id": "de-mathe-170",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Ein Klassenzimmer ist 9 m lang und 7 m breit. Wie groß ist seine Fläche?",
+  "options": [
+   "32 m²",
+   "16 m²",
+   "63 m²",
+   "49 m²"
+  ],
+  "answer": "C",
+  "hint": "Bei der Fläche rechnest du Länge mal Breite.",
+  "explanation": "9 m · 7 m = 63 m². Die Fläche misst man in Quadratmetern.",
+  "more": "Den Umfang rechnest du anders: 2 · 9 m + 2 · 7 m = 32 m. Die Fläche misst man in Quadratmetern, die Länge in Metern."
+ },
+ {
+  "id": "de-mathe-171",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie viele Tausender ergeben zusammen eine Million?",
+  "options": [
+   "100",
+   "1.000",
+   "10.000",
+   "100.000"
+  ],
+  "answer": "B",
+  "hint": "Eine Million schreibt man mit sechs Nullen.",
+  "explanation": "1.000 · 1.000 = 1.000.000. Also sind 1.000 Tausender eine Million.",
+  "more": "Eine Million Sekunden sind fast 12 Tage. Eine Milliarde Sekunden sind schon über 31 Jahre!"
  }
 ]

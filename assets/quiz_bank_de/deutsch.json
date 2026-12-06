@@ -3778,5 +3778,185 @@
   "hint": "Denke an Rotkäppchen oder Hänsel und Gretel.",
   "explanation": "Viele Märchen beginnen mit „Es war einmal …“. Ein Brief beginnt mit einer Anrede, ein Rezept mit einer Zutatenliste.",
   "more": "Die Brüder Grimm haben im 19. Jahrhundert viele deutsche Märchen gesammelt und aufgeschrieben, zum Beispiel „Aschenputtel“ und „Der Froschkönig“."
+ },
+ {
+  "id": "de-deutsch-211",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Mit welchem Buchstaben beginnt das Wort „Esel“?",
+  "options": [
+   "A",
+   "S",
+   "L",
+   "E"
+  ],
+  "answer": "D",
+  "hint": "Sprich das Wort langsam und höre auf den ersten Laut.",
+  "explanation": "„Esel“ beginnt mit dem Buchstaben E.",
+  "more": "E ist ein Selbstlaut (Vokal). Die anderen Selbstlaute sind A, I, O und U."
+ },
+ {
+  "id": "de-deutsch-212",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Wort entsteht, wenn du „Zahn“ und „Bürste“ zusammensetzt?",
+  "options": [
+   "Bürstezahn",
+   "Zahnbürst",
+   "Zahnbürste",
+   "Zahnenbürste"
+  ],
+  "answer": "C",
+  "hint": "Das erste Wort kommt vorne, das zweite Wort hinten – ohne Lücke.",
+  "explanation": "Zahn + Bürste ergibt „Zahnbürste“. Beide Wörter werden zusammengeschrieben.",
+  "more": "Bei zusammengesetzten Nomen bestimmt das letzte Wort den Artikel: die Bürste, also die Zahnbürste."
+ },
+ {
+  "id": "de-deutsch-213",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Wie trennt man „Wiese“ richtig?",
+  "options": [
+   "Wie-se",
+   "Wi-ese",
+   "Wies-e",
+   "Wies-se"
+  ],
+  "answer": "A",
+  "hint": "Sprich das Wort langsam und klatsche die Silben.",
+  "explanation": "„Wiese“ hat zwei Silben: Wie-se. Die Buchstaben ie bleiben zusammen.",
+  "more": "Beim Trennen bleiben die Buchstaben ie immer zusammen. Klatschen hilft dir: Wie-se, zwei Klatscher, zwei Silben."
+ },
+ {
+  "id": "de-deutsch-214",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort ist das Bindewort (die Konjunktion) im Satz? „Ich bleibe zu Hause, weil es regnet.“",
+  "options": [
+   "bleibe",
+   "weil",
+   "Hause",
+   "regnet"
+  ],
+  "answer": "B",
+  "hint": "Das Wort verbindet zwei Satzteile und nennt einen Grund.",
+  "explanation": "„weil“ verbindet den Hauptsatz mit dem Nebensatz und nennt den Grund.",
+  "more": "Weitere Bindewörter sind „und“, „aber“, „denn“ und „dass“. Vor „weil“ steht immer ein Komma."
+ },
+ {
+  "id": "de-deutsch-215",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort bedeutet fast dasselbe wie „rennen“?",
+  "options": [
+   "schlafen",
+   "sitzen",
+   "warten",
+   "flitzen"
+  ],
+  "answer": "D",
+  "hint": "Gesucht ist ein Wort für sehr schnelles Laufen.",
+  "explanation": "„Flitzen“ heißt schnell laufen oder fahren – fast wie rennen.",
+  "more": "Wörter mit ähnlicher Bedeutung nennt man Synonyme. Zu „schön“ passen zum Beispiel „hübsch“ und „prächtig“."
+ },
+ {
+  "id": "de-deutsch-216",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was ist das Grundwort im zusammengesetzten Nomen „Gartentor“?",
+  "options": [
+   "Garten",
+   "Gart",
+   "Tor",
+   "Tore"
+  ],
+  "answer": "C",
+  "hint": "Das Grundwort steht am Ende und sagt, was die Sache im Kern ist.",
+  "explanation": "Ein Gartentor ist ein Tor, deshalb ist „Tor“ das Grundwort. „Garten“ ist das Bestimmungswort.",
+  "more": "Das Grundwort bestimmt auch den Artikel: das Tor, also das Gartentor. So findest du bei langen Wörtern leicht den Artikel."
+ },
+ {
+  "id": "de-deutsch-217",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie lautet die Grundform (Infinitiv) von „sie liest“?",
+  "options": [
+   "liest",
+   "lesen",
+   "las",
+   "lesst"
+  ],
+  "answer": "B",
+  "hint": "Die Grundform steht im Wörterbuch und hört mit -en auf.",
+  "explanation": "Die Grundform heißt „lesen“: ich lese, du liest, sie liest.",
+  "more": "Im Wörterbuch suchst du ein Verb immer unter der Grundform. „Sie liest“ findest du also unter „lesen“."
+ },
+ {
+  "id": "de-deutsch-218",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie heißt „er läuft“ im Futur?",
+  "options": [
+   "er wird laufen",
+   "er ist gelaufen",
+   "er lief",
+   "er läuft gerade"
+  ],
+  "answer": "A",
+  "hint": "Das Futur bildest du mit einer Form von „werden“ und der Grundform.",
+  "explanation": "Das Futur besteht aus „werden“ und der Grundform des Verbs: er wird laufen.",
+  "more": "Das Futur sagt, was in der Zukunft passiert. Oft reicht auch die Gegenwart mit Zeitangabe: „Morgen läuft er einen Marathon.“"
+ },
+ {
+  "id": "de-deutsch-219",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort schreibt man mit Doppelvokal?",
+  "options": [
+   "Mehl",
+   "Mond",
+   "Mut",
+   "Meer"
+  ],
+  "answer": "D",
+  "hint": "Suche das Wort mit zwei gleichen Selbstlauten hintereinander.",
+  "explanation": "„Meer“ schreibt man mit zwei e. „Mehl“ hat ein Dehnungs-h, „Mond“ und „Mut“ haben ein einfaches o und u.",
+  "more": "Doppelvokale gibt es nur bei aa, ee und oo: Paar, See, Boot. Du hörst sie als langen Selbstlaut."
+ },
+ {
+  "id": "de-deutsch-220",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz ist im Perfekt richtig gebildet?",
+  "options": [
+   "Wir haben gestern ins Kino gegangen.",
+   "Wir sind gestern ins Kino gehen.",
+   "Wir sind gestern ins Kino gegangen.",
+   "Wir haben gestern ins Kino gegehen."
+  ],
+  "answer": "C",
+  "hint": "Bei Verben der Bewegung braucht das Perfekt oft eine andere Hilfsform als bei „spielen“.",
+  "explanation": "Bei „gehen“ bildet man das Perfekt mit „sein“: sind … gegangen.",
+  "more": "Auch bei „fahren“, „laufen“ und „fliegen“ nimmt man „sein“: Ich bin gefahren, du bist gelaufen, er ist geflogen."
  }
 ]
