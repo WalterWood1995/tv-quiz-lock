@@ -3778,5 +3778,185 @@
   "hint": "Das Gegenteil davon ist die Stelle, an der der Fluss entspringt.",
   "explanation": "Dort, wo ein Fluss ins Meer fließt, ist seine Mündung. Seinen Anfang nennt man Quelle.",
   "more": "Der Rhein entspringt in den Schweizer Alpen und mündet in den Niederlanden in die Nordsee. Auf dem Weg dorthin fließt er durch viele Städte."
+ },
+ {
+  "id": "de-sachunterricht-211",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Von welchem Tier stammt die Wolle für Pullover?",
+  "options": [
+   "Kuh",
+   "Huhn",
+   "Schaf",
+   "Schwein"
+  ],
+  "answer": "C",
+  "hint": "Dieses Tier wird auf der Weide einmal im Jahr geschoren.",
+  "explanation": "Aus dem Fell von Schafen macht man Wolle.",
+  "more": "Aus der Wolle werden Garn, Socken und Pullover gemacht. Schafe werden meistens einmal im Jahr geschoren."
+ },
+ {
+  "id": "de-sachunterricht-212",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Wie nennt man ein junges Pferd?",
+  "options": [
+   "Kalb",
+   "Ferkel",
+   "Lamm",
+   "Fohlen"
+  ],
+  "answer": "D",
+  "hint": "Denke an Pferde auf der Koppel und ihre Kleinen.",
+  "explanation": "Ein junges Pferd heißt Fohlen. Kuhkinder sind Kälber, Schweinekinder Ferkel und Schafkinder Lämmer.",
+  "more": "Ein Fohlen kann schon kurz nach der Geburt stehen und laufen. Pferde sind nämlich Fluchttiere."
+ },
+ {
+  "id": "de-sachunterricht-213",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welcher Vogel fliegt im Herbst in den warmen Süden?",
+  "options": [
+   "Storch",
+   "Spatz",
+   "Stadttaube",
+   "Haushuhn"
+  ],
+  "answer": "A",
+  "hint": "Manche Vögel finden im Winter bei uns kaum Futter und ziehen weg.",
+  "explanation": "Störche sind Zugvögel: Sie fliegen im Herbst nach Süden und kommen im Frühling zurück.",
+  "more": "Viele Störche fliegen bis nach Afrika. Kraniche und Gänse erkennst du am Himmel an ihrer V-Form."
+ },
+ {
+  "id": "de-sachunterricht-214",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man Regen, Schnee und Hagel zusammen?",
+  "options": [
+   "Luftdruck",
+   "Niederschlag",
+   "Nebel",
+   "Verdunstung"
+  ],
+  "answer": "B",
+  "hint": "Das Wasser fällt aus den Wolken nach unten.",
+  "explanation": "Alles Wasser, das aus Wolken zur Erde fällt, heißt Niederschlag.",
+  "more": "Mit einem Regenmesser misst man Niederschlag. 1 Liter pro Quadratmeter entspricht 1 Millimeter Regenhöhe."
+ },
+ {
+  "id": "de-sachunterricht-215",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man es, wenn kochendes Wasser zu Wasserdampf wird?",
+  "options": [
+   "Gefrieren",
+   "Schmelzen",
+   "Verdampfen",
+   "Kondensieren"
+  ],
+  "answer": "C",
+  "hint": "Beim Kochen steigt etwas Heißes nach oben.",
+  "explanation": "Bei 100 °C verdampft Wasser: Es wird gasförmig.",
+  "more": "Kühlt Wasserdampf wieder ab, wird er flüssig. Das heißt Kondensieren – so beschlägt zum Beispiel der Spiegel im Bad."
+ },
+ {
+  "id": "de-sachunterricht-216",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Stadt ist die Hauptstadt von Nordrhein-Westfalen?",
+  "options": [
+   "Köln",
+   "Dortmund",
+   "Essen",
+   "Düsseldorf"
+  ],
+  "answer": "D",
+  "hint": "Die größte Stadt des Landes ist es nicht.",
+  "explanation": "Düsseldorf liegt am Rhein und ist die Landeshauptstadt von Nordrhein-Westfalen.",
+  "more": "Die größte Stadt in Nordrhein-Westfalen ist Köln mit dem berühmten Dom. Auch Köln liegt am Rhein."
+ },
+ {
+  "id": "de-sachunterricht-217",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Lebewesen ist weder Pflanze noch Tier?",
+  "options": [
+   "Moos",
+   "Pilz",
+   "Farn",
+   "Eiche"
+  ],
+  "answer": "B",
+  "hint": "Dieses Lebewesen hat kein grünes Blattgrün und kann sich nicht bewegen.",
+  "explanation": "Pilze bilden eine eigene Gruppe. Sie machen keine Fotosynthese wie Pflanzen und bewegen sich nicht wie Tiere.",
+  "more": "Der Hut, den du im Wald siehst, ist nur der Fruchtkörper. Der eigentliche Pilz wächst als feines Geflecht im Boden."
+ },
+ {
+  "id": "de-sachunterricht-218",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Land grenzt im Norden an Deutschland?",
+  "options": [
+   "Dänemark",
+   "Polen",
+   "Schweiz",
+   "Belgien"
+  ],
+  "answer": "A",
+  "hint": "Schau auf die Karte: Von Schleswig-Holstein aus geht es nach oben.",
+  "explanation": "Im Norden grenzt Deutschland an Dänemark. Polen liegt im Osten, die Schweiz im Süden, Belgien im Westen.",
+  "more": "Deutschland hat neun Nachbarländer: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande."
+ },
+ {
+  "id": "de-sachunterricht-219",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Gas macht den größten Teil der Luft aus?",
+  "options": [
+   "Sauerstoff",
+   "Kohlenstoffdioxid",
+   "Stickstoff",
+   "Wasserstoff"
+  ],
+  "answer": "C",
+  "hint": "Es ist nicht das Gas, das wir zum Atmen brauchen.",
+  "explanation": "Luft besteht zu rund vier Fünfteln aus Stickstoff. Sauerstoff macht nur etwa ein Fünftel aus.",
+  "more": "Den Stickstoff atmen wir einfach wieder aus. Sauerstoff produzieren vor allem Pflanzen und Algen."
+ },
+ {
+  "id": "de-sachunterricht-220",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man Tiere, die Pflanzen und Fleisch fressen?",
+  "options": [
+   "Pflanzenfresser",
+   "Fleischfresser",
+   "Aasfresser",
+   "Allesfresser"
+  ],
+  "answer": "D",
+  "hint": "Denk an Wildschweine: Sie fressen Eicheln und auch Würmer.",
+  "explanation": "Allesfresser wie Wildschwein, Bär und Mensch essen pflanzliche und tierische Nahrung.",
+  "more": "Fleischfresser wie der Löwe haben spitze Reißzähne, Pflanzenfresser wie die Kuh breite Mahlzähne. Allesfresser haben beides."
  }
 ]

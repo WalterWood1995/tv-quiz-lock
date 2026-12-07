@@ -4318,5 +4318,185 @@
   "hint": "Es ist gestern passiert, und „ride“ ist ein unregelmäßiges Verb.",
   "explanation": "Die Vergangenheitsform von „ride“ (fahren, reiten) lautet „rode“.",
   "more": "Viele häufige Verben ändern sich in der Vergangenheit unregelmäßig: go – went, eat – ate, buy – bought. Probiere, sie dir mit kleinen Sätzen zu merken!"
+ },
+ {
+  "id": "de-englisch-241",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Wolke“ auf Englisch?",
+  "options": [
+   "clock",
+   "cloud",
+   "coat",
+   "cold"
+  ],
+  "answer": "B",
+  "hint": "Sie schwebt am Himmel und kann Regen bringen.",
+  "explanation": "Wolke heißt auf Englisch „cloud“.",
+  "more": "Aus „cloud“ wird „cloudy“ – bewölkt. Auch „rain“ und „sun“ werden zu „rainy“ und „sunny“."
+ },
+ {
+  "id": "de-englisch-242",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort passt? „There ___ three apples on the table.“",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "answer": "A",
+  "hint": "Es sind mehrere Äpfel, nicht nur einer.",
+  "explanation": "Bei mehreren Dingen sagt man „there are“, bei einem Ding „there is“.",
+  "more": "Für Dinge, die es nicht gibt, sagst du „there isn't“ oder „there aren't“: There aren't any apples in the bag."
+ },
+ {
+  "id": "de-englisch-243",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Handschuhe“ auf Englisch?",
+  "options": [
+   "glasses",
+   "shoes",
+   "scarf",
+   "gloves"
+  ],
+  "answer": "D",
+  "hint": "Du trägst sie im Winter an den Händen.",
+  "explanation": "Handschuhe heißen „gloves“.",
+  "more": "„Gloves“ gibt es nur in der Mehrzahl, wie „trousers“ und „glasses“: a pair of gloves, a pair of trousers."
+ },
+ {
+  "id": "de-englisch-244",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „flat“ im britischen Englisch? „I live in a flat.“",
+  "options": [
+   "Garten",
+   "Dach",
+   "Wohnung",
+   "Fahrstuhl"
+  ],
+  "answer": "C",
+  "hint": "Viele Familien in großen Städten wohnen so, oft in einem Haus mit mehreren Parteien.",
+  "explanation": "„A flat“ ist im britischen Englisch eine Wohnung.",
+  "more": "Die Amerikaner sagen „apartment“ dazu. Ein ganzes Haus heißt auf Englisch „house“."
+ },
+ {
+  "id": "de-englisch-245",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort passt? „He ___ his homework every day.“",
+  "options": [
+   "does",
+   "do",
+   "doing",
+   "doed"
+  ],
+  "answer": "A",
+  "hint": "Bei he, she und it bekommt das Verb eine besondere Form.",
+  "explanation": "Bei he, she und it heißt es „does“: He does his homework.",
+  "more": "Auch „have“ wird zu „has“: He has a dog. Merk dir: Bei he, she, it muss ein -s mit!"
+ },
+ {
+  "id": "de-englisch-246",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet „I'm afraid of spiders.“?",
+  "options": [
+   "Ich mag Spinnen.",
+   "Ich habe eine Spinne gesehen.",
+   "Ich fange Spinnen.",
+   "Ich habe Angst vor Spinnen."
+  ],
+  "answer": "D",
+  "hint": "„Afraid“ beschreibt ein Gefühl, das nicht angenehm ist.",
+  "explanation": "„I'm afraid of …“ heißt „Ich habe Angst vor …“.",
+  "more": "Spinne heißt „spider“, Schlange „snake“. Mit „I'm not afraid of …“ sagst du, dass du vor etwas keine Angst hast."
+ },
+ {
+  "id": "de-englisch-247",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet „lift“ im britischen Englisch?",
+  "options": [
+   "Treppe",
+   "Rolltreppe",
+   "Fahrstuhl",
+   "Tür"
+  ],
+  "answer": "C",
+  "hint": "Das Ding bringt dich im Hochhaus nach oben, ohne dass du Stufen steigen musst.",
+  "explanation": "Im britischen Englisch ist ein „lift“ ein Fahrstuhl.",
+  "more": "In den USA sagt man „elevator“. Die Treppe heißt „stairs“ und die Rolltreppe „escalator“."
+ },
+ {
+  "id": "de-englisch-248",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „An elephant is ___ than a mouse.“",
+  "options": [
+   "big",
+   "bigger",
+   "biggest",
+   "more big"
+  ],
+  "answer": "B",
+  "hint": "Hier werden zwei Tiere miteinander verglichen.",
+  "explanation": "Beim Vergleich von zwei Dingen hängt man -er an und sagt „than“: bigger than.",
+  "more": "Für das Größte von allen nimmt man -est: the biggest. Bei „big“ wird das g verdoppelt: big, bigger, biggest."
+ },
+ {
+  "id": "de-englisch-249",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „We ___ at the zoo yesterday.“",
+  "options": [
+   "are",
+   "were",
+   "was",
+   "is"
+  ],
+  "answer": "B",
+  "hint": "Das Wort „yesterday“ zeigt, dass es schon passiert ist.",
+  "explanation": "Die Vergangenheit von „are“ ist „were“: We were at the zoo.",
+  "more": "Zu I, he, she und it passt „was“: I was, she was. Zu you, we und they passt „were“."
+ },
+ {
+  "id": "de-englisch-250",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie sagt man „Das ist Toms Fahrrad.“ richtig?",
+  "options": [
+   "This is Tom's bike.",
+   "This is Toms bike.",
+   "This is bike Tom's.",
+   "This is Tom bike."
+  ],
+  "answer": "A",
+  "hint": "Besitz zeigst du mit einem Apostroph und einem s.",
+  "explanation": "Besitz zeigt man mit 's: Tom's bike.",
+  "more": "Das gilt auch für Tiere: the dog's ball. Bei Mehrzahlwörtern auf -s steht der Apostroph hinter dem s: the girls' room."
  }
 ]
