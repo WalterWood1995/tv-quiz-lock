@@ -299,6 +299,9 @@ class Watcher:
                 continue
             try:
                 tv = self.tv or self._tv()
+                if tv is not None and tv.power_state() is None:  # 记住的是电视的另一个地址（放大器/直连），问路由器现在用哪个
+                    self.tv = None
+                    tv = self._tv()
                 if tv is None or tv.power_state() != "on":
                     continue
                 if tv.casting():  # 正在投屏：锁着也不打断，投完再调回答题页
