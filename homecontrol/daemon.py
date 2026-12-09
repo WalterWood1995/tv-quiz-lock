@@ -284,7 +284,10 @@ class Watcher:
         while True:
             time.sleep(5)
             if self.video_until:
-                self.check_video()
+                try:
+                    self.check_video()
+                except Exception as e:  # 这个线程死了答题页就再也不会被调出来
+                    log(f"检查必看视频出错：{e}")
                 continue
             if self.pause_open and not self.paused():  # 暂停到点了：锁着的话重新断网
                 self.pause_open = False

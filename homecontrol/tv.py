@@ -1,4 +1,5 @@
 """Samsung TV: power state, wake-on-LAN, and full-screen playback via DLNA (UPnP AVTransport)."""
+import http.client
 import json
 import time
 import re
@@ -22,7 +23,7 @@ class SamsungTV:
             with urllib.request.urlopen(f"http://{self.ip}:8001/api/v2/", timeout=3) as r:
                 info = json.load(r)
             return info.get("device", {}).get("PowerState", "on")
-        except OSError:
+        except (OSError, http.client.HTTPException, ValueError):
             return None
 
     def app_visible(self, app_id):
@@ -30,7 +31,7 @@ class SamsungTV:
         try:
             with urllib.request.urlopen(f"http://{self.ip}:8001/api/v2/applications/{app_id}", timeout=4) as r:
                 return bool(json.load(r).get("visible"))
-        except OSError:
+        except (OSError, http.client.HTTPException, ValueError):
             return None
 
     def launch_app(self, app_id):
@@ -55,7 +56,7 @@ class SamsungTV:
                                                   "Origin": "https://www.youtube.com"}, method="POST")  # 没有 Origin 电视回 403
             with urllib.request.urlopen(req, timeout=8) as r:
                 r.read()
-        except OSError:
+        except (OSError, http.client.HTTPException, ValueError):
             from .remote import TVRemote
             with TVRemote(self.ip, timeout=10) as remote:
                 remote.launch(YOUTUBE_APP, f"v={video_id}")
@@ -77,7 +78,7 @@ class SamsungTV:
     def close_youtube(self):
         try:
             self.close_app(YOUTUBE_APP)
-        except OSError:
+        except (OSError, http.client.HTTPException, ValueError):
             pass
 
     def wake(self):
