@@ -364,8 +364,18 @@ class ScoringTests(unittest.TestCase):
         q = mock.Mock(difficulty="easy", passage="", id="x")
         delta, message = quiz.evaluate(rules, q, True, 10, 9999, 0)
         self.assertEqual(delta, 0.5)
-        self.assertIn("0.5", message)
+        self.assertIn("30 Sekunden", message)
         self.assertEqual(quiz.evaluate(rules, q, False, 10, 0, 5)[0], -1)
+
+    def test_wrong_overrides(self):
+        import configparser
+        cfg = configparser.ConfigParser()
+        cfg.read_dict({"quiz": {"reward_easy": "0.16667", "reward_medium": "0.33333", "reward_hard": "0.66667",
+                                "wrong_easy": "0.66667", "wrong_medium": "0.5", "wrong_hard": "0.33333"}})
+        rules = quiz.Rules.from_config(cfg)
+        for d, r, w in (("easy", 0.16667, 0.66667), ("medium", 0.33333, 0.5), ("hard", 0.66667, 0.33333)):
+            q = mock.Mock(difficulty=d, passage="", id="x")
+            self.assertEqual(quiz.points(rules, q), (r, w))
 
 
 class VideoTests(unittest.TestCase):

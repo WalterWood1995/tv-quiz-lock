@@ -252,7 +252,7 @@
       title: "答题解锁", robot: "小 Robo", connecting: "正在连接…", next: "下一题 ➜", tip: "💡 提示", read: "🔊 读题", explain: "🤖 讲一讲", more: "顺便说一句：",
       unlocked: "已解锁！按遥控器上的 ⌂ 主页键继续看电视。",
       hint: "方向键选择，确认键作答；数字键 1–4 直接选 A–D。",
-      balance: "余额", minutes: "分钟", usedToday: "今日已用", earned: "答题赚得",
+      balance: "余额", minutes: "分钟", sec: "秒", usedToday: "今日已用", earned: "答题赚得",
       diffs: { easy: "简单", medium: "中等", hard: "困难" },
       wrongMinus: "答错 -", wrongFree: "答错不扣",
       offline: "连不上电脑，请稍后再试", waiting: "连接不上电脑，请稍等…",
@@ -266,7 +266,7 @@
       title: "Quiz-Pause", robot: "Robo", connecting: "Verbinde …", next: "Weiter ➜", tip: "💡 Tipp", read: "🔊 Vorlesen", explain: "🤖 Erklär mal", more: "Übrigens: ",
       unlocked: "Freigeschaltet! Drücke die ⌂ Home-Taste, um weiterzuschauen.",
       hint: "Pfeiltasten zum Auswählen, OK zum Antworten – oder Zifferntasten 1–4 für A–D.",
-      balance: "Guthaben", minutes: "Min.", usedToday: "heute genutzt", earned: "erspielt",
+      balance: "Guthaben", minutes: "Min.", sec: "Sek.", usedToday: "heute genutzt", earned: "erspielt",
       diffs: { easy: "Leicht", medium: "Mittel", hard: "Schwer" },
       wrongMinus: "falsch: -", wrongFree: "falsch: kein Abzug",
       offline: "Keine Verbindung zum Computer – bitte gleich noch einmal versuchen.",
@@ -390,8 +390,9 @@
       b.dataset.diff = d[0];
       var reward = state ? state.rewards[d[0]] : "?";
       var pen = state ? (state.penalties ? state.penalties[d[0]] : (d[0] === "easy" ? state.penaltyEasy : 0)) : "?";
-      var wrong = pen ? T.wrongMinus + pen : T.wrongFree;
-      b.innerHTML = d[1] + " +" + reward + " " + T.minutes + "<small>" + wrong + "</small>";
+      var amt = function (m) { return typeof m === "number" && m < 1 ? Math.round(m * 60) + " " + T.sec : m + " " + T.minutes; };
+      var wrong = pen ? T.wrongMinus + amt(pen) : T.wrongFree;
+      b.innerHTML = d[1] + " +" + amt(reward) + "<small>" + wrong + "</small>";
       b.onclick = function () { difficulty = d[0]; renderDiffs(); loadQuestion(); };
       box.appendChild(b);
       if (focusedDiff === d[0]) b.focus();

@@ -14,7 +14,7 @@ from pathlib import Path
 from .fritzweb import FritzWeb
 from .media import local_ip, start_server
 from .config import write_config
-from .quiz import LANGUAGES, PENALTY_FACTOR, QuizEngine, Rules
+from .quiz import LANGUAGES, PENALTY_FACTOR, QuizEngine, Rules, penalty as quiz_penalty
 from .quizserver import start_quiz_server
 from .reminder import VIDEO, build_video
 from . import ytpick
@@ -560,8 +560,8 @@ class Watcher:
     def _public_state(self, state):
         return {"locked": state["tv_locked"], "remaining": self.remaining(state), "used": self.used(state),
                 "limit": self.limit, "earnedToday": state["quiz"]["earned"],
-                "rewards": self.rules.reward, "penaltyEasy": self.rules.reward["easy"] * PENALTY_FACTOR["easy"],
-                "penalties": {d: self.rules.reward[d] * f for d, f in PENALTY_FACTOR.items()},
+                "rewards": self.rules.reward, "penaltyEasy": quiz_penalty(self.rules, "easy"),
+                "penalties": {d: quiz_penalty(self.rules, d) for d in PENALTY_FACTOR},
                 "cooldown": self.engine.cooling_down(), "lang": self.quiz_lang,
                 "forcedVideo": self.video_mode == "youtube"}
 

@@ -31,10 +31,10 @@ LANGUAGES = {
         "subjects": SUBJECTS, "difficulties": DIFFICULTIES, "math": "math", "bank": DEFAULT_BANK_DIR, "grade": 7,
         "msg": {
             "too_fast": "答得太快了，认真读题哦，这题不计时间。",
-            "correct_plus": "答对了！+{d} 分钟",
+            "correct_plus": "答对了！+{d}",
             "correct_capped": "答对了！但今天答题加时已经到上限了。",
             "wrong_free": "答错了，这档题不扣时间，看看讲解再试试。",
-            "wrong_minus": "答错了，-{d} 分钟",
+            "wrong_minus": "答错了，-{d}",
             "wrong": "答错了。",
             "expired": "题目已过期，请换一题",
             "cooldown": "先看看讲解，{s} 秒后再继续",
@@ -61,10 +61,10 @@ LANGUAGES = {
         "math": "mathe", "bank": DE_BANK_DIR, "grade": 4,
         "msg": {
             "too_fast": "Das ging zu schnell – lies die Frage genau. Diese Aufgabe zählt nicht.",
-            "correct_plus": "Richtig! +{d} Minuten",
+            "correct_plus": "Richtig! +{d}",
             "correct_capped": "Richtig! Aber das Bonus-Limit für heute ist erreicht.",
             "wrong_free": "Leider falsch. Auf dieser Stufe gibt es keinen Abzug – lies die Erklärung.",
-            "wrong_minus": "Leider falsch, -{d} Minuten",
+            "wrong_minus": "Leider falsch, -{d}",
             "wrong": "Leider falsch.",
             "expired": "Diese Frage ist abgelaufen, bitte nimm eine neue.",
             "cooldown": "Lies zuerst die Erklärung, in {s} Sekunden geht es weiter.",
@@ -553,9 +553,10 @@ class GymnasiumMathe(MathGenerator):
 @dataclass
 class Rules:
     reward: dict = field(default_factory=lambda: {"easy": 2, "medium": 4, "hard": 8})
-    penalty_easy: int = 2
+    penalty_easy: int = 2  # 旧配置项，已不用于计分
     penalty_medium: float = 0
     penalty_hard: float = 0
+    wrong: dict = field(default_factory=dict)  # 答错扣分（分钟），按难度；没配置的按分值倍数（PENALTY_FACTOR）
     reward_reading: float = 2  # 阅读理解每小题
     penalty_reading: float = 1
     focus_subject: str = ""  # 重点科目，例如 lesen
@@ -583,6 +584,7 @@ class Rules:
             penalty_easy=q.getfloat("penalty_easy", d.penalty_easy),
             penalty_medium=q.getfloat("penalty_medium", d.penalty_medium),
             penalty_hard=q.getfloat("penalty_hard", d.penalty_hard),
+            wrong={k: q.getfloat(f"wrong_{k}") for k in d.reward if q.get(f"wrong_{k}", "").strip()},
             reward_reading=q.getfloat("reward_reading", d.reward_reading),
             penalty_reading=q.getfloat("penalty_reading", d.penalty_reading),
             focus_subject=q.get("focus_subject", d.focus_subject).strip(),
@@ -607,8 +609,14 @@ def points(rules, question):
     阅读理解每小题按普通题算。"""
     if question.passage:
         return rules.reward_reading, rules.reward_reading
-    full = rules.reward[question.difficulty]
-    return full, full * PENALTY_FACTOR[question.difficulty]
+    return rules.reward[question.difficulty], penalty(rules, question.difficulty)
+
+
+def penalty(rules, difficulty):
+    """答错扣分：配置了 wrong_<难度> 就用它，否则按分值倍数。"""
+    if difficulty in rules.wrong:
+        return rules.wrong[difficulty]
+    return rules.reward[difficulty] * PENALTY_FACTOR[difficulty]
 
 
 def min_seconds(rules, question):
@@ -617,6 +625,15 @@ def min_seconds(rules, question):
         cjk = any("\u4e00" <= c <= "\u9fff" for c in question.passage[:50])
         return max(rules.min_answer_seconds, int(len(question.passage) / (rules.reading_speed / 3 if cjk else rules.reading_speed)))
     return rules.min_answer_seconds
+
+
+def amount(rules, minutes):
+    """不到 1 分钟按秒显示（10 秒），否则按分钟（2 分钟）。"""
+    de = rules.language == "de"
+    if minutes < 1:
+        sec = round(minutes * 60)
+        return f"{sec} Sekunden" if de else f"{sec} 秒"
+    return f"{minutes:g} Minuten" if de else f"{minutes:g} 分钟"
 
 
 def evaluate(rules, question, correct, elapsed, earned_today, remaining, occurrence=1):
@@ -637,12 +654,12 @@ def evaluate(rules, question, correct, elapsed, earned_today, remaining, occurre
             note = msg["repeat_reward"].format(n=occurrence, k=k)
         if rules.daily_earn_cap > 0:  # 0 = 不设上限
             delta = min(delta, max(0, rules.daily_earn_cap - earned_today))
-        return (delta, msg["correct_plus"].format(d=f"{delta:g}") + note) if delta else (0, msg["correct_capped"])
+        return (delta, msg["correct_plus"].format(d=amount(rules, delta)) + note) if delta else (0, msg["correct_capped"])
     if not penalty:
         return 0, msg["wrong_free"]
     deduct = min(penalty, max(0, remaining - rules.min_balance))
     note = msg["repeat_seen"].format(n=occurrence) if occurrence >= 3 else ""
-    return (-deduct, msg["wrong_minus"].format(d=f"{deduct:g}") + note) if deduct else (0, msg["wrong"] + note)
+    return (-deduct, msg["wrong_minus"].format(d=amount(rules, deduct)) + note) if deduct else (0, msg["wrong"] + note)
 
 
 class QuizEngine:
