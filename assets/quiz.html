@@ -368,8 +368,9 @@
   function renderState(s) {
     state = s;
     if (forced && !s.forcedVideo) { location.reload(); return; }  // 视频放完或没放成：回到出题
-    var html = T.balance + " <b>" + s.remaining + "</b> " + T.minutes + "<br>" + T.usedToday + " " + s.used + "/" + s.limit;
-    if (s.earnedToday) html += " · " + T.earned + " " + s.earnedToday;
+    var sec = function (m) { return Math.round(m * 60); };
+    var html = T.balance + " <b>" + sec(s.remaining) + "</b> " + T.sec + "<br>" + T.usedToday + " " + sec(s.used) + "/" + sec(s.limit) + " " + T.sec;
+    if (s.earnedToday) html += " · " + T.earned + " " + Math.round(s.earnedToday * 60) + " " + T.sec;
     $("status").innerHTML = html;
     $("unlocked").style.display = s.locked ? "none" : "block";
     renderDiffs();
@@ -390,7 +391,7 @@
       b.dataset.diff = d[0];
       var reward = state ? state.rewards[d[0]] : "?";
       var pen = state ? (state.penalties ? state.penalties[d[0]] : (d[0] === "easy" ? state.penaltyEasy : 0)) : "?";
-      var amt = function (m) { return typeof m === "number" && m < 1 ? Math.round(m * 60) + " " + T.sec : m + " " + T.minutes; };
+      var amt = function (m) { return typeof m === "number" ? Math.round(m * 60) + " " + T.sec : m; };
       var wrong = pen ? T.wrongMinus + amt(pen) : T.wrongFree;
       b.innerHTML = d[1] + " +" + amt(reward) + "<small>" + wrong + "</small>";
       b.onclick = function () { difficulty = d[0]; renderDiffs(); loadQuestion(); };

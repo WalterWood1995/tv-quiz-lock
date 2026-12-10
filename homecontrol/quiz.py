@@ -40,12 +40,12 @@ LANGUAGES = {
             "cooldown": "先看看讲解，{s} 秒后再继续",
             "streak": " 连续答错 3 题了，先看讲解，1 分钟后再继续。",
             "repeat_reward": "（这题第 {n} 次出现，奖励只有 1/{k}）",
-            "skipped": "跳过了，-{d} 分钟。先看完讲解，{s} 秒后才能继续。",
+            "skipped": "跳过了，-{d}。先看完讲解，{s} 秒后才能继续。",
             "must_read": "先看完讲解，还有 {s} 秒",
             "repeat_penalty": "（这题第 {n} 次出现，答错扣一半分值）",
             "repeat_seen": "（这题第 {n} 次出现）",
             "reading_held": " 这篇还有 {n} 道小题，全部答完再算总成绩。",
-            "reading_total": " 这篇答完了：{c}/{n} 道对，总成绩 {d} 分钟。",
+            "reading_total": " 这篇答完了：{c}/{n} 道对，总成绩 {d}。",
         },
     },
     "de": {
@@ -70,12 +70,12 @@ LANGUAGES = {
             "cooldown": "Lies zuerst die Erklärung, in {s} Sekunden geht es weiter.",
             "streak": " Drei Fehler hintereinander – lies die Erklärung, in 1 Minute geht es weiter.",
             "repeat_reward": " (Diese Aufgabe kommt zum {n}. Mal – nur 1/{k} der Belohnung.)",
-            "skipped": "Übersprungen, −{d} Minuten. Lies die Erklärung, in {s} Sekunden geht es weiter.",
+            "skipped": "Übersprungen, −{d}. Lies die Erklärung, in {s} Sekunden geht es weiter.",
             "must_read": "Lies zuerst die Erklärung, noch {s} Sekunden.",
             "repeat_penalty": " (Diese Aufgabe kommt zum {n}. Mal – Fehler kostet die Hälfte des Werts.)",
             "repeat_seen": " (Diese Aufgabe kommt zum {n}. Mal.)",
             "reading_held": " Zu diesem Text kommen noch {n} Fragen – abgerechnet wird erst am Ende.",
-            "reading_total": " Text geschafft: {c} von {n} richtig, zusammen {d} Minuten.",
+            "reading_total": " Text geschafft: {c} von {n} richtig, zusammen {d}.",
         },
     },
 }
@@ -628,12 +628,9 @@ def min_seconds(rules, question):
 
 
 def amount(rules, minutes):
-    """不到 1 分钟按秒显示（10 秒），否则按分钟（2 分钟）。"""
-    de = rules.language == "de"
-    if minutes < 1:
-        sec = round(minutes * 60)
-        return f"{sec} Sekunden" if de else f"{sec} 秒"
-    return f"{minutes:g} Minuten" if de else f"{minutes:g} 分钟"
+    """答题页一律按秒显示。"""
+    sec = round(minutes * 60)
+    return f"{sec} Sekunden" if rules.language == "de" else f"{sec} 秒"
 
 
 def evaluate(rules, question, correct, elapsed, earned_today, remaining, occurrence=1):
@@ -747,7 +744,7 @@ class QuizEngine:
         delta = -min(cost, max(0, remaining - self.rules.min_balance)) if remaining is not None else 0
         return self._hold(q, {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation,
                               "more": q.more, "delta": delta, "wait": wait,
-                              "message": self.lang["msg"]["skipped"].format(s=wait, d=f"{-delta:g}")}, remaining)
+                              "message": self.lang["msg"]["skipped"].format(s=wait, d=amount(self.rules, -delta))}, remaining)
 
     def _hold(self, q, result, remaining):
         """阅读理解：每道小题的加减分先记着，整篇的小题全部答完才一次算总成绩。"""
@@ -764,7 +761,7 @@ class QuizEngine:
             total = -min(-total, max(0, remaining - self.rules.min_balance))
         result["delta"] = total
         result["message"] += msg["reading_total"].format(c=sum(1 for c, _ in self.held if c), n=len(self.held),
-                                                         d=f"{total:+g}")
+                                                         d=("+" if total >= 0 else "-") + amount(self.rules, abs(total)))
         self.held = []
         return result
 
