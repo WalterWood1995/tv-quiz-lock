@@ -43,3 +43,36 @@ def play(tv_ip, video_id, name="Quiz"):
     _post(f"{API}/bc/bind?" + urllib.parse.urlencode(q),
           {"count": "1", "ofs": "0", "req0__sc": "setPlaylist", "req0_videoId": video_id,
            "req0_currentTime": "0", "req0_currentIndex": "0", "req0_videoIds": video_id, "req0_listId": ""})
+
+
+def watch(tv_ip, until, on_video, name="Quiz"):
+    """连上电视 YouTube 的投屏会话，一直听到 until() 返回 False。
+    电视每换一个视频（nowPlaying / onStateChange 带 videoId）就调用 on_video(video_id)。"""
+    import time
+    sid = screen_id(tv_ip)
+    if not sid:
+        raise OSError("电视 YouTube 没有 screenId")
+    token = json.loads(_post(f"{API}/pairing/get_lounge_token_batch", {"screen_ids": sid}))["screens"][0]["loungeToken"]
+    base = {"device": "REMOTE_CONTROL", "app": "youtube-desktop", "name": name, "id": str(uuid.uuid4()),
+            "VER": "8", "CVER": "1", "loungeIdToken": token}
+    first = _post(f"{API}/bc/bind?" + urllib.parse.urlencode({**base, "RID": "1"}), {"count": "0"})
+    for v in re.findall(r'"videoId":"([\w-]{11})"', first):
+        on_video(v)
+    s = re.search(r'"c","([^"]+)"', first).group(1)
+    g = re.search(r'"S","([^"]+)"', first).group(1)
+    aid = 0
+    while until():
+        q = {**base, "SID": s, "gsessionid": g, "RID": "rpc", "CI": "0", "TYPE": "xmlhttp", "AID": str(aid)}
+        try:
+            with urllib.request.urlopen(f"{API}/bc/bind?" + urllib.parse.urlencode(q), timeout=30) as r:
+                for line in r:
+                    t = line.decode("utf-8", "replace")
+                    for n in re.findall(r"\[(\d+),\[", t):
+                        aid = max(aid, int(n))
+                    if "nowPlaying" in t or "onStateChange" in t:
+                        for v in re.findall(r'"videoId":"([\w-]{11})"', t):
+                            on_video(v)
+                    if not until():
+                        return
+        except OSError:
+            time.sleep(2)

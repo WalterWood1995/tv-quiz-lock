@@ -447,6 +447,8 @@ class Watcher:
             except Exception as e:
                 log(f"必看视频打不开：{e}")
                 give_back()
+                return
+            self._guard_video(video["id"])
         threading.Thread(target=go, daemon=True).start()
         self.forced_info = {"title": video["title"], "channel": video["channel"], "seconds": video["seconds"]}
         return {"video": self.forced_info}
@@ -470,6 +472,44 @@ class Watcher:
             except Exception as e:
                 tried.append(f"{c.ip}: {e}")
         raise OSError("；".join(tried) or "找不到电视")
+
+    def _guard_video(self, vid):
+        """听电视 YouTube 在放什么：换成别的视频就改回必看视频；放过必看视频才给奖励。"""
+        from . import ytlounge
+        self.video_confirmed = False
+        tv = self.tv
+        if tv is None:
+            return
+
+        def active():
+            return self.video_mode == "youtube" and self.video_id == vid and self.video_until > 1
+
+        def on_video(v):
+            if not active():
+                return
+            if v == vid:
+                if not self.video_confirmed:
+                    log(f"必看视频 {vid} 确认在电视上播放")
+                self.video_confirmed = True
+                return
+            self.video_relaunches += 1
+            if self.video_relaunches > 5:
+                log(f"必看视频：多次换成别的视频（{v}），结束（不给奖励）")
+                self.video_abandoned = True
+                self.video_until = 1
+                return
+            log(f"必看视频期间电视在放别的 YouTube 视频 {v}，改回 {vid}")
+            try:
+                self._play_youtube(vid)
+            except Exception as e:
+                log(f"改回必看视频失败：{e}")
+
+        def run():
+            try:
+                ytlounge.watch(tv.ip, active, on_video)
+            except Exception as e:
+                log(f"必看视频监听失败：{e}")
+        threading.Thread(target=run, daemon=True).start()
 
     def _check_forced(self, tv, now):
         """必看视频：没看完就离开 YouTube，重新打开同一个视频；看完了才算结束。"""
@@ -506,6 +546,9 @@ class Watcher:
             self.video_mode = None
             self.last_heartbeat = 0
             reward = self.cfg.getfloat("quiz", "forced_video_reward", fallback=2)
+            if reward and not self.video_abandoned and not self.video_failed                     and not getattr(self, "video_confirmed", True):
+                log("必看视频：没确认电视放的是这个视频，不给奖励")
+                reward = 0
             if reward and not self.video_abandoned and not self.video_failed:
                 with self.lock:
                     state = load_state()
