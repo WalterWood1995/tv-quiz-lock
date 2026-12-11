@@ -556,6 +556,7 @@ class Rules:
     penalty_easy: int = 2  # 旧配置项，已不用于计分
     penalty_medium: float = 0
     penalty_hard: float = 0
+    skip_penalty: float = None  # 「不会，跳过」扣多少分钟；没配置按简单题分值
     wrong: dict = field(default_factory=dict)  # 答错扣分（分钟），按难度；没配置的按分值倍数（PENALTY_FACTOR）
     reward_reading: float = 2  # 阅读理解每小题
     penalty_reading: float = 1
@@ -584,6 +585,7 @@ class Rules:
             penalty_easy=q.getfloat("penalty_easy", d.penalty_easy),
             penalty_medium=q.getfloat("penalty_medium", d.penalty_medium),
             penalty_hard=q.getfloat("penalty_hard", d.penalty_hard),
+            skip_penalty=q.getfloat("skip_penalty") if q.get("skip_penalty", "").strip() else None,
             wrong={k: q.getfloat(f"wrong_{k}") for k in d.reward if q.get(f"wrong_{k}", "").strip()},
             reward_reading=q.getfloat("reward_reading", d.reward_reading),
             penalty_reading=q.getfloat("penalty_reading", d.penalty_reading),
@@ -740,7 +742,7 @@ class QuizEngine:
         q, _ = self.pending.pop(qid)
         wait = min(60, max(12, len(q.explanation + q.more) // 8))
         self.read_until = time.time() + wait
-        cost = self.rules.reward["easy"]
+        cost = self.rules.reward["easy"] if self.rules.skip_penalty is None else self.rules.skip_penalty
         delta = -min(cost, max(0, remaining - self.rules.min_balance)) if remaining is not None else 0
         return self._hold(q, {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation,
                               "more": q.more, "delta": delta, "wait": wait,
