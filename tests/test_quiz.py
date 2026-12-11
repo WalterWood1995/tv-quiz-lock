@@ -105,7 +105,7 @@ class GermanBankTest(unittest.TestCase):
         self.assertEqual(len({q.id for q in bank}), len(bank))
         for q in bank:
             self.assertEqual(len(set(q.options)), 4, q.stem)
-            self.assertIn(q.grade, (8, 9) if q.subject in ("franzoesisch", "englisch_alltag") else (1, 2, 3, 4))
+            self.assertIn(q.grade, (8, 9) if q.subject in ("franzoesisch", "englisch_alltag") else (1, 2, 3, 4, 5))
 
     def test_bank_passes_checker(self):
         from tools.check_bank import check_bank

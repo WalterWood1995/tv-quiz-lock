@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "de-sach5-001",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Bestandteil kommt in Pflanzenzellen vor, aber NICHT in Tierzellen?",
+    "options": [
+      "Zellwand",
+      "Zellkern",
+      "Zellmembran",
+      "Zellplasma"
+    ],
+    "answer": "A",
+    "hint": "Denk daran, was Pflanzen ihre feste Form gibt.",
+    "explanation": "Pflanzenzellen haben zusätzlich eine feste Zellwand (und Chloroplasten, oft eine große Vakuole). Zellkern, Zellmembran und Zellplasma haben beide.",
+    "more": "Die Zellwand besteht vor allem aus Cellulose – daraus wird auch Papier gemacht."
+  },
+  {
+    "id": "de-sach5-002",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welchem Zellbestandteil findet die Fotosynthese statt?",
+    "options": [
+      "Im Zellkern",
+      "In der Vakuole",
+      "In der Zellmembran",
+      "In den Chloroplasten"
+    ],
+    "answer": "D",
+    "hint": "Dieser Bestandteil enthält den grünen Farbstoff.",
+    "explanation": "Chloroplasten enthalten Chlorophyll, das Lichtenergie einfängt.",
+    "more": "Chlorophyll ist der Grund, warum Blätter grün sind. Im Herbst wird es abgebaut, dann sieht man gelbe und rote Farbstoffe."
+  },
+  {
+    "id": "de-sach5-003",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Zellbestandteil steuert die Vorgänge in der Zelle und enthält die Erbinformation?",
+    "options": [
+      "Die Vakuole",
+      "Die Zellwand",
+      "Der Zellkern",
+      "Das Zellplasma"
+    ],
+    "answer": "C",
+    "hint": "Er ist so etwas wie die Steuerzentrale.",
+    "explanation": "Im Zellkern liegt die Erbinformation (DNA); er steuert die Zelle.",
+    "more": "Die DNA einer einzigen menschlichen Zelle wäre ausgerollt etwa zwei Meter lang!"
+  },
+  {
+    "id": "de-sach5-004",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was brauchen Pflanzen für die Fotosynthese?",
+    "options": [
+      "Licht, Sauerstoff und Zucker",
+      "Licht, Wasser und Kohlenstoffdioxid",
+      "Wasser, Sauerstoff und Erde",
+      "Dunkelheit, Wasser und Stickstoff"
+    ],
+    "answer": "B",
+    "hint": "Ein Gas aus der Luft wird aufgenommen, ein anderes abgegeben.",
+    "explanation": "Aus Wasser und Kohlenstoffdioxid bilden Pflanzen mit Lichtenergie Traubenzucker und Sauerstoff.",
+    "more": "Fast der ganze Sauerstoff, den wir atmen, stammt aus Fotosynthese – auch von winzigen Algen im Meer."
+  },
+  {
+    "id": "de-sach5-005",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Stoffe entstehen bei der Fotosynthese?",
+    "options": [
+      "Kohlenstoffdioxid und Wasser",
+      "Traubenzucker und Sauerstoff",
+      "Stärke und Stickstoff",
+      "Sauerstoff und Kohlenstoffdioxid"
+    ],
+    "answer": "B",
+    "hint": "Ein Stoff ist Nahrung für die Pflanze, der andere ist für uns lebenswichtig.",
+    "explanation": "Produkte der Fotosynthese sind Traubenzucker (Glucose) und Sauerstoff.",
+    "more": "Den Zucker speichern viele Pflanzen als Stärke, zum Beispiel in der Kartoffel."
+  },
+  {
+    "id": "de-sach5-006",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Über welche Öffnungen nehmen Blätter Kohlenstoffdioxid auf?",
+    "options": [
+      "Spaltöffnungen",
+      "Wurzelhaare",
+      "Leitbündel",
+      "Blattadern"
+    ],
+    "answer": "A",
+    "hint": "Sie liegen meist an der Blattunterseite.",
+    "explanation": "Durch Spaltöffnungen gelangen Gase hinein und hinaus, auch Wasserdampf entweicht dort.",
+    "more": "Ein einziges Blatt kann viele tausend Spaltöffnungen pro Quadratzentimeter haben."
+  },
+  {
+    "id": "de-sach5-007",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Aufgabe haben die roten Blutkörperchen?",
+    "options": [
+      "Krankheitserreger bekämpfen",
+      "Wunden verschließen",
+      "Nährstoffe verdauen",
+      "Sauerstoff transportieren"
+    ],
+    "answer": "D",
+    "hint": "Sie enthalten den roten Farbstoff Hämoglobin.",
+    "explanation": "Rote Blutkörperchen transportieren Sauerstoff von der Lunge zu den Zellen.",
+    "more": "Weiße Blutkörperchen wehren Erreger ab, Blutplättchen helfen bei der Blutgerinnung."
+  },
+  {
+    "id": "de-sach5-008",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wohin pumpt die rechte Herzhälfte das Blut?",
+    "options": [
+      "In den ganzen Körper",
+      "Ins Gehirn",
+      "Zur Lunge",
+      "Zur Leber"
+    ],
+    "answer": "C",
+    "hint": "Das Blut, das hier ankommt, ist sauerstoffarm.",
+    "explanation": "Die rechte Herzhälfte pumpt sauerstoffarmes Blut in den Lungenkreislauf; die linke in den Körperkreislauf.",
+    "more": "Das Herz schlägt in einem Leben etwa drei Milliarden Mal."
+  },
+  {
+    "id": "de-sach5-009",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie nennt man Blutgefäße, die Blut VOM Herzen WEG führen?",
+    "options": [
+      "Venen",
+      "Kapillaren",
+      "Arterien",
+      "Lymphbahnen"
+    ],
+    "answer": "C",
+    "hint": "Hier ist der Blutdruck besonders hoch – man fühlt sie als Puls.",
+    "explanation": "Arterien führen vom Herzen weg, Venen zum Herzen hin, Kapillaren sind die feinsten Gefäße dazwischen.",
+    "more": "Alle Blutgefäße eines Menschen hintereinandergelegt wären viele zehntausend Kilometer lang."
+  },
+  {
+    "id": "de-sach5-010",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welchem Organ wird der Großteil der Nährstoffe aus der Nahrung ins Blut aufgenommen?",
+    "options": [
+      "Magen",
+      "Dünndarm",
+      "Dickdarm",
+      "Speiseröhre"
+    ],
+    "answer": "B",
+    "hint": "Das Organ ist mehrere Meter lang und hat viele Zotten.",
+    "explanation": "Im Dünndarm werden Nährstoffe durch die Darmzotten ins Blut aufgenommen. Der Dickdarm entzieht vor allem Wasser.",
+    "more": "Die Darmzotten vergrößern die Oberfläche enorm – ungefähr auf die Fläche einer kleinen Wohnung."
+  },
+  {
+    "id": "de-sach5-011",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wo findet in der Lunge der Gasaustausch statt?",
+    "options": [
+      "In den Lungenbläschen",
+      "In der Luftröhre",
+      "Im Kehlkopf",
+      "Im Zwerchfell"
+    ],
+    "answer": "A",
+    "hint": "Es sind winzige, traubenartige Bläschen.",
+    "explanation": "In den Lungenbläschen (Alveolen) gelangt Sauerstoff ins Blut und Kohlenstoffdioxid aus dem Blut.",
+    "more": "Ein Mensch hat Hunderte Millionen Lungenbläschen."
+  },
+  {
+    "id": "de-sach5-012",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welches Organ filtert das Blut und bildet Urin?",
+    "options": [
+      "Die Leber",
+      "Die Milz",
+      "Die Bauchspeicheldrüse",
+      "Die Nieren"
+    ],
+    "answer": "D",
+    "hint": "Wir haben zwei davon, sie sind bohnenförmig.",
+    "explanation": "Die Nieren filtern Abfallstoffe aus dem Blut und bilden daraus Urin.",
+    "more": "Die Nieren filtern jeden Tag etwa 1500 Liter Blut."
+  },
+  {
+    "id": "de-sach5-013",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welches Tier gehört zu den Säugetieren?",
+    "options": [
+      "Hai",
+      "Pinguin",
+      "Krokodil",
+      "Wal"
+    ],
+    "answer": "D",
+    "hint": "Achte darauf, wie die Jungen ernährt werden.",
+    "explanation": "Wale atmen mit Lungen und säugen ihre Jungen mit Milch – sie sind Säugetiere. Der Hai ist ein Fisch, der Pinguin ein Vogel, das Krokodil ein Reptil.",
+    "more": "Der Blauwal ist das größte Tier, das je gelebt hat."
+  },
+  {
+    "id": "de-sach5-014",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Wirbeltierklasse atmet als Larve mit Kiemen und als erwachsenes Tier meist mit Lungen?",
+    "options": [
+      "Reptilien",
+      "Fische",
+      "Amphibien",
+      "Vögel"
+    ],
+    "answer": "C",
+    "hint": "Denk an Kaulquappe und Frosch.",
+    "explanation": "Amphibien wie Frösche machen eine Metamorphose: Kaulquappen atmen mit Kiemen, erwachsene Frösche mit Lunge und Haut.",
+    "more": "Manche Frösche atmen einen großen Teil über ihre feuchte Haut."
+  },
+  {
+    "id": "de-sach5-015",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was haben Reptilien und Amphibien gemeinsam?",
+    "options": [
+      "Sie haben Schuppen",
+      "Sie sind wechselwarm",
+      "Sie legen Eier mit harter Kalkschale",
+      "Sie haben Federn"
+    ],
+    "answer": "B",
+    "hint": "Es geht um die Körpertemperatur.",
+    "explanation": "Beide sind wechselwarm: Ihre Körpertemperatur hängt von der Umgebung ab. Schuppen haben nur Reptilien.",
+    "more": "Darum sonnen sich Eidechsen morgens, bevor sie aktiv werden."
+  },
+  {
+    "id": "de-sach5-016",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welches Merkmal haben NUR Vögel?",
+    "options": [
+      "Federn",
+      "Eier legen",
+      "Gleichwarm sein",
+      "Lungenatmung"
+    ],
+    "answer": "A",
+    "hint": "Fledermäuse fliegen auch – haben aber dieses Merkmal nicht.",
+    "explanation": "Federn gibt es nur bei Vögeln. Eier legen auch Reptilien, gleichwarm sind auch Säugetiere.",
+    "more": "Vögel stammen von Dinosauriern ab – manche Dinosaurier hatten schon Federn."
+  },
+  {
+    "id": "de-sach5-017",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In einer Nahrungskette: Gras → Heuschrecke → Frosch → Storch. Welche Rolle hat das Gras?",
+    "options": [
+      "Produzent",
+      "Konsument 1. Ordnung",
+      "Destruent",
+      "Endkonsument"
+    ],
+    "answer": "A",
+    "hint": "Wer stellt seine Nahrung selbst her?",
+    "explanation": "Grüne Pflanzen sind Produzenten: Sie bilden durch Fotosynthese selbst Nährstoffe.",
+    "more": "Am Anfang fast jeder Nahrungskette steht die Sonne als Energiequelle."
+  },
+  {
+    "id": "de-sach5-018",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was passiert wahrscheinlich, wenn in einem Wald fast alle Füchse verschwinden?",
+    "options": [
+      "Die Zahl der Mäuse sinkt sofort",
+      "Die Bäume wachsen schneller",
+      "Es gibt sofort mehr Füchse aus anderen Wäldern",
+      "Die Zahl der Mäuse steigt zuerst an"
+    ],
+    "answer": "D",
+    "hint": "Füchse fressen Mäuse – wer fehlt dann als Jäger?",
+    "explanation": "Ohne Fressfeinde können sich Mäuse stärker vermehren. Ein Ökosystem gerät so aus dem Gleichgewicht.",
+    "more": "In Nahrungsnetzen hängt alles zusammen: Eine Änderung wirkt sich oft auf viele Arten aus."
+  },
+  {
+    "id": "de-sach5-019",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Lebewesen sind Destruenten (Zersetzer)?",
+    "options": [
+      "Rehe und Hasen",
+      "Gräser und Moose",
+      "Pilze und Bakterien",
+      "Eulen und Greifvögel"
+    ],
+    "answer": "C",
+    "hint": "Sie verwandeln totes Laub wieder in Mineralstoffe.",
+    "explanation": "Destruenten wie Pilze, Bakterien und auch Regenwürmer zersetzen tote Stoffe zu Mineralstoffen, die Pflanzen wieder nutzen.",
+    "more": "Ohne Zersetzer würden Wälder unter Bergen von Laub ersticken."
+  },
+  {
+    "id": "de-sach5-020",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Bundesländer hat Deutschland?",
+    "options": [
+      "14",
+      "16",
+      "15",
+      "18"
+    ],
+    "answer": "B",
+    "hint": "Berlin, Hamburg und Bremen zählen als Stadtstaaten mit.",
+    "explanation": "Deutschland hat 16 Bundesländer, davon drei Stadtstaaten.",
+    "more": "Das flächengrößte Bundesland ist Bayern, das kleinste Bremen."
+  },
+  {
+    "id": "de-sach5-021",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche ist die Landeshauptstadt von Niedersachsen?",
+    "options": [
+      "Braunschweig",
+      "Hannover",
+      "Oldenburg",
+      "Bremen"
+    ],
+    "answer": "B",
+    "hint": "Die Stadt liegt an der Leine.",
+    "explanation": "Hannover ist die Landeshauptstadt Niedersachsens. Bremen ist ein eigenes Bundesland.",
+    "more": "In Hannover findet eine der größten Messen der Welt statt."
+  },
+  {
+    "id": "de-sach5-022",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche ist die Landeshauptstadt von Nordrhein-Westfalen?",
+    "options": [
+      "Düsseldorf",
+      "Köln",
+      "Dortmund",
+      "Bonn"
+    ],
+    "answer": "A",
+    "hint": "Es ist NICHT die größte Stadt des Landes.",
+    "explanation": "Düsseldorf ist Landeshauptstadt, obwohl Köln größer ist.",
+    "more": "Bonn war von 1949 bis 1990 Hauptstadt der Bundesrepublik."
+  },
+  {
+    "id": "de-sach5-023",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Landeshauptstadt gehört zu Sachsen-Anhalt?",
+    "options": [
+      "Dresden",
+      "Halle (Saale)",
+      "Erfurt",
+      "Magdeburg"
+    ],
+    "answer": "D",
+    "hint": "Die Stadt liegt an der Elbe.",
+    "explanation": "Magdeburg ist Hauptstadt von Sachsen-Anhalt. Dresden ist Hauptstadt von Sachsen, Erfurt von Thüringen.",
+    "more": "Magdeburg wurde schon vor über 1200 Jahren erwähnt."
+  },
+  {
+    "id": "de-sach5-024",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Landeshauptstadt gehört zu Mecklenburg-Vorpommern?",
+    "options": [
+      "Rostock",
+      "Kiel",
+      "Schwerin",
+      "Greifswald"
+    ],
+    "answer": "C",
+    "hint": "Sie ist bekannt für ihr Schloss auf einer Insel im See.",
+    "explanation": "Schwerin ist Landeshauptstadt; Rostock ist größer. Kiel ist Hauptstadt von Schleswig-Holstein.",
+    "more": "Schwerin ist eine der kleinsten Landeshauptstädte Deutschlands."
+  },
+  {
+    "id": "de-sach5-025",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welches Meer mündet die Donau?",
+    "options": [
+      "Nordsee",
+      "Ostsee",
+      "Schwarzes Meer",
+      "Mittelmeer"
+    ],
+    "answer": "C",
+    "hint": "Die Donau fließt nach Osten durch viele Länder.",
+    "explanation": "Die Donau entspringt im Schwarzwald und mündet in Rumänien und der Ukraine ins Schwarze Meer.",
+    "more": "Die Donau fließt durch mehr Länder als jeder andere Fluss der Erde – zehn."
+  },
+  {
+    "id": "de-sach5-026",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Fluss mündet in die Nordsee?",
+    "options": [
+      "Donau",
+      "Elbe",
+      "Oder",
+      "Main"
+    ],
+    "answer": "B",
+    "hint": "Hamburg liegt an diesem Fluss.",
+    "explanation": "Die Elbe mündet bei Cuxhaven in die Nordsee. Die Oder mündet in die Ostsee, der Main in den Rhein.",
+    "more": "Der Hamburger Hafen liegt rund 100 Kilometer von der Nordsee entfernt."
+  },
+  {
+    "id": "de-sach5-027",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie heißt der höchste Berg Deutschlands?",
+    "options": [
+      "Zugspitze",
+      "Watzmann",
+      "Feldberg",
+      "Brocken"
+    ],
+    "answer": "A",
+    "hint": "Er liegt in den Bayerischen Alpen und ist fast 3000 Meter hoch.",
+    "explanation": "Die Zugspitze ist mit 2962 Metern der höchste Berg Deutschlands.",
+    "more": "Der Brocken (Harz) ist der höchste Berg Norddeutschlands, der Feldberg der höchste im Schwarzwald."
+  },
+  {
+    "id": "de-sach5-028",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welchem Mittelgebirge liegt der Brocken?",
+    "options": [
+      "Schwarzwald",
+      "Erzgebirge",
+      "Rhön",
+      "Harz"
+    ],
+    "answer": "D",
+    "hint": "Um den Berg ranken sich Hexensagen.",
+    "explanation": "Der Brocken ist mit 1141 Metern der höchste Berg des Harzes.",
+    "more": "Am Brocken ist es oft so neblig wie sonst kaum irgendwo in Deutschland."
+  },
+  {
+    "id": "de-sach5-029",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welches Bundesland grenzt an Dänemark?",
+    "options": [
+      "Niedersachsen",
+      "Mecklenburg-Vorpommern",
+      "Hamburg",
+      "Schleswig-Holstein"
+    ],
+    "answer": "D",
+    "hint": "Es ist das nördlichste Bundesland.",
+    "explanation": "Nur Schleswig-Holstein hat eine Landgrenze zu Dänemark.",
+    "more": "Schleswig-Holstein liegt zwischen zwei Meeren: Nordsee und Ostsee."
+  },
+  {
+    "id": "de-sach5-030",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher ist der flächengrößte Kontinent?",
+    "options": [
+      "Afrika",
+      "Nordamerika",
+      "Asien",
+      "Europa"
+    ],
+    "answer": "C",
+    "hint": "Auf ihm liegen China und Indien.",
+    "explanation": "Asien ist der größte Kontinent nach Fläche und Bevölkerung.",
+    "more": "Auf Asien lebt mehr als die Hälfte aller Menschen."
+  },
+  {
+    "id": "de-sach5-031",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher ist der größte Ozean der Erde?",
+    "options": [
+      "Atlantischer Ozean",
+      "Pazifischer Ozean",
+      "Indischer Ozean",
+      "Arktischer Ozean"
+    ],
+    "answer": "B",
+    "hint": "Er liegt zwischen Asien und Amerika.",
+    "explanation": "Der Pazifik ist der größte und tiefste Ozean.",
+    "more": "Der Pazifik ist größer als alle Landflächen der Erde zusammen."
+  },
+  {
+    "id": "de-sach5-032",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie nennt man die Linien im Gradnetz, die vom Nordpol zum Südpol verlaufen?",
+    "options": [
+      "Längenkreise (Meridiane)",
+      "Breitenkreise",
+      "Wendekreise",
+      "Polarkreise"
+    ],
+    "answer": "A",
+    "hint": "Sie sind alle gleich lang und treffen sich an den Polen.",
+    "explanation": "Längenkreise (Meridiane) verbinden Nord- und Südpol. Breitenkreise verlaufen parallel zum Äquator.",
+    "more": "Der Nullmeridian verläuft durch Greenwich bei London."
+  },
+  {
+    "id": "de-sach5-033",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Breitenkreis ist der längste?",
+    "options": [
+      "Der Äquator",
+      "Der nördliche Polarkreis",
+      "Der Wendekreis des Krebses",
+      "Alle Breitenkreise sind gleich lang"
+    ],
+    "answer": "A",
+    "hint": "Er teilt die Erde in Nord- und Südhalbkugel.",
+    "explanation": "Der Äquator (0°) ist der längste Breitenkreis; zu den Polen hin werden sie immer kürzer.",
+    "more": "Der Äquator ist etwa 40 000 Kilometer lang."
+  },
+  {
+    "id": "de-sach5-034",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Deutschland liegt ungefähr zwischen dem 47. und 55. Breitengrad. Auf welcher Halbkugel liegt es?",
+    "options": [
+      "Südhalbkugel",
+      "Genau auf dem Äquator",
+      "Auf beiden Halbkugeln",
+      "Nordhalbkugel"
+    ],
+    "answer": "D",
+    "hint": "Liegt Deutschland nördlich oder südlich des Äquators?",
+    "explanation": "Breitengrade werden vom Äquator aus gezählt; Deutschland liegt bei etwa 47–55° Nord.",
+    "more": "Breitengrade reichen von 0° am Äquator bis 90° an den Polen."
+  },
+  {
+    "id": "de-sach5-035",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welcher Klimazone liegt Deutschland?",
+    "options": [
+      "Tropen",
+      "Subtropen",
+      "Gemäßigte Zone",
+      "Polare Zone"
+    ],
+    "answer": "C",
+    "hint": "Es gibt vier deutliche Jahreszeiten, aber selten extreme Hitze.",
+    "explanation": "Deutschland liegt in der gemäßigten Zone mit Frühling, Sommer, Herbst und Winter.",
+    "more": "In den Tropen gibt es statt Sommer und Winter oft Regen- und Trockenzeiten."
+  },
+  {
+    "id": "de-sach5-036",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welcher Klimazone wachsen tropische Regenwälder?",
+    "options": [
+      "In der gemäßigten Zone",
+      "In den Tropen, nahe am Äquator",
+      "In der polaren Zone",
+      "In der subpolaren Zone"
+    ],
+    "answer": "B",
+    "hint": "Dort ist es das ganze Jahr warm und feucht.",
+    "explanation": "Tropische Regenwälder liegen beiderseits des Äquators, wo es ganzjährig warm ist und viel regnet.",
+    "more": "Im Regenwald lebt mehr als die Hälfte aller Tier- und Pflanzenarten der Erde."
+  },
+  {
+    "id": "de-sach5-037",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Warum ist es am Äquator wärmer als an den Polen?",
+    "options": [
+      "Der Äquator ist näher an der Sonne",
+      "Die Sonnenstrahlen treffen dort steiler auf",
+      "Dort gibt es mehr Vulkane",
+      "Am Äquator scheint die Sonne 24 Stunden"
+    ],
+    "answer": "B",
+    "hint": "Denk an eine Taschenlampe, die gerade oder schräg auf den Tisch leuchtet.",
+    "explanation": "Steil einfallendes Licht verteilt die Energie auf eine kleinere Fläche, die stärker erwärmt wird.",
+    "more": "Der Abstand zur Sonne spielt dabei kaum eine Rolle – die Erde ist im Januar der Sonne sogar am nächsten."
+  },
+  {
+    "id": "de-sach5-038",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie lebten die Menschen in der Altsteinzeit hauptsächlich?",
+    "options": [
+      "Als Jäger und Sammler, die umherzogen",
+      "Als Bauern in festen Dörfern",
+      "Als Händler in Städten",
+      "Als Viehzüchter in Steinhäusern"
+    ],
+    "answer": "A",
+    "hint": "Ackerbau kam erst später.",
+    "explanation": "In der Altsteinzeit zogen Menschen den Tieren und Pflanzen nach. Ackerbau und Sesshaftigkeit kamen in der Jungsteinzeit.",
+    "more": "Höhlenmalereien wie in Lascaux sind etwa 17 000 Jahre alt."
+  },
+  {
+    "id": "de-sach5-039",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was war die wichtigste Veränderung in der Jungsteinzeit?",
+    "options": [
+      "Die Menschen erfanden die Schrift",
+      "Die Menschen nutzten erstmals Eisen",
+      "Die Menschen bauten Städte mit Stadtmauern aus Beton",
+      "Die Menschen wurden sesshaft und betrieben Ackerbau"
+    ],
+    "answer": "D",
+    "hint": "Man spricht von der neolithischen Revolution.",
+    "explanation": "In der Jungsteinzeit begannen Ackerbau und Viehzucht; die Menschen wurden sesshaft.",
+    "more": "Weil man Vorräte lagern musste, wurden in dieser Zeit Tongefäße wichtig."
+  },
+  {
+    "id": "de-sach5-040",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie heißt die bekannte Gletschermumie aus der Jungsteinzeit, die in den Ötztaler Alpen gefunden wurde?",
+    "options": [
+      "Tutanchamun",
+      "Lucy",
+      "Ötzi",
+      "Neandertaler"
+    ],
+    "answer": "C",
+    "hint": "Der Name kommt vom Fundort.",
+    "explanation": "Ötzi lebte vor etwa 5300 Jahren und wurde 1991 im Eis gefunden.",
+    "more": "Ötzi hatte ein Kupferbeil dabei – ein sehr wertvoller Gegenstand."
+  },
+  {
+    "id": "de-sach5-041",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Fluss war die Lebensgrundlage des alten Ägypten?",
+    "options": [
+      "Euphrat",
+      "Tigris",
+      "Nil",
+      "Jordan"
+    ],
+    "answer": "C",
+    "hint": "Seine jährliche Überschwemmung brachte fruchtbaren Schlamm.",
+    "explanation": "Der Nil überschwemmte jährlich das Land und hinterließ fruchtbaren Schlamm für den Ackerbau.",
+    "more": "Die Ägypter nannten ihr Land Kemet – „schwarzes Land“, nach dem dunklen Nilschlamm."
+  },
+  {
+    "id": "de-sach5-042",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie nennt man die Schrift der alten Ägypter?",
+    "options": [
+      "Keilschrift",
+      "Hieroglyphen",
+      "Runen",
+      "Lateinische Schrift"
+    ],
+    "answer": "B",
+    "hint": "Sie besteht aus vielen Bildzeichen.",
+    "explanation": "Die Ägypter schrieben mit Hieroglyphen. Keilschrift stammt aus Mesopotamien.",
+    "more": "Der Stein von Rosetta mit demselben Text in drei Schriften half, Hieroglyphen zu entziffern."
+  },
+  {
+    "id": "de-sach5-043",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wozu dienten die Pyramiden von Gizeh?",
+    "options": [
+      "Als Grabmäler für Pharaonen",
+      "Als Wohnhäuser für Priester",
+      "Als Getreidespeicher",
+      "Als Sternwarten für Seefahrer"
+    ],
+    "answer": "A",
+    "hint": "Darin sollte der König für das Jenseits bewahrt werden.",
+    "explanation": "Die Pyramiden waren Grabanlagen für Pharaonen wie Cheops.",
+    "more": "Die Cheops-Pyramide war über 3800 Jahre lang das höchste Bauwerk der Welt."
+  },
+  {
+    "id": "de-sach5-044",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Warum wurden Verstorbene im alten Ägypten mumifiziert?",
+    "options": [
+      "Um Krankheiten zu verhindern",
+      "Weil es zu wenig Platz für Gräber gab",
+      "Damit man sie später verbrennen konnte",
+      "Der Körper sollte für das Leben nach dem Tod erhalten bleiben"
+    ],
+    "answer": "D",
+    "hint": "Es hat mit dem Glauben der Ägypter zu tun.",
+    "explanation": "Die Ägypter glaubten, die Seele brauche den Körper im Jenseits.",
+    "more": "Für eine Mumifizierung brauchte man etwa 70 Tage."
+  },
+  {
+    "id": "de-sach5-045",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie hieß der Grenzwall, den die Römer in Germanien bauten?",
+    "options": [
+      "Hadrianswall",
+      "Chinesische Mauer",
+      "Rubikon",
+      "Limes"
+    ],
+    "answer": "D",
+    "hint": "Das lateinische Wort bedeutet „Grenzweg“.",
+    "explanation": "Der Obergermanisch-Raetische Limes war über 500 km lang und ist heute UNESCO-Welterbe.",
+    "more": "Der Hadrianswall dagegen steht in Britannien."
+  },
+  {
+    "id": "de-sach5-046",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In welchem Jahr besiegten Germanen unter Arminius drei römische Legionen (Varusschlacht)?",
+    "options": [
+      "44 v. Chr.",
+      "476 n. Chr.",
+      "9 n. Chr.",
+      "800 n. Chr."
+    ],
+    "answer": "C",
+    "hint": "Es war kurz nach Christi Geburt.",
+    "explanation": "Im Jahr 9 n. Chr. siegte Arminius über den römischen Feldherrn Varus.",
+    "more": "Der Ort der Schlacht wird heute bei Kalkriese in Niedersachsen vermutet."
+  },
+  {
+    "id": "de-sach5-047",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche deutsche Stadt wurde von den Römern gegründet?",
+    "options": [
+      "Berlin",
+      "Trier",
+      "Hamburg",
+      "München"
+    ],
+    "answer": "B",
+    "hint": "Die Stadt hat das berühmte Tor „Porta Nigra“.",
+    "explanation": "Trier (Augusta Treverorum) gilt als älteste Stadt Deutschlands; auch Köln, Mainz und Augsburg sind römische Gründungen.",
+    "more": "Der Name Köln kommt vom lateinischen „Colonia“."
+  },
+  {
+    "id": "de-sach5-048",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was passiert beim Verdunsten von Wasser?",
+    "options": [
+      "Flüssiges Wasser wird zu Wasserdampf",
+      "Wasserdampf wird zu flüssigem Wasser",
+      "Wasser wird zu Eis",
+      "Eis wird direkt zu Wasser"
+    ],
+    "answer": "A",
+    "hint": "Denk an eine Pfütze, die in der Sonne verschwindet.",
+    "explanation": "Beim Verdunsten (oder Verdampfen) geht Wasser vom flüssigen in den gasförmigen Zustand über.",
+    "more": "Umgekehrt heißt der Übergang von gasförmig zu flüssig Kondensieren."
+  },
+  {
+    "id": "de-sach5-049",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie heißt der Übergang vom festen in den flüssigen Zustand?",
+    "options": [
+      "Schmelzen",
+      "Erstarren",
+      "Kondensieren",
+      "Sublimieren"
+    ],
+    "answer": "A",
+    "hint": "Ein Eiswürfel in der Hand …",
+    "explanation": "Schmelzen: fest → flüssig. Erstarren ist der umgekehrte Weg.",
+    "more": "Eis schmilzt bei 0 °C, Eisen erst bei über 1500 °C."
+  },
+  {
+    "id": "de-sach5-050",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Warum beschlägt eine kalte Brille, wenn man in einen warmen Raum kommt?",
+    "options": [
+      "Das Glas schwitzt",
+      "Das Glas schmilzt leicht",
+      "Wasser verdunstet aus dem Glas",
+      "Wasserdampf aus der Luft kondensiert am kalten Glas"
+    ],
+    "answer": "D",
+    "hint": "Gas wird an kalten Flächen wieder zu …",
+    "explanation": "Warme Luft enthält Wasserdampf; am kalten Glas kühlt er ab und kondensiert zu Tröpfchen.",
+    "more": "Auch Tau am Morgen entsteht durch Kondensation."
+  },
+  {
+    "id": "de-sach5-051",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Vorgang im Wasserkreislauf führt zur Bildung von Wolken?",
+    "options": [
+      "Versickerung im Boden",
+      "Schmelzen von Gletschern",
+      "Kondensation von Wasserdampf",
+      "Verdunstung aus Wolken"
+    ],
+    "answer": "C",
+    "hint": "Wolken bestehen aus winzigen Tröpfchen.",
+    "explanation": "Aufsteigender Wasserdampf kühlt ab und kondensiert zu feinen Tröpfchen – es entstehen Wolken.",
+    "more": "Eine normale Schönwetterwolke kann mehrere hundert Tonnen Wasser enthalten."
+  },
+  {
+    "id": "de-sach5-052",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Stoff leitet elektrischen Strom gut?",
+    "options": [
+      "Holz",
+      "Kupfer",
+      "Gummi",
+      "Glas"
+    ],
+    "answer": "B",
+    "hint": "Daraus bestehen viele Kabel innen.",
+    "explanation": "Metalle wie Kupfer sind gute Leiter; Holz, Gummi und Glas sind Isolatoren.",
+    "more": "Die Hülle eines Kabels ist aus Kunststoff, damit man keinen Schlag bekommt."
+  },
+  {
+    "id": "de-sach5-053",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Zwei Lampen sind in Reihe geschaltet. Eine Lampe geht kaputt. Was passiert?",
+    "options": [
+      "Die andere Lampe leuchtet heller",
+      "Auch die andere Lampe geht aus",
+      "Die andere Lampe leuchtet normal weiter",
+      "Die Batterie explodiert"
+    ],
+    "answer": "B",
+    "hint": "In einer Reihenschaltung gibt es nur einen Weg für den Strom.",
+    "explanation": "Der Stromkreis ist unterbrochen, also fließt kein Strom mehr – beide Lampen sind aus.",
+    "more": "Darum sind Lampen im Haus parallel geschaltet: Eine kaputte Lampe stört die anderen nicht."
+  },
+  {
+    "id": "de-sach5-054",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was ist notwendig, damit in einem Stromkreis Strom fließt?",
+    "options": [
+      "Ein geschlossener Kreis von der Quelle zurück zur Quelle",
+      "Ein Schalter, der offen ist",
+      "Ein Kabel aus Kunststoff",
+      "Nur ein Pol der Batterie"
+    ],
+    "answer": "A",
+    "hint": "Der Strom muss einmal ringsherum können.",
+    "explanation": "Strom fließt nur in einem geschlossenen Stromkreis vom einen Pol über Leiter und Verbraucher zum anderen Pol.",
+    "more": "Ein Schalter öffnet oder schließt den Stromkreis."
+  },
+  {
+    "id": "de-sach5-055",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Gegenstand wird von einem Magneten angezogen?",
+    "options": [
+      "Eine Aluminiumdose",
+      "Eine Kupfermünze",
+      "Ein Goldring",
+      "Ein Eisennagel"
+    ],
+    "answer": "D",
+    "hint": "Nicht alle Metalle sind magnetisch.",
+    "explanation": "Magnete ziehen Eisen, Nickel und Kobalt an, nicht aber Aluminium, Kupfer oder Gold.",
+    "more": "Mit Magneten trennt man auf Wertstoffhöfen Eisenschrott von anderem Müll."
+  },
+  {
+    "id": "de-sach5-056",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Zwei Magnete werden mit den Nordpolen aneinandergehalten. Was passiert?",
+    "options": [
+      "Sie ziehen sich an",
+      "Nichts",
+      "Sie stoßen sich ab",
+      "Sie verlieren ihren Magnetismus"
+    ],
+    "answer": "C",
+    "hint": "Gleiche Pole …",
+    "explanation": "Gleichnamige Pole stoßen sich ab, ungleichnamige ziehen sich an.",
+    "more": "Die Kompassnadel zeigt nach Norden, weil die Erde selbst wie ein riesiger Magnet wirkt."
+  },
+  {
+    "id": "de-sach5-057",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Eine Lampe leuchtet auf einen Ball. Du bewegst die Lampe näher an den Ball. Was passiert mit dem Schatten an der Wand?",
+    "options": [
+      "Er wird kleiner",
+      "Er bleibt gleich groß",
+      "Er wird größer",
+      "Er verschwindet"
+    ],
+    "answer": "C",
+    "hint": "Je näher die Lichtquelle, desto mehr Licht wird abgedeckt.",
+    "explanation": "Kommt die Lichtquelle näher an den Gegenstand, wird der Schatten größer.",
+    "more": "Licht breitet sich geradlinig aus – deshalb entstehen Schatten überhaupt."
+  },
+  {
+    "id": "de-sach5-058",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Warum sehen wir den Mond, obwohl er nicht selbst leuchtet?",
+    "options": [
+      "Er glüht von innen",
+      "Er wirft das Sonnenlicht zurück",
+      "Er spiegelt das Licht der Erdlampen",
+      "Er speichert Licht vom Tag"
+    ],
+    "answer": "B",
+    "hint": "Der Mond ist ein beleuchteter Körper, keine Lichtquelle.",
+    "explanation": "Der Mond reflektiert das Licht der Sonne.",
+    "more": "Bei einer Mondfinsternis steht die Erde zwischen Sonne und Mond und wirft ihren Schatten auf ihn."
+  },
+  {
+    "id": "de-sach5-059",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wer wählt in Deutschland den Bundestag?",
+    "options": [
+      "Die wahlberechtigten Bürgerinnen und Bürger",
+      "Der Bundeskanzler",
+      "Der Bundespräsident",
+      "Die Landesregierungen"
+    ],
+    "answer": "A",
+    "hint": "In einer Demokratie geht die Macht vom Volk aus.",
+    "explanation": "Der Bundestag wird alle vier Jahre von den wahlberechtigten Bürgern gewählt.",
+    "more": "Bei Bundestagswahlen darf man ab 18 Jahren wählen."
+  },
+  {
+    "id": "de-sach5-060",
+    "subject": "sachunterricht",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wer leitet in vielen Gemeinden die Verwaltung und wird von den Bürgern gewählt?",
+    "options": [
+      "Der Bundespräsident",
+      "Der Landrat des Nachbarlandes",
+      "Die Schulleitung",
+      "Die Bürgermeisterin oder der Bürgermeister"
+    ],
+    "answer": "D",
+    "hint": "Diese Person hat ihr Büro im Rathaus.",
+    "explanation": "Der Bürgermeister leitet die Gemeindeverwaltung; der Gemeinderat beschließt wichtige Dinge.",
+    "more": "In manchen Bundesländern dürfen bei Kommunalwahlen schon 16-Jährige wählen."
+  }
+]

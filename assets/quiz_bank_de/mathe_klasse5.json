@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "de-mathe5-001",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Runde 4.567.891 auf Hunderttausender.",
+    "options": [
+      "4.600.000",
+      "4.500.000",
+      "4.570.000",
+      "5.000.000"
+    ],
+    "answer": "A",
+    "hint": "Schau auf die Zehntausenderstelle.",
+    "explanation": "Die Zehntausenderziffer ist 6, also wird aufgerundet: 4.600.000.",
+    "more": "Beim Runden entscheidet immer nur die Ziffer direkt rechts von der Rundungsstelle."
+  },
+  {
+    "id": "de-mathe5-002",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Zahl ergibt auf Tausender gerundet 38.000?",
+    "options": [
+      "37.499",
+      "38.500",
+      "36.900",
+      "37.501"
+    ],
+    "answer": "D",
+    "hint": "Ab 37.500 wird auf 38.000 aufgerundet.",
+    "explanation": "37.501 liegt zwischen 37.500 und 38.499, also gerundet 38.000.",
+    "more": "Alle Zahlen von 37.500 bis 38.499 runden auf 38.000."
+  },
+  {
+    "id": "de-mathe5-003",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie schreibt man 'drei Millionen vierzigtausendfünf' als Zahl?",
+    "options": [
+      "3.400.005",
+      "3.040.050",
+      "3.040.005",
+      "3.004.005"
+    ],
+    "answer": "C",
+    "hint": "Zerlege: 3 Millionen + 40 Tausend + 5.",
+    "explanation": "3.000.000 + 40.000 + 5 = 3.040.005.",
+    "more": "Eine Stellenwerttafel hilft, keine Null zu vergessen."
+  },
+  {
+    "id": "de-mathe5-004",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was ist der Nachfolger von 999.999?",
+    "options": [
+      "100.000",
+      "1.000.000",
+      "999.990",
+      "1.000.001"
+    ],
+    "answer": "B",
+    "hint": "Zähle einfach 1 dazu.",
+    "explanation": "999.999 + 1 = 1.000.000.",
+    "more": "Eine Million hat sechs Nullen."
+  },
+  {
+    "id": "de-mathe5-005",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 346 · 27.",
+    "options": [
+      "9.242",
+      "9.342",
+      "3.114",
+      "9.432"
+    ],
+    "answer": "B",
+    "hint": "Rechne 346 · 20 und 346 · 7 und addiere.",
+    "explanation": "346 · 20 = 6.920, 346 · 7 = 2.422, zusammen 9.342.",
+    "more": "Mit einem Überschlag (350 · 30 = 10.500) prüfst du, ob das Ergebnis passen kann."
+  },
+  {
+    "id": "de-mathe5-006",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 8.136 : 24.",
+    "options": [
+      "339",
+      "329",
+      "349",
+      "3.39"
+    ],
+    "answer": "A",
+    "hint": "Teile schrittweise: 81 : 24, dann weiter.",
+    "explanation": "24 · 339 = 8.136, also ist 8.136 : 24 = 339.",
+    "more": "Die Probe mit der Umkehraufgabe zeigt sofort, ob du richtig geteilt hast."
+  },
+  {
+    "id": "de-mathe5-007",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 1.205 · 304.",
+    "options": [
+      "36.632",
+      "366.230",
+      "48.200",
+      "366.320"
+    ],
+    "answer": "D",
+    "hint": "Vorsicht mit der Null in 304!",
+    "explanation": "1.205 · 300 = 361.500, 1.205 · 4 = 4.820, zusammen 366.320.",
+    "more": "Ein häufiger Fehler ist, die Null zu überspringen und nur mit 34 zu rechnen."
+  },
+  {
+    "id": "de-mathe5-008",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 7.042 : 7.",
+    "options": [
+      "106",
+      "1.060",
+      "1.006",
+      "1.016"
+    ],
+    "answer": "C",
+    "hint": "Achte auf die Nullen im Ergebnis.",
+    "explanation": "7 : 7 = 1, 0 : 7 = 0, 4 : 7 = 0 Rest 4, 42 : 7 = 6 → 1.006.",
+    "more": "Wenn eine Teilziffer kleiner als der Teiler ist, schreibst du eine 0 ins Ergebnis."
+  },
+  {
+    "id": "de-mathe5-009",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 48 − 6 · 5 + 12 : 4.",
+    "options": [
+      "213",
+      "9",
+      "21",
+      "13"
+    ],
+    "answer": "C",
+    "hint": "Punkt vor Strich!",
+    "explanation": "6 · 5 = 30, 12 : 4 = 3. Dann 48 − 30 + 3 = 21.",
+    "more": "Wer stur von links rechnet, bekommt (42 · 5 + 12) : 4 = 55,5 – falsch!"
+  },
+  {
+    "id": "de-mathe5-010",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne (36 − 12) : (2 + 4) · 3.",
+    "options": [
+      "4",
+      "12",
+      "72",
+      "1"
+    ],
+    "answer": "B",
+    "hint": "Erst die Klammern, dann von links nach rechts.",
+    "explanation": "24 : 6 = 4, dann 4 · 3 = 12.",
+    "more": "Bei gleichrangigen Rechenarten (: und ·) rechnet man von links nach rechts."
+  },
+  {
+    "id": "de-mathe5-011",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Rechnung ist ein Beispiel für das Distributivgesetz?",
+    "options": [
+      "7 · 23 = 7 · 20 + 7 · 3",
+      "7 · 23 = 23 · 7",
+      "7 · 23 = 7 · 20 · 3",
+      "7 · (2 · 3) = (7 · 2) · 3"
+    ],
+    "answer": "A",
+    "hint": "Distributiv heißt 'verteilen'.",
+    "explanation": "Beim Distributivgesetz wird die 7 auf beide Summanden 20 und 3 verteilt.",
+    "more": "23 · 7 = 7 · 23 ist das Kommutativgesetz, das mit den Klammern das Assoziativgesetz."
+  },
+  {
+    "id": "de-mathe5-012",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne geschickt: 25 · 17 · 4.",
+    "options": [
+      "425",
+      "1.600",
+      "170",
+      "1.700"
+    ],
+    "answer": "D",
+    "hint": "Tausche: 25 · 4 zuerst.",
+    "explanation": "25 · 4 = 100, 100 · 17 = 1.700.",
+    "more": "Beim Multiplizieren darf man die Reihenfolge beliebig ändern."
+  },
+  {
+    "id": "de-mathe5-013",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 99 · 34 geschickt.",
+    "options": [
+      "3.400",
+      "3.334",
+      "3.266",
+      "3.366"
+    ],
+    "answer": "D",
+    "hint": "99 = 100 − 1.",
+    "explanation": "100 · 34 − 1 · 34 = 3.400 − 34 = 3.366.",
+    "more": "Mit dem Distributivgesetz wird aus einer schweren Aufgabe eine leichte."
+  },
+  {
+    "id": "de-mathe5-014",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 2 · (15 + 3 · 4) − 10.",
+    "options": [
+      "62",
+      "34",
+      "44",
+      "54"
+    ],
+    "answer": "C",
+    "hint": "Erst in der Klammer: Punkt vor Strich.",
+    "explanation": "3 · 4 = 12, 15 + 12 = 27, 2 · 27 = 54, 54 − 10 = 44.",
+    "more": "Klammer zuerst, und in der Klammer gelten auch die Rechenregeln."
+  },
+  {
+    "id": "de-mathe5-015",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Zahl ist eine Primzahl?",
+    "options": [
+      "51",
+      "53",
+      "57",
+      "91"
+    ],
+    "answer": "B",
+    "hint": "Prüfe, ob sich die Zahl durch 3 oder 7 teilen lässt.",
+    "explanation": "51 = 3 · 17, 57 = 3 · 19, 91 = 7 · 13. Nur 53 hat genau zwei Teiler.",
+    "more": "91 sieht aus wie eine Primzahl, ist aber 7 · 13!"
+  },
+  {
+    "id": "de-mathe5-016",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Teiler hat die Zahl 36?",
+    "options": [
+      "9",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": "A",
+    "hint": "Schreibe Teilerpaare auf: 1·36, 2·18, …",
+    "explanation": "1, 2, 3, 4, 6, 9, 12, 18, 36 – das sind 9 Teiler.",
+    "more": "Quadratzahlen haben immer eine ungerade Anzahl von Teilern."
+  },
+  {
+    "id": "de-mathe5-017",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was ist das kleinste gemeinsame Vielfache (kgV) von 6 und 8?",
+    "options": [
+      "24",
+      "48",
+      "14",
+      "12"
+    ],
+    "answer": "A",
+    "hint": "Schreibe die Vielfachen von 8 auf und prüfe, welches durch 6 teilbar ist.",
+    "explanation": "Vielfache von 8: 8, 16, 24 … – 24 ist auch durch 6 teilbar.",
+    "more": "6 · 8 = 48 ist zwar gemeinsam, aber nicht das kleinste."
+  },
+  {
+    "id": "de-mathe5-018",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Was ist der größte gemeinsame Teiler (ggT) von 48 und 60?",
+    "options": [
+      "6",
+      "4",
+      "240",
+      "12"
+    ],
+    "answer": "D",
+    "hint": "Welche Teiler haben beide Zahlen?",
+    "explanation": "48 = 12 · 4, 60 = 12 · 5. 4 und 5 haben keinen gemeinsamen Teiler mehr, also ggT = 12.",
+    "more": "Den ggT braucht man später beim Kürzen von Brüchen."
+  },
+  {
+    "id": "de-mathe5-019",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Zahl ist durch 3 UND durch 4 teilbar?",
+    "options": [
+      "1.334",
+      "1.326",
+      "1.332",
+      "1.338"
+    ],
+    "answer": "C",
+    "hint": "Quersumme für 3, die letzten zwei Ziffern für 4.",
+    "explanation": "1.332: Quersumme 9 (teilbar durch 3), 32 ist durch 4 teilbar.",
+    "more": "Durch 3 und 4 teilbar heißt: durch 12 teilbar. 1.332 = 12 · 111."
+  },
+  {
+    "id": "de-mathe5-020",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie lautet die Primfaktorzerlegung von 84?",
+    "options": [
+      "2 · 3 · 14",
+      "2 · 2 · 3 · 7",
+      "4 · 21",
+      "2 · 2 · 21"
+    ],
+    "answer": "B",
+    "hint": "Alle Faktoren müssen Primzahlen sein.",
+    "explanation": "84 = 2 · 42 = 2 · 2 · 21 = 2 · 2 · 3 · 7.",
+    "more": "Jede Zahl hat genau eine Primfaktorzerlegung."
+  },
+  {
+    "id": "de-mathe5-021",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Zwei Busse fahren um 8:00 Uhr gemeinsam ab. Bus A fährt alle 12 Minuten, Bus B alle 18 Minuten. Wann fahren sie wieder gleichzeitig ab?",
+    "options": [
+      "8:30 Uhr",
+      "8:36 Uhr",
+      "9:00 Uhr",
+      "8:216 Uhr"
+    ],
+    "answer": "B",
+    "hint": "Suche das kgV von 12 und 18.",
+    "explanation": "kgV(12, 18) = 36, also nach 36 Minuten: 8:36 Uhr.",
+    "more": "Solche Aufgaben sind typische kgV-Sachaufgaben."
+  },
+  {
+    "id": "de-mathe5-022",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 2^10.",
+    "options": [
+      "1.024",
+      "20",
+      "1.000",
+      "512"
+    ],
+    "answer": "A",
+    "hint": "Verdopple zehnmal: 2, 4, 8, …",
+    "explanation": "2, 4, 8, 16, 32, 64, 128, 256, 512, 1.024.",
+    "more": "Deshalb hat ein Kilobyte manchmal 1.024 Byte."
+  },
+  {
+    "id": "de-mathe5-023",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Zahl ist KEINE Quadratzahl?",
+    "options": [
+      "144",
+      "196",
+      "225",
+      "200"
+    ],
+    "answer": "D",
+    "hint": "Welche Zahl ergibt mal sich selbst …?",
+    "explanation": "144 = 12², 196 = 14², 225 = 15². 200 liegt zwischen 14² und 15².",
+    "more": "Quadratzahlen enden nie auf 2, 3, 7 oder 8."
+  },
+  {
+    "id": "de-mathe5-024",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 3^4 − 4^2.",
+    "options": [
+      "-4",
+      "4",
+      "65",
+      "80"
+    ],
+    "answer": "C",
+    "hint": "3^4 = 3 · 3 · 3 · 3.",
+    "explanation": "3^4 = 81, 4^2 = 16, 81 − 16 = 65.",
+    "more": "Achtung: 3^4 ist nicht 3 · 4!"
+  },
+  {
+    "id": "de-mathe5-025",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 10^6 : 10^2.",
+    "options": [
+      "100.000",
+      "1.000",
+      "10.000",
+      "10^3"
+    ],
+    "answer": "C",
+    "hint": "Zähle die Nullen.",
+    "explanation": "1.000.000 : 100 = 10.000 = 10^4.",
+    "more": "Beim Teilen von Zehnerpotenzen zieht man die Nullen ab: 6 − 2 = 4."
+  },
+  {
+    "id": "de-mathe5-026",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Blatt wird immer wieder halbiert gefaltet. Wie viele Lagen sind es nach 6 Faltungen?",
+    "options": [
+      "12",
+      "64",
+      "36",
+      "32"
+    ],
+    "answer": "B",
+    "hint": "Jede Faltung verdoppelt die Lagen.",
+    "explanation": "2^6 = 64.",
+    "more": "Mehr als etwa 7-mal kann man ein normales Blatt kaum falten."
+  },
+  {
+    "id": "de-mathe5-027",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne 5² + 5² + 5² + 5².",
+    "options": [
+      "100",
+      "400",
+      "625",
+      "40"
+    ],
+    "answer": "A",
+    "hint": "5² = 25.",
+    "explanation": "4 · 25 = 100.",
+    "more": "Man kann auch 4 · 5² = (2 · 5)² = 10² rechnen."
+  },
+  {
+    "id": "de-mathe5-028",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Morgens sind es −7 °C, mittags ist es 12 Grad wärmer. Wie warm ist es mittags?",
+    "options": [
+      "19 °C",
+      "−19 °C",
+      "−5 °C",
+      "5 °C"
+    ],
+    "answer": "D",
+    "hint": "Gehe auf dem Thermometer 12 Schritte nach oben.",
+    "explanation": "−7 + 12 = 5, also 5 °C.",
+    "more": "Von −7 bis 0 sind 7 Grad, dann noch 5 weiter."
+  },
+  {
+    "id": "de-mathe5-029",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Der Temperaturunterschied zwischen −8 °C und 15 °C beträgt …",
+    "options": [
+      "7 Grad",
+      "−23 Grad",
+      "13 Grad",
+      "23 Grad"
+    ],
+    "answer": "D",
+    "hint": "Rechne den Abstand über die Null.",
+    "explanation": "Von −8 bis 0 sind 8 Grad, von 0 bis 15 sind 15 Grad: zusammen 23 Grad.",
+    "more": "Ein Unterschied ist immer positiv."
+  },
+  {
+    "id": "de-mathe5-030",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welche Zahl ist am kleinsten?",
+    "options": [
+      "−12",
+      "−2",
+      "−21",
+      "0"
+    ],
+    "answer": "C",
+    "hint": "Je weiter links auf dem Zahlenstrahl, desto kleiner.",
+    "explanation": "−21 liegt am weitesten links.",
+    "more": "Bei negativen Zahlen ist −21 kleiner als −12, obwohl 21 größer als 12 ist."
+  },
+  {
+    "id": "de-mathe5-031",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Taucher ist 15 m unter dem Meeresspiegel und taucht 8 m weiter nach unten. Wo ist er dann?",
+    "options": [
+      "−7 m",
+      "−23 m",
+      "23 m",
+      "7 m"
+    ],
+    "answer": "B",
+    "hint": "Unter dem Meeresspiegel heißt negativ.",
+    "explanation": "−15 − 8 = −23, also 23 m unter dem Meeresspiegel.",
+    "more": "Der tiefste Punkt im Meer liegt bei etwa −11.000 m."
+  },
+  {
+    "id": "de-mathe5-032",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Berechne −5 + 9 − 12.",
+    "options": [
+      "−8",
+      "8",
+      "−26",
+      "−2"
+    ],
+    "answer": "A",
+    "hint": "Rechne Schritt für Schritt von links.",
+    "explanation": "−5 + 9 = 4, 4 − 12 = −8.",
+    "more": "Auf dem Zahlenstrahl: Plus nach rechts, Minus nach links."
+  },
+  {
+    "id": "de-mathe5-033",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viel sind 3/4 von 2 Stunden in Minuten?",
+    "options": [
+      "90 Minuten",
+      "75 Minuten",
+      "45 Minuten",
+      "30 Minuten"
+    ],
+    "answer": "A",
+    "hint": "2 Stunden = 120 Minuten.",
+    "explanation": "120 : 4 = 30, 30 · 3 = 90 Minuten.",
+    "more": "Erst durch den Nenner teilen, dann mit dem Zähler malnehmen."
+  },
+  {
+    "id": "de-mathe5-034",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "In einer Klasse sind 28 Kinder, 3/7 davon sind Jungen. Wie viele Mädchen sind in der Klasse?",
+    "options": [
+      "12",
+      "21",
+      "4",
+      "16"
+    ],
+    "answer": "D",
+    "hint": "Rechne erst die Jungen aus.",
+    "explanation": "28 : 7 = 4, 4 · 3 = 12 Jungen, 28 − 12 = 16 Mädchen.",
+    "more": "Mädchen sind 4/7 der Klasse: 4 · 4 = 16."
+  },
+  {
+    "id": "de-mathe5-035",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Bruch ist größer als 1/2?",
+    "options": [
+      "3/7",
+      "4/9",
+      "5/8",
+      "2/5"
+    ],
+    "answer": "C",
+    "hint": "Vergleiche den Zähler mit der Hälfte des Nenners.",
+    "explanation": "Bei 5/8 ist 5 mehr als die Hälfte von 8 (4). Bei den anderen ist der Zähler kleiner als die Hälfte.",
+    "more": "Ein Bruch ist größer als 1/2, wenn der Zähler mehr als die Hälfte des Nenners ist."
+  },
+  {
+    "id": "de-mathe5-036",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Welcher Bruch ist gleich groß wie 2/3?",
+    "options": [
+      "4/5",
+      "8/12",
+      "6/8",
+      "3/4"
+    ],
+    "answer": "B",
+    "hint": "Erweitere 2/3.",
+    "explanation": "2/3 mit 4 erweitert ergibt 8/12.",
+    "more": "Beim Erweitern nimmt man Zähler und Nenner mit derselben Zahl mal."
+  },
+  {
+    "id": "de-mathe5-037",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Kuchen wird in 12 gleiche Stücke geteilt. Tim isst 1/4, Lea isst 1/3 des Kuchens. Wie viele Stücke bleiben übrig?",
+    "options": [
+      "7",
+      "5",
+      "10",
+      "3"
+    ],
+    "answer": "B",
+    "hint": "Rechne die Brüche in Stücke um.",
+    "explanation": "1/4 von 12 = 3 Stücke, 1/3 von 12 = 4 Stücke. 12 − 3 − 4 = 5.",
+    "more": "Übrig sind 5/12 des Kuchens."
+  },
+  {
+    "id": "de-mathe5-038",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Meter sind 3 km 45 m?",
+    "options": [
+      "3.045 m",
+      "3.450 m",
+      "345 m",
+      "3.405 m"
+    ],
+    "answer": "A",
+    "hint": "1 km = 1.000 m.",
+    "explanation": "3 km = 3.000 m, plus 45 m = 3.045 m.",
+    "more": "Achtung: 45 m stehen in der Zehner- und Einerstelle."
+  },
+  {
+    "id": "de-mathe5-039",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Gramm sind 2,5 kg?",
+    "options": [
+      "250 g",
+      "25.000 g",
+      "2.050 g",
+      "2.500 g"
+    ],
+    "answer": "D",
+    "hint": "1 kg = 1.000 g.",
+    "explanation": "2,5 · 1.000 = 2.500 g.",
+    "more": "Ein halbes Kilo sind 500 g."
+  },
+  {
+    "id": "de-mathe5-040",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Sekunden hat eine Stunde?",
+    "options": [
+      "360",
+      "600",
+      "3.600",
+      "6.000"
+    ],
+    "answer": "C",
+    "hint": "1 h = 60 min, 1 min = 60 s.",
+    "explanation": "60 · 60 = 3.600 Sekunden.",
+    "more": "Ein Tag hat 86.400 Sekunden."
+  },
+  {
+    "id": "de-mathe5-041",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Lkw hat 3,2 t geladen. Er lädt 850 kg ab. Wie viel hat er noch geladen?",
+    "options": [
+      "2.450 kg",
+      "3.115 kg",
+      "2.350 kg",
+      "2.350 t"
+    ],
+    "answer": "C",
+    "hint": "Rechne beide Angaben in kg um.",
+    "explanation": "3,2 t = 3.200 kg, 3.200 − 850 = 2.350 kg.",
+    "more": "1 t = 1.000 kg. Immer erst in dieselbe Einheit umrechnen!"
+  },
+  {
+    "id": "de-mathe5-042",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Film beginnt um 18:45 Uhr und dauert 135 Minuten. Wann endet er?",
+    "options": [
+      "20:20 Uhr",
+      "21:00 Uhr",
+      "19:80 Uhr",
+      "20:60 Uhr"
+    ],
+    "answer": "B",
+    "hint": "135 min = 2 h 15 min.",
+    "explanation": "18:45 + 2 h = 20:45, + 15 min = 21:00 Uhr.",
+    "more": "Eine Stunde hat 60, nicht 100 Minuten!"
+  },
+  {
+    "id": "de-mathe5-043",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele Millimeter sind 4 m 7 cm?",
+    "options": [
+      "4.070 mm",
+      "407 mm",
+      "4.700 mm",
+      "40.070 mm"
+    ],
+    "answer": "A",
+    "hint": "1 m = 1.000 mm, 1 cm = 10 mm.",
+    "explanation": "4 m = 4.000 mm, 7 cm = 70 mm, zusammen 4.070 mm.",
+    "more": "Zwischen m, dm, cm und mm ist die Umrechnungszahl immer 10."
+  },
+  {
+    "id": "de-mathe5-044",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "5 Hefte kosten 4,50 €. Was kosten 8 Hefte?",
+    "options": [
+      "8,00 €",
+      "6,40 €",
+      "7,50 €",
+      "7,20 €"
+    ],
+    "answer": "D",
+    "hint": "Rechne erst den Preis für ein Heft aus.",
+    "explanation": "4,50 € : 5 = 0,90 €, 0,90 € · 8 = 7,20 €.",
+    "more": "Diesen Weg über die Einheit nennt man Dreisatz."
+  },
+  {
+    "id": "de-mathe5-045",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Rechteck ist 12 cm lang und 7 cm breit. Wie groß ist sein Umfang?",
+    "options": [
+      "84 cm",
+      "19 cm",
+      "38 cm²",
+      "38 cm"
+    ],
+    "answer": "D",
+    "hint": "Umfang = 2 · (Länge + Breite).",
+    "explanation": "2 · (12 + 7) = 2 · 19 = 38 cm.",
+    "more": "Der Umfang wird in cm angegeben, die Fläche in cm²."
+  },
+  {
+    "id": "de-mathe5-046",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Quadrat hat einen Umfang von 36 cm. Wie groß ist seine Fläche?",
+    "options": [
+      "36 cm²",
+      "144 cm²",
+      "81 cm²",
+      "9 cm²"
+    ],
+    "answer": "C",
+    "hint": "Berechne zuerst die Seitenlänge.",
+    "explanation": "36 : 4 = 9 cm Seitenlänge, 9 · 9 = 81 cm².",
+    "more": "Umfang und Fläche sind zwei verschiedene Dinge!"
+  },
+  {
+    "id": "de-mathe5-047",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Zimmer ist 5 m lang und 4 m breit. Eine Teppichfliese ist 50 cm · 50 cm groß. Wie viele Fliesen braucht man?",
+    "options": [
+      "20",
+      "80",
+      "40",
+      "400"
+    ],
+    "answer": "B",
+    "hint": "Wie viele Fliesen passen in 1 m²?",
+    "explanation": "Fläche 20 m². In 1 m² passen 2 · 2 = 4 Fliesen. 20 · 4 = 80.",
+    "more": "Achtung beim Umrechnen: 1 m² = 10.000 cm²."
+  },
+  {
+    "id": "de-mathe5-048",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie viele cm² sind 1 m²?",
+    "options": [
+      "10.000 cm²",
+      "100 cm²",
+      "1.000 cm²",
+      "100.000 cm²"
+    ],
+    "answer": "A",
+    "hint": "1 m = 100 cm, also 100 cm · 100 cm.",
+    "explanation": "100 · 100 = 10.000 cm².",
+    "more": "Bei Flächen ist die Umrechnungszahl 100, nicht 10."
+  },
+  {
+    "id": "de-mathe5-049",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Quader ist 6 cm lang, 4 cm breit und 5 cm hoch. Wie groß ist sein Volumen?",
+    "options": [
+      "120 cm³",
+      "15 cm³",
+      "148 cm³",
+      "60 cm³"
+    ],
+    "answer": "A",
+    "hint": "Volumen = Länge · Breite · Höhe.",
+    "explanation": "6 · 4 · 5 = 120 cm³.",
+    "more": "148 cm² wäre die Oberfläche des Quaders."
+  },
+  {
+    "id": "de-mathe5-050",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Aquarium ist 50 cm lang, 30 cm breit und 40 cm hoch. Wie viele Liter passen hinein?",
+    "options": [
+      "600 Liter",
+      "6 Liter",
+      "120 Liter",
+      "60 Liter"
+    ],
+    "answer": "D",
+    "hint": "1 Liter = 1 dm³ = 1.000 cm³.",
+    "explanation": "50 · 30 · 40 = 60.000 cm³ = 60 dm³ = 60 Liter.",
+    "more": "Ein Würfel mit 10 cm Kantenlänge fasst genau 1 Liter."
+  },
+  {
+    "id": "de-mathe5-051",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Eine L-förmige Fläche besteht aus einem Rechteck 8 m · 3 m und einem Rechteck 4 m · 5 m. Wie groß ist die Gesamtfläche?",
+    "options": [
+      "20 m²",
+      "24 m²",
+      "44 m²",
+      "480 m²"
+    ],
+    "answer": "C",
+    "hint": "Berechne beide Teilflächen und addiere.",
+    "explanation": "8 · 3 = 24 m², 4 · 5 = 20 m², zusammen 44 m².",
+    "more": "Zusammengesetzte Flächen zerlegt man in Rechtecke."
+  },
+  {
+    "id": "de-mathe5-052",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie groß ist der Winkel zwischen den Uhrzeigern um 3 Uhr?",
+    "options": [
+      "30°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    "answer": "B",
+    "hint": "Zwischen zwei Zahlen auf der Uhr liegen 30°.",
+    "explanation": "Von 12 bis 3 sind es 3 · 30° = 90°, ein rechter Winkel.",
+    "more": "Der ganze Kreis hat 360°, geteilt durch 12 Stunden = 30°."
+  },
+  {
+    "id": "de-mathe5-053",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Winkel ist 135° groß. Wie nennt man ihn?",
+    "options": [
+      "spitzer Winkel",
+      "stumpfer Winkel",
+      "rechter Winkel",
+      "überstumpfer Winkel"
+    ],
+    "answer": "B",
+    "hint": "Er liegt zwischen 90° und 180°.",
+    "explanation": "Winkel zwischen 90° und 180° heißen stumpf.",
+    "more": "Überstumpfe Winkel sind größer als 180°."
+  },
+  {
+    "id": "de-mathe5-054",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Die Punkte A(1|1), B(6|1), C(6|4) und D sind Ecken eines Rechtecks. Welche Koordinaten hat D?",
+    "options": [
+      "(1|4)",
+      "(4|1)",
+      "(4|6)",
+      "(6|6)"
+    ],
+    "answer": "A",
+    "hint": "D liegt über A und auf gleicher Höhe wie C.",
+    "explanation": "D hat den x-Wert von A (1) und den y-Wert von C (4): D(1|4).",
+    "more": "Beim Punkt (x|y) kommt immer zuerst der Rechtswert, dann der Hochwert."
+  },
+  {
+    "id": "de-mathe5-055",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie groß ist die Fläche des Rechtecks mit den Ecken A(2|1), B(7|1), C(7|5), D(2|5) (1 Einheit = 1 cm)?",
+    "options": [
+      "18 cm²",
+      "35 cm²",
+      "9 cm²",
+      "20 cm²"
+    ],
+    "answer": "D",
+    "hint": "Bestimme Länge und Breite aus den Koordinaten.",
+    "explanation": "Länge 7 − 2 = 5 cm, Breite 5 − 1 = 4 cm, Fläche 20 cm².",
+    "more": "18 cm wäre der Umfang."
+  },
+  {
+    "id": "de-mathe5-056",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Mia hat in fünf Tests die Punkte 18, 22, 15, 20 und 25. Wie hoch ist ihr Durchschnitt?",
+    "options": [
+      "22",
+      "15",
+      "20",
+      "100"
+    ],
+    "answer": "C",
+    "hint": "Alles addieren, dann durch die Anzahl teilen.",
+    "explanation": "18 + 22 + 15 + 20 + 25 = 100, 100 : 5 = 20.",
+    "more": "Der Durchschnitt heißt auch Mittelwert."
+  },
+  {
+    "id": "de-mathe5-057",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie heißt die nächste Zahl: 2, 6, 18, 54, …?",
+    "options": [
+      "108",
+      "58",
+      "162",
+      "216"
+    ],
+    "answer": "C",
+    "hint": "Womit wird jedes Mal multipliziert?",
+    "explanation": "Jede Zahl ist das Dreifache der vorherigen: 54 · 3 = 162.",
+    "more": "Solche Folgen nennt man geometrische Folgen."
+  },
+  {
+    "id": "de-mathe5-058",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Wie heißt die nächste Zahl: 1, 4, 9, 16, 25, …?",
+    "options": [
+      "30",
+      "36",
+      "34",
+      "49"
+    ],
+    "answer": "B",
+    "hint": "Denke an Quadratzahlen.",
+    "explanation": "1², 2², 3², 4², 5², also 6² = 36.",
+    "more": "Die Abstände (3, 5, 7, 9, 11) sind die ungeraden Zahlen."
+  },
+  {
+    "id": "de-mathe5-059",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Ein Kino hat 18 Reihen mit je 24 Plätzen. 137 Plätze sind frei. Wie viele Plätze sind besetzt?",
+    "options": [
+      "295",
+      "432",
+      "569",
+      "285"
+    ],
+    "answer": "A",
+    "hint": "Berechne zuerst alle Plätze.",
+    "explanation": "18 · 24 = 432 Plätze, 432 − 137 = 295 besetzt.",
+    "more": "Zuerst die Gesamtzahl, dann den Rest – typisch für Sachaufgaben in zwei Schritten."
+  },
+  {
+    "id": "de-mathe5-060",
+    "subject": "mathe",
+    "difficulty": "hard",
+    "grade": 5,
+    "type": "choice",
+    "stem": "Für einen Ausflug zahlen 26 Kinder je 14 € und 3 Erwachsene je 22 €. Wie viel kostet der Ausflug zusammen?",
+    "options": [
+      "364 €",
+      "1.044 €",
+      "412 €",
+      "430 €"
+    ],
+    "answer": "D",
+    "hint": "Rechne Kinder und Erwachsene getrennt.",
+    "explanation": "26 · 14 = 364 €, 3 · 22 = 66 €, zusammen 430 €.",
+    "more": "364 € ist nur der Preis für die Kinder."
+  }
+]
