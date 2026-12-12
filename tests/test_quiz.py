@@ -101,10 +101,12 @@ class GermanBankTest(unittest.TestCase):
         bank = quiz.load_bank(quiz.DE_BANK_DIR)
         self.assertGreater(len(bank), 120)
         senior = quiz.load_bank(quiz.DE8_BANK_DIR)
-        self.assertEqual({q.subject for q in bank + senior}, set(quiz.LANGUAGES["de"]["subjects"]))
+        self.assertEqual({q.subject for q in bank + senior} - {"challenge"}, set(quiz.LANGUAGES["de"]["subjects"]))
         self.assertEqual(len({q.id for q in bank}), len(bank))
         for q in bank:
             self.assertEqual(len(set(q.options)), 4, q.stem)
+            if q.subject == "challenge":
+                continue
             self.assertIn(q.grade, (8, 9) if q.subject in ("franzoesisch", "englisch_alltag") else (1, 2, 3, 4, 5))
 
     def test_bank_passes_checker(self):

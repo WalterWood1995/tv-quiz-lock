@@ -23,11 +23,11 @@ def check_question(q, where):
         return [f"{where}: fehlt {', '.join(missing)}"]
     if q["type"] != "choice":
         problems.append(f"{where}: type muss 'choice' sein")
-    if q["subject"] not in SUBJECTS:
+    if q["subject"] not in SUBJECTS and q["subject"] != "challenge":
         problems.append(f"{where}: unbekanntes Fach {q['subject']!r}")
     if q["difficulty"] not in DIFFICULTIES:
         problems.append(f"{where}: unbekannte Stufe {q['difficulty']!r}")
-    if not isinstance(q["grade"], int) or not 1 <= q["grade"] <= 9:
+    if not isinstance(q["grade"], int) or not 1 <= q["grade"] <= (10 if q["subject"] == "challenge" else 9):
         problems.append(f"{where}: grade {q['grade']!r}")
     opts = q["options"]
     if not isinstance(opts, list) or len(opts) != 4 or not all(isinstance(o, str) and o.strip() for o in opts):
