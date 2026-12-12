@@ -511,7 +511,7 @@
       buttons[r.answer].classList.add("good");
       if (!r.correct) buttons[choice].classList.add("bad");
       lastResult = r;
-      nextAllowed = new Date().getTime() + (r.correct ? 800 : 2500);  // 确定键松开时焦点已到「下一题」，不能让它连带跳过去
+      nextAllowed = new Date().getTime() + 800;  // 确定键松开时焦点已到「下一题」，不能让它连带跳过去
       sinceVideo += 1;
       if (r.correct) {
         // 答对：不打扰，只有彩纸和一行字；想听讲解可以按「讲一讲」

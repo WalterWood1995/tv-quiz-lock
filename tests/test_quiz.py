@@ -187,6 +187,18 @@ class RulesTest(unittest.TestCase):
     def test_too_fast_earns_nothing(self):
         self.assertEqual(quiz.evaluate(self.rules, self.easy, True, 1, 0, 0)[0], 0)
 
+    def test_no_pause_removes_all_waits(self):
+        rules = quiz.Rules(no_pause=True)
+        self.assertGreater(quiz.evaluate(rules, self.easy, True, 0.2, 0, 0)[0], 0)
+        engine = quiz.QuizEngine(rules, rng=random.Random(3))
+        for _ in range(4):
+            q = engine.next_question("medium")
+            engine.answer(q.id, (q.answer + 1) % 4, 0, 0)
+        self.assertEqual(engine.cooling_down(), 0)
+        q = engine.next_question("medium")
+        self.assertEqual(engine.skip(q.id, 10)["wait"], 0)
+        self.assertEqual(engine.reading_wait(), 0)
+
     def test_only_easy_wrong_is_penalized_down_to_floor(self):
         self.assertEqual(quiz.evaluate(self.rules, self.hard, False, 10, 0, 0)[0], -4)  # 难题扣一半
         self.assertEqual(quiz.evaluate(self.rules, self.easy, False, 10, 0, 0)[0], -4)  # 简单题扣双倍

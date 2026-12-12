@@ -41,6 +41,7 @@ LANGUAGES = {
             "streak": " 连续答错 3 题了，先看讲解，1 分钟后再继续。",
             "repeat_reward": "（这题第 {n} 次出现，奖励只有 1/{k}）",
             "skipped": "跳过了，-{d}。先看完讲解，{s} 秒后才能继续。",
+            "skipped_now": "跳过了，-{d}。",
             "must_read": "先看完讲解，还有 {s} 秒",
             "repeat_penalty": "（这题第 {n} 次出现，答错扣一半分值）",
             "repeat_seen": "（这题第 {n} 次出现）",
@@ -71,6 +72,7 @@ LANGUAGES = {
             "streak": " Drei Fehler hintereinander – lies die Erklärung, in 1 Minute geht es weiter.",
             "repeat_reward": " (Diese Aufgabe kommt zum {n}. Mal – nur 1/{k} der Belohnung.)",
             "skipped": "Übersprungen, −{d}. Lies die Erklärung, in {s} Sekunden geht es weiter.",
+            "skipped_now": "Übersprungen, −{d}.",
             "must_read": "Lies zuerst die Erklärung, noch {s} Sekunden.",
             "repeat_penalty": " (Diese Aufgabe kommt zum {n}. Mal – Fehler kostet die Hälfte des Werts.)",
             "repeat_seen": " (Diese Aufgabe kommt zum {n}. Mal.)",
@@ -566,6 +568,7 @@ class Rules:
     daily_earn_cap: int = 60
     min_balance: int = -30
     min_answer_seconds: int = 3
+    no_pause: bool = False  # true：取消题间一切等待（太快不计、连错冷却、跳过后看讲解）
     grade: int = 7
     subjects: list = field(default_factory=lambda: ["math", "english", "chinese"])
     language: str = "zh"
@@ -595,6 +598,7 @@ class Rules:
             daily_earn_cap=q.getint("daily_earn_cap", d.daily_earn_cap),
             min_balance=q.getint("min_balance", d.min_balance),
             min_answer_seconds=q.getint("min_answer_seconds", d.min_answer_seconds),
+            no_pause=q.getboolean("no_pause", d.no_pause),
             grade=q.getint("grade", LANGUAGES[lang]["grade"]),
             subjects=[s.strip() for s in q.get("subjects", ",".join(known)).split(",") if s.strip() in known]
                      or list(known),
@@ -623,6 +627,8 @@ def penalty(rules, difficulty):
 
 def min_seconds(rules, question):
     """阅读理解第 1 小题要先读完短文：按 reading_speed（每秒字母数，默认 10，汉字按三分之一）估。"""
+    if rules.no_pause:
+        return 0
     if question.passage and question.id.endswith("-1"):
         cjk = any("\u4e00" <= c <= "\u9fff" for c in question.passage[:50])
         return max(rules.min_answer_seconds, int(len(question.passage) / (rules.reading_speed / 3 if cjk else rules.reading_speed)))
@@ -741,12 +747,13 @@ class QuizEngine:
             return {"error": self.lang["msg"]["expired"]}
         q, _ = self.pending.pop(qid)
         wait = min(60, max(12, len(q.explanation + q.more) // 8))
-        self.read_until = time.time() + wait
+        self.read_until = 0 if self.rules.no_pause else time.time() + wait
+        wait = 0 if self.rules.no_pause else wait
         cost = self.rules.reward["easy"] if self.rules.skip_penalty is None else self.rules.skip_penalty
         delta = -min(cost, max(0, remaining - self.rules.min_balance)) if remaining is not None else 0
         return self._hold(q, {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation,
                               "more": q.more, "delta": delta, "wait": wait,
-                              "message": self.lang["msg"]["skipped"].format(s=wait, d=amount(self.rules, -delta))}, remaining)
+                              "message": self.lang["msg"]["skipped_now" if self.rules.no_pause else "skipped"].format(s=wait, d=amount(self.rules, -delta))}, remaining)
 
     def _hold(self, q, result, remaining):
         """阅读理解：每道小题的加减分先记着，整篇的小题全部答完才一次算总成绩。"""
@@ -852,7 +859,7 @@ class QuizEngine:
         s[2] = s[2] + 1 if correct else 0
         self._save_stats()
         self.wrong_streak = 0 if correct else self.wrong_streak + 1
-        if self.wrong_streak >= self.WRONG_LIMIT:
+        if self.wrong_streak >= self.WRONG_LIMIT and not self.rules.no_pause:
             self.wrong_streak = 0
             self.cooldown_until = time.time() + self.COOLDOWN
             message += self.lang["msg"]["streak"]
