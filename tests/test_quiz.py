@@ -721,6 +721,28 @@ class ReadingTotalTest(unittest.TestCase):
         self.assertEqual(e.held, [])
 
 
+class ChallengeTest(unittest.TestCase):
+    def test_challenge_share_and_penalty(self):
+        import json, tempfile, pathlib
+        d = pathlib.Path(tempfile.mkdtemp())
+        c = {"id": "de-chal-x-1", "subject": "challenge", "difficulty": "hard", "grade": 10, "type": "choice",
+             "stem": "2+2?", "options": ["4", "5", "6", "7"], "answer": "A", "explanation": "4"}
+        (d / "challenge.json").write_text(json.dumps([c]), encoding="utf-8")
+        rules = quiz.Rules(language="de", challenge_share=1.0, challenge_wrong=20, min_balance=-100, no_pause=True)
+        e = quiz.QuizEngine(rules, str(d), rng=random.Random(1))
+        q = e.next_question("easy")
+        self.assertEqual(q.id, "de-chal-x-1")
+        self.assertIn("20 Minuten", q.stem)
+        self.assertEqual(e.answer(q.id, 1, 0, 0)["delta"], -20)
+        q = e.next_question("easy")
+        self.assertEqual(e.skip(q.id, 0)["delta"], -20)
+        e.read_until = 0
+        q = e.next_question("easy")
+        self.assertAlmostEqual(e.answer(q.id, 0, 0, 0)["delta"], rules.reward["hard"])
+        e2 = quiz.QuizEngine(quiz.Rules(language="de"), str(d), rng=random.Random(1))
+        self.assertNotEqual(e2.next_question("easy").subject, "challenge")
+
+
 class GradeFiveTest(unittest.TestCase):
     def test_grades_5_and_6_still_have_questions(self):
         from homecontrol.quiz import QuizEngine, Rules

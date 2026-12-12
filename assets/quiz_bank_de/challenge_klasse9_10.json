@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "de-chal-mathe-001",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Löse x² − 5x + 6 = 0.",
+    "options": [
+      "x = −1 oder x = 6",
+      "x = 1 oder x = 6",
+      "x = −2 oder x = −3",
+      "x = 2 oder x = 3"
+    ],
+    "answer": "D",
+    "hint": "Suche zwei Zahlen mit Produkt 6 und Summe 5.",
+    "explanation": "x² − 5x + 6 = (x − 2)(x − 3), also x = 2 oder x = 3.",
+    "more": "Der Satz von Vieta: Summe der Lösungen = −p, Produkt = q."
+  },
+  {
+    "id": "de-chal-mathe-002",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Lösungen hat x² = 49?",
+    "options": [
+      "x = 7 oder x = −7",
+      "keine Lösung",
+      "x = 24,5",
+      "nur x = 7"
+    ],
+    "answer": "A",
+    "hint": "Auch eine negative Zahl zum Quadrat ist positiv.",
+    "explanation": "7² = 49 und (−7)² = 49, also zwei Lösungen.",
+    "more": "Eine quadratische Gleichung kann 0, 1 oder 2 Lösungen haben."
+  },
+  {
+    "id": "de-chal-mathe-003",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. Wie lang ist die Hypotenuse?",
+    "options": [
+      "14 cm",
+      "10 cm",
+      "100 cm",
+      "12 cm"
+    ],
+    "answer": "B",
+    "hint": "a² + b² = c²",
+    "explanation": "36 + 64 = 100, √100 = 10 cm.",
+    "more": "3-4-5 ist das bekannteste pythagoreische Tripel; 6-8-10 ist das Doppelte."
+  },
+  {
+    "id": "de-chal-mathe-004",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Hypotenuse 13 cm, eine Kathete 5 cm. Wie lang ist die andere Kathete?",
+    "options": [
+      "8 cm",
+      "144 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "answer": "C",
+    "hint": "Stelle a² + b² = c² nach b um.",
+    "explanation": "169 − 25 = 144, √144 = 12 cm.",
+    "more": "5-12-13 ist ebenfalls ein pythagoreisches Tripel."
+  },
+  {
+    "id": "de-chal-mathe-005",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel ist 2¹⁰?",
+    "options": [
+      "2048",
+      "20",
+      "512",
+      "1024"
+    ],
+    "answer": "D",
+    "hint": "Verdopple 10-mal ab 1.",
+    "explanation": "2¹⁰ = 1024.",
+    "more": "1024 Byte sind ein Kibibyte – deshalb kennt man diese Zahl aus der Informatik."
+  },
+  {
+    "id": "de-chal-mathe-006",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Berechne √144 + √25.",
+    "options": [
+      "13",
+      "19",
+      "17",
+      "12"
+    ],
+    "answer": "C",
+    "hint": "Ziehe die Wurzeln einzeln.",
+    "explanation": "√144 = 12, √25 = 5, zusammen 17.",
+    "more": "Achtung: √144 + √25 ist nicht √169 = 13 – Wurzeln darf man nicht einfach addieren."
+  },
+  {
+    "id": "de-chal-mathe-007",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Vereinfache (a³)².",
+    "options": [
+      "a⁹",
+      "2a³",
+      "a⁶",
+      "a⁵"
+    ],
+    "answer": "C",
+    "hint": "Potenz einer Potenz: Exponenten multiplizieren.",
+    "explanation": "(a³)² = a³·a³ = a⁶.",
+    "more": "Beim Multiplizieren gleicher Basen werden Exponenten addiert, beim Potenzieren multipliziert."
+  },
+  {
+    "id": "de-chal-mathe-008",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel ist 10⁻³?",
+    "options": [
+      "0,001",
+      "−1000",
+      "0,01",
+      "0,0001"
+    ],
+    "answer": "A",
+    "hint": "Negativer Exponent bedeutet Kehrwert.",
+    "explanation": "10⁻³ = 1/10³ = 1/1000 = 0,001.",
+    "more": "Das Vorsatzzeichen „milli“ steht für 10⁻³."
+  },
+  {
+    "id": "de-chal-mathe-009",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Löse: x + y = 10 und x − y = 4.",
+    "options": [
+      "x = 3, y = 7",
+      "x = 6, y = 4",
+      "x = 7, y = 3",
+      "x = 5, y = 5"
+    ],
+    "answer": "C",
+    "hint": "Addiere die beiden Gleichungen.",
+    "explanation": "2x = 14, also x = 7 und y = 3.",
+    "more": "Das ist das Additionsverfahren."
+  },
+  {
+    "id": "de-chal-mathe-010",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Löse: 2x + y = 7 und x + y = 4.",
+    "options": [
+      "x = 1, y = 3",
+      "x = 3, y = 1",
+      "x = 2, y = 3",
+      "x = 4, y = 0"
+    ],
+    "answer": "B",
+    "hint": "Subtrahiere die zweite von der ersten Gleichung.",
+    "explanation": "Differenz: x = 3, dann y = 4 − 3 = 1.",
+    "more": "Probe: 2·3 + 1 = 7 und 3 + 1 = 4."
+  },
+  {
+    "id": "de-chal-mathe-011",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel sind 20 % von 350?",
+    "options": [
+      "35",
+      "70",
+      "17,5",
+      "60"
+    ],
+    "answer": "B",
+    "hint": "20 % = ein Fünftel.",
+    "explanation": "350 : 5 = 70.",
+    "more": "10 % findet man durch Teilen durch 10; 20 % ist das Doppelte."
+  },
+  {
+    "id": "de-chal-mathe-012",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Preis von 80 € steigt um 25 %. Wie hoch ist der neue Preis?",
+    "options": [
+      "95 €",
+      "105 €",
+      "120 €",
+      "100 €"
+    ],
+    "answer": "D",
+    "hint": "25 % von 80 € ausrechnen und addieren.",
+    "explanation": "25 % von 80 € = 20 €, also 100 €.",
+    "more": "Man kann auch direkt rechnen: 80 € · 1,25 = 100 €."
+  },
+  {
+    "id": "de-chal-mathe-013",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel Zinsen bringen 500 € in einem Jahr bei 4 % Zinsen?",
+    "options": [
+      "4 €",
+      "24 €",
+      "20 €",
+      "200 €"
+    ],
+    "answer": "C",
+    "hint": "Z = K · p/100",
+    "explanation": "500 · 4/100 = 20 €.",
+    "more": "Bei mehreren Jahren mit Zinseszins wächst das Kapital mit dem Faktor 1,04 pro Jahr."
+  },
+  {
+    "id": "de-chal-mathe-014",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "200 € werden 2 Jahre mit 10 % Zinseszins angelegt. Wie hoch ist das Endkapital?",
+    "options": [
+      "240 €",
+      "242 €",
+      "220 €",
+      "244 €"
+    ],
+    "answer": "B",
+    "hint": "Jedes Jahr mit 1,1 multiplizieren.",
+    "explanation": "200 · 1,1 = 220; 220 · 1,1 = 242 €.",
+    "more": "Im zweiten Jahr gibt es auch Zinsen auf die Zinsen des ersten Jahres."
+  },
+  {
+    "id": "de-chal-mathe-015",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Preis wird erst um 20 % gesenkt und danach um 20 % erhöht. Wie ist der Endpreis im Vergleich zum Anfangspreis?",
+    "options": [
+      "2 % niedriger",
+      "4 % höher",
+      "genau gleich",
+      "4 % niedriger"
+    ],
+    "answer": "D",
+    "hint": "Multipliziere die Faktoren 0,8 und 1,2.",
+    "explanation": "0,8 · 1,2 = 0,96, also 4 % weniger als vorher.",
+    "more": "Die 20 % Erhöhung beziehen sich auf den schon gesenkten, kleineren Preis."
+  },
+  {
+    "id": "de-chal-mathe-016",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie groß ist sin(30°)?",
+    "options": [
+      "0,5",
+      "√3/2",
+      "1",
+      "√2/2"
+    ],
+    "answer": "A",
+    "hint": "Denk an das halbe gleichseitige Dreieck.",
+    "explanation": "sin(30°) = 1/2 = 0,5.",
+    "more": "√3/2 ist sin(60°) und √2/2 ist sin(45°)."
+  },
+  {
+    "id": "de-chal-mathe-017",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Rechtwinkliges Dreieck: Gegenkathete von α ist 3 cm, Hypotenuse 6 cm. Wie groß ist α?",
+    "options": [
+      "30°",
+      "50°",
+      "60°",
+      "45°"
+    ],
+    "answer": "A",
+    "hint": "sin(α) = Gegenkathete : Hypotenuse",
+    "explanation": "sin(α) = 3/6 = 0,5, also α = 30°.",
+    "more": "Merkregel: Gegenkathete halb so lang wie Hypotenuse bedeutet 30°."
+  },
+  {
+    "id": "de-chal-mathe-018",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie groß ist tan(45°)?",
+    "options": [
+      "0",
+      "1",
+      "0,5",
+      "√2"
+    ],
+    "answer": "B",
+    "hint": "Im gleichschenklig-rechtwinkligen Dreieck sind beide Katheten gleich lang.",
+    "explanation": "tan(45°) = Gegenkathete : Ankathete = 1.",
+    "more": "tan = sin : cos."
+  },
+  {
+    "id": "de-chal-mathe-019",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zwei normale Würfel werden geworfen. Wie groß ist die Wahrscheinlichkeit für die Augensumme 7?",
+    "options": [
+      "1/12",
+      "1/6",
+      "7/36",
+      "1/11"
+    ],
+    "answer": "B",
+    "hint": "Es gibt 36 gleich wahrscheinliche Paare.",
+    "explanation": "6 günstige Paare (1+6, 2+5, …, 6+1): 6/36 = 1/6.",
+    "more": "7 ist die häufigste Augensumme bei zwei Würfeln."
+  },
+  {
+    "id": "de-chal-mathe-020",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zwei Münzen werden geworfen. Wie groß ist die Wahrscheinlichkeit, zweimal Kopf zu bekommen?",
+    "options": [
+      "3/4",
+      "1/2",
+      "1/3",
+      "1/4"
+    ],
+    "answer": "D",
+    "hint": "Multipliziere die Einzelwahrscheinlichkeiten.",
+    "explanation": "1/2 · 1/2 = 1/4.",
+    "more": "Das ist die Pfadregel im Baumdiagramm."
+  },
+  {
+    "id": "de-chal-mathe-021",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "In einer Urne sind 3 rote und 2 blaue Kugeln. Man zieht 2 Kugeln ohne Zurücklegen. Wie wahrscheinlich sind beide rot?",
+    "options": [
+      "2/5",
+      "3/10",
+      "9/25",
+      "6/25"
+    ],
+    "answer": "B",
+    "hint": "Nach dem ersten Zug sind nur noch 4 Kugeln da.",
+    "explanation": "3/5 · 2/4 = 6/20 = 3/10.",
+    "more": "9/25 wäre das Ergebnis mit Zurücklegen."
+  },
+  {
+    "id": "de-chal-mathe-022",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches Volumen hat ein Würfel mit 4 cm Kantenlänge?",
+    "options": [
+      "48 cm³",
+      "16 cm³",
+      "96 cm³",
+      "64 cm³"
+    ],
+    "answer": "D",
+    "hint": "V = a³",
+    "explanation": "4 · 4 · 4 = 64 cm³.",
+    "more": "96 cm² wäre seine Oberfläche (6 · 16)."
+  },
+  {
+    "id": "de-chal-mathe-023",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zylinder: Radius 2 cm, Höhe 5 cm. Wie groß ist das Volumen?",
+    "options": [
+      "20π cm³",
+      "40π cm³",
+      "10π cm³",
+      "20 cm³"
+    ],
+    "answer": "A",
+    "hint": "V = π · r² · h",
+    "explanation": "π · 4 · 5 = 20π cm³ (ca. 62,8 cm³).",
+    "more": "Das Volumen eines Prismas oder Zylinders ist immer Grundfläche mal Höhe."
+  },
+  {
+    "id": "de-chal-mathe-024",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Kegel: Radius 3 cm, Höhe 4 cm. Wie groß ist das Volumen?",
+    "options": [
+      "4π cm³",
+      "36π cm³",
+      "15π cm³",
+      "12π cm³"
+    ],
+    "answer": "D",
+    "hint": "V = ⅓ · π · r² · h",
+    "explanation": "⅓ · π · 9 · 4 = 12π cm³.",
+    "more": "Ein Kegel hat genau ein Drittel des Volumens eines Zylinders mit gleicher Grundfläche und Höhe."
+  },
+  {
+    "id": "de-chal-mathe-025",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches Volumen hat eine Kugel mit Radius 3 cm?",
+    "options": [
+      "36π cm³",
+      "12π cm³",
+      "108π cm³",
+      "27π cm³"
+    ],
+    "answer": "A",
+    "hint": "V = 4/3 · π · r³",
+    "explanation": "4/3 · π · 27 = 36π cm³.",
+    "more": "Die Oberfläche derselben Kugel ist 4πr² = 36π cm² – zufällig dieselbe Zahl."
+  },
+  {
+    "id": "de-chal-mathe-026",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welchen Scheitelpunkt hat f(x) = (x − 2)² + 3?",
+    "options": [
+      "S(2 | 3)",
+      "S(−2 | 3)",
+      "S(2 | −3)",
+      "S(3 | 2)"
+    ],
+    "answer": "A",
+    "hint": "Scheitelpunktform: f(x) = (x − d)² + e",
+    "explanation": "Bei (x − d)² + e ist S(d | e) = (2 | 3).",
+    "more": "Achtung Vorzeichen: (x − 2) verschiebt nach rechts."
+  },
+  {
+    "id": "de-chal-mathe-027",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viele reelle Lösungen hat x² + 4x + 5 = 0?",
+    "options": [
+      "unendlich viele",
+      "genau eine",
+      "keine",
+      "zwei"
+    ],
+    "answer": "C",
+    "hint": "Berechne die Diskriminante b² − 4ac.",
+    "explanation": "16 − 20 = −4 < 0, also keine reelle Lösung.",
+    "more": "Die Parabel liegt komplett oberhalb der x-Achse."
+  },
+  {
+    "id": "de-chal-mathe-028",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Vereinfache √50.",
+    "options": [
+      "2√5",
+      "5√2",
+      "25√2",
+      "10√5"
+    ],
+    "answer": "B",
+    "hint": "Zerlege 50 = 25 · 2.",
+    "explanation": "√50 = √25 · √2 = 5√2.",
+    "more": "Teilweises Wurzelziehen funktioniert mit Quadratzahl-Faktoren."
+  },
+  {
+    "id": "de-chal-mathe-029",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Berechne 3⁰ + 3⁻¹.",
+    "options": [
+      "2/3",
+      "4/3",
+      "1/3",
+      "0"
+    ],
+    "answer": "B",
+    "hint": "Jede Zahl (außer 0) hoch 0 ist 1.",
+    "explanation": "1 + 1/3 = 4/3.",
+    "more": "3⁻¹ ist der Kehrwert von 3."
+  },
+  {
+    "id": "de-chal-mathe-030",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Rechteck ist 9 cm breit und 12 cm lang. Wie lang ist die Diagonale?",
+    "options": [
+      "21 cm",
+      "13 cm",
+      "15 cm",
+      "17 cm"
+    ],
+    "answer": "C",
+    "hint": "Die Diagonale ist die Hypotenuse.",
+    "explanation": "81 + 144 = 225, √225 = 15 cm.",
+    "more": "9-12-15 ist das Dreifache von 3-4-5."
+  },
+  {
+    "id": "de-chal-physik-001",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Auto beschleunigt in 4 s gleichmäßig von 0 auf 20 m/s. Wie groß ist die Beschleunigung?",
+    "options": [
+      "80 m/s²",
+      "0,2 m/s²",
+      "5 m/s²",
+      "16 m/s²"
+    ],
+    "answer": "C",
+    "hint": "a = Δv : Δt",
+    "explanation": "20 m/s : 4 s = 5 m/s².",
+    "more": "Erdbeschleunigung ist etwa 9,81 m/s² – fast doppelt so viel."
+  },
+  {
+    "id": "de-chal-physik-002",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Auf einen Körper mit 2 kg Masse wirkt eine Beschleunigung von 3 m/s². Wie groß ist die Kraft?",
+    "options": [
+      "6 N",
+      "0,67 N",
+      "1,5 N",
+      "5 N"
+    ],
+    "answer": "A",
+    "hint": "F = m · a",
+    "explanation": "2 kg · 3 m/s² = 6 N.",
+    "more": "Das ist das zweite newtonsche Gesetz."
+  },
+  {
+    "id": "de-chal-physik-003",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel sind 72 km/h in m/s?",
+    "options": [
+      "259,2 m/s",
+      "20 m/s",
+      "36 m/s",
+      "7,2 m/s"
+    ],
+    "answer": "B",
+    "hint": "Teile durch 3,6.",
+    "explanation": "72 : 3,6 = 20 m/s.",
+    "more": "1 m/s = 3,6 km/h, weil 1 h 3600 s hat."
+  },
+  {
+    "id": "de-chal-physik-004",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Radfahrer fährt 1 Minute lang mit 15 m/s. Welche Strecke legt er zurück?",
+    "options": [
+      "9000 m",
+      "15 m",
+      "90 m",
+      "900 m"
+    ],
+    "answer": "D",
+    "hint": "s = v · t, Zeit in Sekunden!",
+    "explanation": "15 m/s · 60 s = 900 m.",
+    "more": "Achte immer auf passende Einheiten."
+  },
+  {
+    "id": "de-chal-physik-005",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche kinetische Energie hat ein 2-kg-Ball mit 3 m/s?",
+    "options": [
+      "6 J",
+      "9 J",
+      "18 J",
+      "3 J"
+    ],
+    "answer": "B",
+    "hint": "E = ½ · m · v²",
+    "explanation": "½ · 2 · 9 = 9 J.",
+    "more": "Doppelte Geschwindigkeit bedeutet vierfache Bewegungsenergie."
+  },
+  {
+    "id": "de-chal-physik-006",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Lageenergie gewinnt ein 10-kg-Körper, der 5 m hoch gehoben wird? (g = 10 N/kg)",
+    "options": [
+      "5000 J",
+      "500 J",
+      "2 J",
+      "50 J"
+    ],
+    "answer": "B",
+    "hint": "E = m · g · h",
+    "explanation": "10 · 10 · 5 = 500 J.",
+    "more": "Die Energie hängt nur von der Höhe ab, nicht vom Weg."
+  },
+  {
+    "id": "de-chal-physik-007",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Stein fällt aus der Ruhe frei (g = 10 m/s², ohne Luftwiderstand). Wie schnell ist er nach 3 s?",
+    "options": [
+      "90 m/s",
+      "10 m/s",
+      "45 m/s",
+      "30 m/s"
+    ],
+    "answer": "D",
+    "hint": "v = g · t",
+    "explanation": "10 m/s² · 3 s = 30 m/s.",
+    "more": "45 m ist die Strecke, die er in dieser Zeit fällt."
+  },
+  {
+    "id": "de-chal-physik-008",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Strecke fällt ein Körper in 2 s aus der Ruhe? (g = 10 m/s², ohne Luftwiderstand)",
+    "options": [
+      "20 m",
+      "10 m",
+      "5 m",
+      "40 m"
+    ],
+    "answer": "A",
+    "hint": "s = ½ · g · t²",
+    "explanation": "½ · 10 · 4 = 20 m.",
+    "more": "Die Fallstrecke wächst mit dem Quadrat der Zeit."
+  },
+  {
+    "id": "de-chal-physik-009",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Motor verrichtet in 2 Minuten eine Arbeit von 600 J. Wie groß ist seine Leistung?",
+    "options": [
+      "300 W",
+      "50 W",
+      "1200 W",
+      "5 W"
+    ],
+    "answer": "D",
+    "hint": "P = W : t, Zeit in Sekunden.",
+    "explanation": "600 J : 120 s = 5 W.",
+    "more": "1 W = 1 J/s."
+  },
+  {
+    "id": "de-chal-physik-010",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "An einem Widerstand von 4 Ω liegen 12 V. Welche Stromstärke fließt?",
+    "options": [
+      "48 A",
+      "8 A",
+      "3 A",
+      "0,33 A"
+    ],
+    "answer": "C",
+    "hint": "I = U : R",
+    "explanation": "12 V : 4 Ω = 3 A.",
+    "more": "Das ist das ohmsche Gesetz U = R · I."
+  },
+  {
+    "id": "de-chal-physik-011",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Gerät an 230 V nimmt 2 A auf. Wie groß ist sein Widerstand?",
+    "options": [
+      "0,0087 Ω",
+      "232 Ω",
+      "115 Ω",
+      "460 Ω"
+    ],
+    "answer": "C",
+    "hint": "R = U : I",
+    "explanation": "230 V : 2 A = 115 Ω.",
+    "more": "460 wäre U · I, also die Leistung in Watt."
+  },
+  {
+    "id": "de-chal-physik-012",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zwei Widerstände von je 6 Ω werden parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
+    "options": [
+      "12 Ω",
+      "6 Ω",
+      "3 Ω",
+      "2 Ω"
+    ],
+    "answer": "C",
+    "hint": "1/R = 1/R₁ + 1/R₂",
+    "explanation": "1/6 + 1/6 = 1/3, also R = 3 Ω.",
+    "more": "In Reihe wären es 12 Ω. Parallel ist der Gesamtwiderstand kleiner als jeder einzelne."
+  },
+  {
+    "id": "de-chal-physik-013",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Eine Lampe an 230 V nimmt 0,5 A auf. Welche Leistung hat sie?",
+    "options": [
+      "115 W",
+      "46 W",
+      "230,5 W",
+      "460 W"
+    ],
+    "answer": "A",
+    "hint": "P = U · I",
+    "explanation": "230 V · 0,5 A = 115 W.",
+    "more": "Leistung mal Zeit ergibt die elektrische Energie, z. B. in kWh."
+  },
+  {
+    "id": "de-chal-physik-014",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Metallstück hat 200 g Masse und 25 cm³ Volumen. Wie groß ist seine Dichte?",
+    "options": [
+      "8 g/cm³",
+      "4 g/cm³",
+      "0,125 g/cm³",
+      "5000 g/cm³"
+    ],
+    "answer": "A",
+    "hint": "ρ = m : V",
+    "explanation": "200 g : 25 cm³ = 8 g/cm³.",
+    "more": "Eisen hat etwa 7,9 g/cm³."
+  },
+  {
+    "id": "de-chal-physik-015",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Eine Kraft von 500 N wirkt auf eine Fläche von 0,25 m². Wie groß ist der Druck?",
+    "options": [
+      "20 000 Pa",
+      "125 Pa",
+      "500 Pa",
+      "2000 Pa"
+    ],
+    "answer": "D",
+    "hint": "p = F : A",
+    "explanation": "500 N : 0,25 m² = 2000 Pa.",
+    "more": "1 Pa = 1 N/m²."
+  },
+  {
+    "id": "de-chal-physik-016",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Um wie viel ist der Wasserdruck in 10 m Tiefe größer als an der Oberfläche? (ρ = 1000 kg/m³, g = 10 N/kg)",
+    "options": [
+      "1000 Pa",
+      "1 000 000 Pa",
+      "10 000 Pa",
+      "100 000 Pa"
+    ],
+    "answer": "D",
+    "hint": "p = ρ · g · h",
+    "explanation": "1000 · 10 · 10 = 100 000 Pa = 1 bar.",
+    "more": "Pro 10 m Wassertiefe kommt etwa 1 bar dazu."
+  },
+  {
+    "id": "de-chal-physik-017",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Lichtstrahl trifft unter einem Einfallswinkel von 35° auf einen ebenen Spiegel. Wie groß ist der Reflexionswinkel?",
+    "options": [
+      "35°",
+      "55°",
+      "145°",
+      "70°"
+    ],
+    "answer": "A",
+    "hint": "Reflexionsgesetz",
+    "explanation": "Einfallswinkel = Reflexionswinkel = 35° (beide zum Lot gemessen).",
+    "more": "Die Winkel werden immer zum Lot gemessen, nicht zur Spiegelfläche."
+  },
+  {
+    "id": "de-chal-physik-018",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Licht geht schräg von Luft in Wasser über. Wie wird es gebrochen?",
+    "options": [
+      "zum Lot hin",
+      "genau entlang des Lots",
+      "gar nicht",
+      "vom Lot weg"
+    ],
+    "answer": "A",
+    "hint": "Wasser ist optisch dichter als Luft.",
+    "explanation": "Beim Übergang ins optisch dichtere Medium wird Licht zum Lot hin gebrochen.",
+    "more": "Deshalb wirkt ein Strohhalm im Wasserglas geknickt."
+  },
+  {
+    "id": "de-chal-physik-019",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Eine Sammellinse hat die Brennweite 0,5 m. Wie groß ist ihre Brechkraft?",
+    "options": [
+      "0,5 dpt",
+      "2 dpt",
+      "50 dpt",
+      "5 dpt"
+    ],
+    "answer": "B",
+    "hint": "D = 1 : f (f in Metern)",
+    "explanation": "1 : 0,5 m = 2 dpt.",
+    "more": "Brillenwerte werden in Dioptrien angegeben."
+  },
+  {
+    "id": "de-chal-physik-020",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie groß ist ungefähr die Lichtgeschwindigkeit im Vakuum?",
+    "options": [
+      "340 m/s",
+      "300 000 km/s",
+      "30 000 km/s",
+      "300 000 m/s"
+    ],
+    "answer": "B",
+    "hint": "Licht braucht etwa 8 Minuten von der Sonne zur Erde.",
+    "explanation": "c ≈ 300 000 km/s = 3 · 10⁸ m/s.",
+    "more": "340 m/s ist die Schallgeschwindigkeit in Luft."
+  },
+  {
+    "id": "de-chal-physik-021",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel Wärme braucht man, um 2 kg Wasser um 10 K zu erwärmen? (c = 4,2 kJ/(kg·K))",
+    "options": [
+      "84 kJ",
+      "8,4 kJ",
+      "42 kJ",
+      "21 kJ"
+    ],
+    "answer": "A",
+    "hint": "Q = c · m · ΔT",
+    "explanation": "4,2 · 2 · 10 = 84 kJ.",
+    "more": "Wasser hat eine sehr große spezifische Wärmekapazität."
+  },
+  {
+    "id": "de-chal-physik-022",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welcher Temperatur in Kelvin entspricht 0 °C (gerundet)?",
+    "options": [
+      "273 K",
+      "−273 K",
+      "0 K",
+      "100 K"
+    ],
+    "answer": "A",
+    "hint": "Der absolute Nullpunkt liegt bei −273 °C.",
+    "explanation": "T = 0 + 273 = 273 K (genau 273,15 K).",
+    "more": "Kelvin-Temperaturen sind nie negativ."
+  },
+  {
+    "id": "de-chal-physik-023",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie gelangt die Wärme der Sonne durch den leeren Weltraum zur Erde?",
+    "options": [
+      "Wärmestrahlung",
+      "Verdunstung",
+      "Konvektion (Wärmeströmung)",
+      "Wärmeleitung"
+    ],
+    "answer": "A",
+    "hint": "Im Vakuum gibt es keine Teilchen, die Wärme weitergeben.",
+    "explanation": "Nur Strahlung braucht kein Medium.",
+    "more": "Leitung und Konvektion brauchen Materie."
+  },
+  {
+    "id": "de-chal-physik-024",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Am Hebel: Links wirken 20 N im Abstand 30 cm vom Drehpunkt. Welche Kraft muss rechts im Abstand 60 cm wirken, damit Gleichgewicht herrscht?",
+    "options": [
+      "40 N",
+      "10 N",
+      "20 N",
+      "5 N"
+    ],
+    "answer": "B",
+    "hint": "Kraft · Kraftarm = Last · Lastarm",
+    "explanation": "20 N · 30 cm = F · 60 cm, also F = 10 N.",
+    "more": "Doppelter Hebelarm, halbe Kraft – das Hebelgesetz."
+  },
+  {
+    "id": "de-chal-physik-025",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Gewichtskraft hat ein Körper mit 5 kg Masse auf der Erde? (g = 10 N/kg)",
+    "options": [
+      "500 N",
+      "5 N",
+      "50 N",
+      "0,5 N"
+    ],
+    "answer": "C",
+    "hint": "F = m · g",
+    "explanation": "5 kg · 10 N/kg = 50 N.",
+    "more": "Auf dem Mond wäre die Gewichtskraft nur etwa ein Sechstel; die Masse bleibt gleich."
+  },
+  {
+    "id": "de-chal-physik-026",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Eine 20-kg-Kiste wird 2 m hoch gehoben. Welche Hubarbeit wird verrichtet? (g = 10 N/kg)",
+    "options": [
+      "10 J",
+      "200 J",
+      "40 J",
+      "400 J"
+    ],
+    "answer": "D",
+    "hint": "W = m · g · h",
+    "explanation": "20 · 10 · 2 = 400 J.",
+    "more": "1 J = 1 N · m."
+  },
+  {
+    "id": "de-chal-physik-027",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Gerät nimmt 1000 J Energie auf und gibt 250 J als nutzbare Energie ab. Wie groß ist der Wirkungsgrad?",
+    "options": [
+      "4 %",
+      "75 %",
+      "25 %",
+      "250 %"
+    ],
+    "answer": "C",
+    "hint": "η = Nutzen : Aufwand",
+    "explanation": "250 : 1000 = 0,25 = 25 %.",
+    "more": "Der Wirkungsgrad ist immer kleiner als 100 %."
+  },
+  {
+    "id": "de-chal-physik-028",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Einheit entspricht 1 Newton?",
+    "options": [
+      "J/s",
+      "kg · m/s²",
+      "kg · m/s",
+      "kg · m²/s²"
+    ],
+    "answer": "B",
+    "hint": "F = m · a",
+    "explanation": "Masse in kg mal Beschleunigung in m/s².",
+    "more": "kg·m²/s² ist ein Joule, J/s ist ein Watt."
+  },
+  {
+    "id": "de-chal-physik-029",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Körper mit 3 kg Masse bewegt sich mit 4 m/s. Wie groß ist sein Impuls?",
+    "options": [
+      "0,75 kg·m/s",
+      "24 kg·m/s",
+      "12 kg·m/s",
+      "7 kg·m/s"
+    ],
+    "answer": "C",
+    "hint": "p = m · v",
+    "explanation": "3 kg · 4 m/s = 12 kg·m/s.",
+    "more": "Der Impuls bleibt bei Stößen erhalten."
+  },
+  {
+    "id": "de-chal-physik-030",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Ein Zug fährt 60 km in 45 Minuten. Wie groß ist seine Durchschnittsgeschwindigkeit?",
+    "options": [
+      "135 km/h",
+      "75 km/h",
+      "80 km/h",
+      "45 km/h"
+    ],
+    "answer": "C",
+    "hint": "45 min = 0,75 h",
+    "explanation": "60 km : 0,75 h = 80 km/h.",
+    "more": "In 15 Minuten fährt er 20 km, also 80 km in einer Stunde."
+  },
+  {
+    "id": "de-chal-chemie-001",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Was gibt die Ordnungszahl eines Elements an?",
+    "options": [
+      "die Anzahl der Protonen im Kern",
+      "die Anzahl der Neutronen",
+      "die Summe aus Protonen und Neutronen",
+      "die Anzahl der Außenelektronen"
+    ],
+    "answer": "A",
+    "hint": "Sie bestimmt, welches Element es ist.",
+    "explanation": "Ordnungszahl = Protonenzahl (= Elektronenzahl im neutralen Atom).",
+    "more": "Protonen + Neutronen ergeben die Massenzahl."
+  },
+  {
+    "id": "de-chal-chemie-002",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viele Neutronen hat das Kohlenstoff-Isotop ¹⁴C? (Ordnungszahl 6)",
+    "options": [
+      "8",
+      "6",
+      "14",
+      "20"
+    ],
+    "answer": "A",
+    "hint": "Neutronen = Massenzahl − Protonenzahl",
+    "explanation": "14 − 6 = 8 Neutronen.",
+    "more": "Mit ¹⁴C bestimmt man das Alter von Fossilien (Radiokarbonmethode)."
+  },
+  {
+    "id": "de-chal-chemie-003",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viele Außenelektronen hat ein Natriumatom?",
+    "options": [
+      "11",
+      "2",
+      "7",
+      "1"
+    ],
+    "answer": "D",
+    "hint": "Natrium steht in der I. Hauptgruppe.",
+    "explanation": "Natrium hat die Elektronenkonfiguration 2-8-1, also 1 Außenelektron.",
+    "more": "Die Hauptgruppennummer entspricht der Zahl der Außenelektronen."
+  },
+  {
+    "id": "de-chal-chemie-004",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches Ion bildet ein Chloratom typischerweise?",
+    "options": [
+      "Cl²⁻",
+      "Cl⁻",
+      "Cl³⁺",
+      "Cl⁺"
+    ],
+    "answer": "B",
+    "hint": "Chlor hat 7 Außenelektronen.",
+    "explanation": "Es nimmt ein Elektron auf und erreicht die Edelgaskonfiguration: Cl⁻.",
+    "more": "Halogene bilden einfach negativ geladene Ionen."
+  },
+  {
+    "id": "de-chal-chemie-005",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches Ion bildet ein Magnesiumatom typischerweise?",
+    "options": [
+      "Mg⁻",
+      "Mg²⁺",
+      "Mg⁺",
+      "Mg²⁻"
+    ],
+    "answer": "B",
+    "hint": "Magnesium steht in der II. Hauptgruppe.",
+    "explanation": "Es gibt 2 Außenelektronen ab: Mg²⁺.",
+    "more": "Erdalkalimetalle bilden zweifach positive Ionen."
+  },
+  {
+    "id": "de-chal-chemie-006",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie lautet die Formel von Aluminiumoxid?",
+    "options": [
+      "Al₃O₂",
+      "AlO₂",
+      "AlO",
+      "Al₂O₃"
+    ],
+    "answer": "D",
+    "hint": "Al³⁺ und O²⁻ – die Ladungen müssen sich ausgleichen.",
+    "explanation": "2 · (+3) = +6 und 3 · (−2) = −6, also Al₂O₃.",
+    "more": "Trick: Ladungszahlen über Kreuz als Indizes."
+  },
+  {
+    "id": "de-chal-chemie-007",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Gleichung für die Knallgasreaktion ist richtig ausgeglichen?",
+    "options": [
+      "2 H₂ + 2 O₂ → 2 H₂O",
+      "4 H₂ + O₂ → 2 H₂O",
+      "H₂ + O₂ → H₂O",
+      "2 H₂ + O₂ → 2 H₂O"
+    ],
+    "answer": "D",
+    "hint": "Zähle H- und O-Atome auf beiden Seiten.",
+    "explanation": "Links 4 H und 2 O, rechts 4 H und 2 O.",
+    "more": "Atome gehen bei Reaktionen nicht verloren."
+  },
+  {
+    "id": "de-chal-chemie-008",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "CH₄ + ? O₂ → CO₂ + 2 H₂O. Welche Zahl gehört vor O₂?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "D",
+    "hint": "Zähle die O-Atome rechts.",
+    "explanation": "Rechts: 2 (in CO₂) + 2 (in 2 H₂O) = 4 O-Atome, also 2 O₂.",
+    "more": "Das ist die Verbrennung von Methan (Erdgas)."
+  },
+  {
+    "id": "de-chal-chemie-009",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "N₂ + ? H₂ → 2 NH₃. Welche Zahl gehört vor H₂?",
+    "options": [
+      "1",
+      "6",
+      "3",
+      "2"
+    ],
+    "answer": "C",
+    "hint": "Rechts stehen 2 · 3 = 6 H-Atome.",
+    "explanation": "6 H-Atome = 3 H₂-Moleküle.",
+    "more": "Mit dieser Reaktion (Haber-Bosch-Verfahren) wird Ammoniak für Dünger hergestellt."
+  },
+  {
+    "id": "de-chal-chemie-010",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Eine Lösung hat den pH-Wert 2. Wie ist sie?",
+    "options": [
+      "schwach alkalisch",
+      "neutral",
+      "stark sauer",
+      "stark alkalisch"
+    ],
+    "answer": "C",
+    "hint": "pH 7 ist neutral.",
+    "explanation": "pH-Werte deutlich unter 7 sind sauer; pH 2 ist stark sauer.",
+    "more": "Magensäure hat etwa pH 1 bis 2."
+  },
+  {
+    "id": "de-chal-chemie-011",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Salzsäure reagiert mit Natronlauge. Was entsteht?",
+    "options": [
+      "Wasserstoff und Sauerstoff",
+      "Natrium und Chlor",
+      "Natriumoxid und Wasserstoff",
+      "Natriumchlorid und Wasser"
+    ],
+    "answer": "D",
+    "hint": "Säure + Lauge → Salz + Wasser",
+    "explanation": "HCl + NaOH → NaCl + H₂O.",
+    "more": "Diese Reaktion heißt Neutralisation."
+  },
+  {
+    "id": "de-chal-chemie-012",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Farbe zeigt Phenolphthalein in Natronlauge?",
+    "options": [
+      "farblos",
+      "pink (rotviolett)",
+      "grün",
+      "gelb"
+    ],
+    "answer": "B",
+    "hint": "In sauren und neutralen Lösungen ist es farblos.",
+    "explanation": "In alkalischen Lösungen färbt sich Phenolphthalein pink.",
+    "more": "Indikatoren ändern ihre Farbe je nach pH-Wert."
+  },
+  {
+    "id": "de-chal-chemie-013",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie groß ist die molare Masse von Wasser (H₂O)? (H = 1, O = 16)",
+    "options": [
+      "17 g/mol",
+      "20 g/mol",
+      "18 g/mol",
+      "10 g/mol"
+    ],
+    "answer": "C",
+    "hint": "Addiere die Atommassen.",
+    "explanation": "2 · 1 + 16 = 18 g/mol.",
+    "more": "1 mol Wasser sind also nur 18 g – etwa ein Schluck."
+  },
+  {
+    "id": "de-chal-chemie-014",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viel Stoffmenge sind 88 g CO₂? (C = 12, O = 16)",
+    "options": [
+      "0,5 mol",
+      "4 mol",
+      "2 mol",
+      "1 mol"
+    ],
+    "answer": "C",
+    "hint": "n = m : M",
+    "explanation": "M(CO₂) = 12 + 32 = 44 g/mol; 88 : 44 = 2 mol.",
+    "more": "Die Einheit der Stoffmenge ist das Mol."
+  },
+  {
+    "id": "de-chal-chemie-015",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viele Teilchen sind ungefähr in 1 mol enthalten?",
+    "options": [
+      "3 · 10⁸",
+      "6 · 10²³",
+      "1,6 · 10⁻¹⁹",
+      "6 · 10²⁰"
+    ],
+    "answer": "B",
+    "hint": "Avogadro-Konstante",
+    "explanation": "1 mol enthält etwa 6,022 · 10²³ Teilchen.",
+    "more": "3 · 10⁸ m/s ist die Lichtgeschwindigkeit, 1,6 · 10⁻¹⁹ C die Elementarladung."
+  },
+  {
+    "id": "de-chal-chemie-016",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Was versteht man (im erweiterten Sinn) unter einer Oxidation?",
+    "options": [
+      "Neutronenabgabe",
+      "Protonenaufnahme",
+      "Elektronenabgabe",
+      "Elektronenaufnahme"
+    ],
+    "answer": "C",
+    "hint": "Gegenstück zur Reduktion.",
+    "explanation": "Oxidation = Abgabe von Elektronen, Reduktion = Aufnahme.",
+    "more": "Beide laufen immer gemeinsam ab: Redoxreaktion."
+  },
+  {
+    "id": "de-chal-chemie-017",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "2 Mg + O₂ → 2 MgO. Welcher Stoff wird oxidiert?",
+    "options": [
+      "beide",
+      "keiner",
+      "Magnesium",
+      "Sauerstoff"
+    ],
+    "answer": "C",
+    "hint": "Wer gibt Elektronen ab?",
+    "explanation": "Mg gibt Elektronen ab und wird zu Mg²⁺ oxidiert; Sauerstoff wird reduziert.",
+    "more": "Magnesium verbrennt mit sehr hellem Licht."
+  },
+  {
+    "id": "de-chal-chemie-018",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Oxidationszahl hat Schwefel in H₂SO₄?",
+    "options": [
+      "+6",
+      "+2",
+      "−2",
+      "+4"
+    ],
+    "answer": "A",
+    "hint": "H hat +1, O hat −2, die Summe ist 0.",
+    "explanation": "2 · (+1) + x + 4 · (−2) = 0, also x = +6.",
+    "more": "In H₂SO₃ hätte Schwefel +4."
+  },
+  {
+    "id": "de-chal-chemie-019",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Bindungsart liegt in Natriumchlorid (NaCl) vor?",
+    "options": [
+      "Ionenbindung",
+      "Metallbindung",
+      "Wasserstoffbrückenbindung",
+      "unpolare Elektronenpaarbindung"
+    ],
+    "answer": "A",
+    "hint": "Metall + Nichtmetall",
+    "explanation": "Na⁺ und Cl⁻ werden durch elektrostatische Anziehung zusammengehalten.",
+    "more": "Ionenverbindungen bilden Kristallgitter und haben hohe Schmelztemperaturen."
+  },
+  {
+    "id": "de-chal-chemie-020",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Bindung liegt im Chlormolekül Cl₂ vor?",
+    "options": [
+      "unpolare Elektronenpaarbindung",
+      "polare Elektronenpaarbindung",
+      "Ionenbindung",
+      "Metallbindung"
+    ],
+    "answer": "A",
+    "hint": "Zwei gleiche Atome",
+    "explanation": "Gleiche Elektronegativität → das Elektronenpaar wird gleichmäßig geteilt.",
+    "more": "Polare Bindungen entstehen nur zwischen verschiedenen Atomen."
+  },
+  {
+    "id": "de-chal-chemie-021",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche räumliche Form hat ein Wassermolekül?",
+    "options": [
+      "linear",
+      "trigonal-planar",
+      "ringförmig",
+      "gewinkelt"
+    ],
+    "answer": "D",
+    "hint": "Am Sauerstoff sitzen zwei freie Elektronenpaare.",
+    "explanation": "Die freien Elektronenpaare drücken die Bindungen zusammen: Winkel ca. 104,5°.",
+    "more": "Die gewinkelte Form macht Wasser zum Dipol."
+  },
+  {
+    "id": "de-chal-chemie-022",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches dieser Elemente ist ein Edelgas?",
+    "options": [
+      "Fluor",
+      "Chlor",
+      "Stickstoff",
+      "Argon"
+    ],
+    "answer": "D",
+    "hint": "Edelgase stehen in der VIII. Hauptgruppe.",
+    "explanation": "Argon ist ein Edelgas; die anderen sind reaktive Nichtmetalle.",
+    "more": "Argon macht fast 1 % der Luft aus."
+  },
+  {
+    "id": "de-chal-chemie-023",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zu welcher Elementgruppe gehört Brom?",
+    "options": [
+      "Edelgase",
+      "Alkalimetalle",
+      "Erdalkalimetalle",
+      "Halogene"
+    ],
+    "answer": "D",
+    "hint": "Brom steht in der VII. Hauptgruppe.",
+    "explanation": "Fluor, Chlor, Brom und Iod sind Halogene.",
+    "more": "„Halogen“ bedeutet „Salzbildner“."
+  },
+  {
+    "id": "de-chal-chemie-024",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie viele Elektronen passen höchstens auf die erste Schale (K-Schale)?",
+    "options": [
+      "1",
+      "18",
+      "2",
+      "8"
+    ],
+    "answer": "C",
+    "hint": "Formel 2n² mit n = 1",
+    "explanation": "2 · 1² = 2 Elektronen.",
+    "more": "Deshalb hat Helium mit 2 Elektronen schon eine volle Schale."
+  },
+  {
+    "id": "de-chal-chemie-025",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Worin unterscheiden sich Isotope eines Elements?",
+    "options": [
+      "in der Protonenzahl",
+      "in der Ordnungszahl",
+      "in der Elektronenzahl des neutralen Atoms",
+      "in der Neutronenzahl"
+    ],
+    "answer": "D",
+    "hint": "Es ist dasselbe Element.",
+    "explanation": "Gleiche Protonenzahl, aber verschiedene Neutronenzahl und damit Massenzahl.",
+    "more": "Beispiel: ¹²C und ¹⁴C."
+  },
+  {
+    "id": "de-chal-chemie-026",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Wie definiert man nach Brønsted eine Säure?",
+    "options": [
+      "als Protonendonator",
+      "als Protonenakzeptor",
+      "als Neutronendonator",
+      "als Elektronendonator"
+    ],
+    "answer": "A",
+    "hint": "Donator = Spender",
+    "explanation": "Säuren geben Protonen (H⁺) ab.",
+    "more": "Basen sind Protonenakzeptoren."
+  },
+  {
+    "id": "de-chal-chemie-027",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welches Ion ist für alkalische Lösungen typisch?",
+    "options": [
+      "OH⁻",
+      "H₃O⁺",
+      "SO₄²⁻",
+      "Cl⁻"
+    ],
+    "answer": "A",
+    "hint": "Laugen heißen auch Hydroxidlösungen.",
+    "explanation": "Hydroxid-Ionen (OH⁻) machen eine Lösung alkalisch.",
+    "more": "H₃O⁺-Ionen (Oxonium) sind typisch für saure Lösungen."
+  },
+  {
+    "id": "de-chal-chemie-028",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "0,5 mol Kochsalz werden in 2 L Wasser gelöst (Endvolumen 2 L). Wie groß ist die Stoffmengenkonzentration?",
+    "options": [
+      "2,5 mol/L",
+      "0,25 mol/L",
+      "4 mol/L",
+      "1 mol/L"
+    ],
+    "answer": "B",
+    "hint": "c = n : V",
+    "explanation": "0,5 mol : 2 L = 0,25 mol/L.",
+    "more": "Die Konzentration gibt an, wie viel Stoff pro Liter Lösung enthalten ist."
+  },
+  {
+    "id": "de-chal-chemie-029",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Zink reagiert mit Salzsäure. Welches Gas entsteht?",
+    "options": [
+      "Sauerstoff",
+      "Wasserstoff",
+      "Kohlenstoffdioxid",
+      "Chlor"
+    ],
+    "answer": "B",
+    "hint": "Unedle Metalle verdrängen etwas aus der Säure.",
+    "explanation": "Zn + 2 HCl → ZnCl₂ + H₂",
+    "more": "Nachweis: Knallgasprobe."
+  },
+  {
+    "id": "de-chal-chemie-030",
+    "subject": "challenge",
+    "difficulty": "hard",
+    "grade": 10,
+    "type": "choice",
+    "stem": "Welche Oxidationszahl hat Eisen in Fe₂O₃?",
+    "options": [
+      "+6",
+      "+3",
+      "−3",
+      "+2"
+    ],
+    "answer": "B",
+    "hint": "O hat −2, die Summe ist 0.",
+    "explanation": "2x + 3 · (−2) = 0, also x = +3.",
+    "more": "Fe₂O₃ ist der Hauptbestandteil von Rost."
+  }
+]

@@ -16,7 +16,7 @@ import random
 import time
 import zlib
 from math import gcd
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 DEFAULT_BANK_DIR = Path.home() / "Documents" / "防手机沉迷APP" / "apps" / "child_app" / "assets" / "question_bank"
@@ -42,6 +42,7 @@ LANGUAGES = {
             "repeat_reward": "（这题第 {n} 次出现，奖励只有 1/{k}）",
             "skipped": "跳过了，-{d}。先看完讲解，{s} 秒后才能继续。",
             "skipped_now": "跳过了，-{d}。",
+            "challenge_tag": "⚠ 挑战题（9/10 年级）：答对 +{r}，答错 −{w} 分钟！\n",
             "must_read": "先看完讲解，还有 {s} 秒",
             "repeat_penalty": "（这题第 {n} 次出现，答错扣一半分值）",
             "repeat_seen": "（这题第 {n} 次出现）",
@@ -73,6 +74,7 @@ LANGUAGES = {
             "repeat_reward": " (Diese Aufgabe kommt zum {n}. Mal – nur 1/{k} der Belohnung.)",
             "skipped": "Übersprungen, −{d}. Lies die Erklärung, in {s} Sekunden geht es weiter.",
             "skipped_now": "Übersprungen, −{d}.",
+            "challenge_tag": "⚠ Herausforderung (Klasse 9/10): richtig +{r}, falsch −{w} Minuten!\n",
             "must_read": "Lies zuerst die Erklärung, noch {s} Sekunden.",
             "repeat_penalty": " (Diese Aufgabe kommt zum {n}. Mal – Fehler kostet die Hälfte des Werts.)",
             "repeat_seen": " (Diese Aufgabe kommt zum {n}. Mal.)",
@@ -568,6 +570,8 @@ class Rules:
     daily_earn_cap: int = 60
     min_balance: int = -30
     min_answer_seconds: int = 3
+    challenge_share: float = 0.0  # 挑战题（9/10 年级数理化）出现的概率
+    challenge_wrong: float = 20  # 挑战题答错扣的分钟数
     no_pause: bool = False  # true：取消题间一切等待（太快不计、连错冷却、跳过后看讲解）
     grade: int = 7
     subjects: list = field(default_factory=lambda: ["math", "english", "chinese"])
@@ -599,6 +603,8 @@ class Rules:
             min_balance=q.getint("min_balance", d.min_balance),
             min_answer_seconds=q.getint("min_answer_seconds", d.min_answer_seconds),
             no_pause=q.getboolean("no_pause", d.no_pause),
+            challenge_share=max(0.0, min(1.0, q.getfloat("challenge_share", d.challenge_share))),
+            challenge_wrong=q.getfloat("challenge_wrong", d.challenge_wrong),
             grade=q.getint("grade", LANGUAGES[lang]["grade"]),
             subjects=[s.strip() for s in q.get("subjects", ",".join(known)).split(",") if s.strip() in known]
                      or list(known),
@@ -607,12 +613,16 @@ class Rules:
         )
 
 
+CHALLENGE = "challenge"  # 挑战题科目：不进普通出题，只按 challenge_share 抽
+
 PENALTY_FACTOR = {"easy": 2, "medium": 1, "hard": 0.5}  # 与手机 AnswerPolicy.penaltySeconds 一致
 
 
 def points(rules, question):
     """(答对奖励, 答错扣分)。与手机新规则一致：简单题扣双倍分值，普通题扣等值，难题扣一半。
     阅读理解每小题按普通题算。"""
+    if question.subject == CHALLENGE:
+        return rules.reward["hard"], rules.challenge_wrong
     if question.passage:
         return rules.reward_reading, rules.reward_reading
     return rules.reward[question.difficulty], penalty(rules, question.difficulty)
@@ -681,6 +691,7 @@ class QuizEngine:
         self.bank_dir = Path(bank_dir) if bank_dir else DE8_BANK_DIR if senior else self.lang["bank"]
         self.bank_signature = None
         self.static = []
+        self.challenge = []
         self.reload_bank()
         self.math = (GymnasiumMathe if senior else GrundschulMathe if rules.language == "de" else MathGenerator)(self.rng)
         self.recent = set()
@@ -732,6 +743,10 @@ class QuizEngine:
                 return q.grade == top[q.subject]
             return q.grade <= want and (not self.rules.harder or q.grade >= want - 1)
         self.static = [q for q in bank if fits(q)]
+        try:
+            self.challenge = load_bank(self.bank_dir, [CHALLENGE])
+        except (ValueError, KeyError, OSError):
+            self.challenge = []
         self.bank_signature = signature
         return True
 
@@ -750,6 +765,7 @@ class QuizEngine:
         self.read_until = 0 if self.rules.no_pause else time.time() + wait
         wait = 0 if self.rules.no_pause else wait
         cost = self.rules.reward["easy"] if self.rules.skip_penalty is None else self.rules.skip_penalty
+        cost = self.rules.challenge_wrong if q.subject == CHALLENGE else cost  # 挑战题不能靠跳过躲开
         delta = -min(cost, max(0, remaining - self.rules.min_balance)) if remaining is not None else 0
         return self._hold(q, {"correct": False, "skipped": True, "answer": q.answer, "explanation": q.explanation,
                               "more": q.more, "delta": delta, "wait": wait,
@@ -819,6 +835,14 @@ class QuizEngine:
         if self.rules.harder:
             difficulty = "hard" if difficulty != "easy" else "medium"
         self.reload_bank()
+        if self.challenge and self.rng.random() < self.rules.challenge_share:
+            alive = [c for c in self.challenge if not self.retired(c.id)]
+            pool = [c for c in alive if c.id not in self.recent] or alive
+            if pool:
+                c = self.rng.choice(pool)
+                tag = self.lang["msg"]["challenge_tag"].format(r=amount(self.rules, self.rules.reward["hard"]),
+                                                               w=round(self.rules.challenge_wrong))
+                return self._issue(replace(c, stem=tag + c.stem))
         math = self.lang["math"]
         # 这一档在题库里有题的科目才出；数学总能现出
         have = {s.subject for s in self.static if s.difficulty == difficulty}
