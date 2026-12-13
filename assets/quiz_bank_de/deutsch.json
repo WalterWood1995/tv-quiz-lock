@@ -3958,5 +3958,185 @@
   "hint": "Bei Verben der Bewegung braucht das Perfekt oft eine andere Hilfsform als bei „spielen“.",
   "explanation": "Bei „gehen“ bildet man das Perfekt mit „sein“: sind … gegangen.",
   "more": "Auch bei „fahren“, „laufen“ und „fliegen“ nimmt man „sein“: Ich bin gefahren, du bist gelaufen, er ist geflogen."
+ },
+ {
+  "id": "de-deutsch-221",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Welcher Buchstabe ist ein Mitlaut (Konsonant)?",
+  "options": [
+   "M",
+   "A",
+   "E",
+   "U"
+  ],
+  "answer": "A",
+  "hint": "Selbstlaute kannst du lange singen, Mitlaute nicht.",
+  "explanation": "A, E und U sind Selbstlaute. M ist ein Mitlaut.",
+  "more": "Auch Ä, Ö und Ü sind Selbstlaute. Alle anderen Buchstaben im Alphabet sind fast immer Mitlaute."
+ },
+ {
+  "id": "de-deutsch-222",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Was ist die Mehrzahl von „Ei“?",
+  "options": [
+   "Eis",
+   "Eier",
+   "Eien",
+   "Eiern"
+  ],
+  "answer": "B",
+  "hint": "Sprich laut: Im Nest liegen drei …",
+  "explanation": "Ein Ei, viele Eier: Bei der Mehrzahl kommt -er an das Wort.",
+  "more": "Mit „Eier“ bildet man viele Wörter: Eierkuchen, Eierbecher, Eierschale. Eine Henne legt ungefähr ein Ei pro Tag!"
+ },
+ {
+  "id": "de-deutsch-223",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Wort ist das Verb (Tunwort)? „Der Vogel singt ein Lied.“",
+  "options": [
+   "Vogel",
+   "Lied",
+   "singt",
+   "Der"
+  ],
+  "answer": "C",
+  "hint": "Frage: Was tut der Vogel?",
+  "explanation": "Das Verb sagt, was jemand tut. Der Vogel singt.",
+  "more": "Ein Verb verändert sich: ich singe, du singst, er singt. Die Grundform heißt „singen“."
+ },
+ {
+  "id": "de-deutsch-224",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort schreibt man mit „chs“?",
+  "options": [
+   "Taxi",
+   "Hexe",
+   "Axt",
+   "Fuchs"
+  ],
+  "answer": "D",
+  "hint": "Bei den anderen drei Wörtern schreibst du das „ks“ mit x.",
+  "explanation": "Fuchs schreibt man mit „chs“. Taxi, Hexe und Axt schreibt man mit x.",
+  "more": "Weitere chs-Wörter sind Wachs, Lachs, Dachs, sechs und wachsen. Auch bei ihnen hörst du am Ende ein „ks“!"
+ },
+ {
+  "id": "de-deutsch-225",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was ist die Mehrzahl von „Wald“?",
+  "options": [
+   "Wälder",
+   "Walde",
+   "Walds",
+   "Walden"
+  ],
+  "answer": "A",
+  "hint": "Bei vielen Wörtern wird aus a in der Mehrzahl ein Umlaut.",
+  "explanation": "Ein Wald, viele Wälder: Das a wird zu ä und es kommt ein -er dazu.",
+  "more": "Weil Wälder von Wald kommt, schreibt man ä. In Deutschland ist etwa ein Drittel der Fläche mit Wald bedeckt."
+ },
+ {
+  "id": "de-deutsch-226",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "ch oder sch? „der Fi_“ (schwimmt im Wasser)",
+  "options": [
+   "ch",
+   "sch",
+   "s",
+   "tsch"
+  ],
+  "answer": "B",
+  "hint": "Sprich das Wort langsam und achte auf das Ende.",
+  "explanation": "Das Wort heißt Fisch und wird mit „sch“ geschrieben.",
+  "more": "Die Wortfamilie behält das sch: Fische, fischen, Fischer. Auch bei Tisch und Frosch schreibst du sch."
+ },
+ {
+  "id": "de-deutsch-227",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Mit welchem Fragewort fragst du nach dem Genitiv (2. Fall)?",
+  "options": [
+   "wer",
+   "wem",
+   "wessen",
+   "wen"
+  ],
+  "answer": "C",
+  "hint": "Beim Genitiv fragst du nach dem Besitzer.",
+  "explanation": "Der Genitiv antwortet auf „Wessen?“: Wessen Ball? – Der Ball des Jungen.",
+  "more": "Die vier Fälle: Wer oder was? (Nominativ), Wessen? (Genitiv), Wem? (Dativ), Wen oder was? (Akkusativ)."
+ },
+ {
+  "id": "de-deutsch-228",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz mit dem Verb „aufstehen“ ist richtig?",
+  "options": [
+   "Ich aufstehe um sieben Uhr.",
+   "Ich stehst um sieben Uhr auf.",
+   "Ich stehe um sieben Uhr um auf.",
+   "Ich stehe um sieben Uhr auf."
+  ],
+  "answer": "D",
+  "hint": "Bei trennbaren Verben wandert die Vorsilbe im Satz nach hinten.",
+  "explanation": "„aufstehen“ ist ein trennbares Verb: „auf“ steht am Satzende, und das Verb bekommt die richtige Endung: Ich stehe … auf.",
+  "more": "Trennbare Verben gibt es viele: einkaufen – ich kaufe ein, anrufen – ich rufe an, mitkommen – ich komme mit."
+ },
+ {
+  "id": "de-deutsch-229",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Form passt? „Gestern bin ich im See ___.“",
+  "options": [
+   "geschwommen",
+   "geschwimmt",
+   "geschwummen",
+   "schwimmen"
+  ],
+  "answer": "A",
+  "hint": "„schwimmen“ ist ein starkes Verb: Der Stammvokal ändert sich.",
+  "explanation": "Das Perfekt von „schwimmen“ heißt „ich bin geschwommen“ (schwimmen – schwamm – geschwommen).",
+  "more": "Auch bei diesen Verben ändert sich der Stamm: trinken – getrunken, singen – gesungen, springen – gesprungen."
+ },
+ {
+  "id": "de-deutsch-230",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz mit einem Nomen aus einem Verb ist richtig geschrieben?",
+  "options": [
+   "Das lesen macht mir Spaß.",
+   "Das Lesen macht mir Spaß.",
+   "Das Lesen macht mir spaß.",
+   "das Lesen macht mir Spaß."
+  ],
+  "answer": "B",
+  "hint": "Nach „das“ kann aus einem Verb ein Nomen werden. Achte auch auf den Satzanfang.",
+  "explanation": "„Das Lesen“ ist ein Nomen aus einem Verb und wird großgeschrieben. „Spaß“ ist auch ein Nomen, und der Satz beginnt mit einem Großbuchstaben.",
+  "more": "Solche Nomen erkennst du am Artikel: das Lesen, das Schwimmen, das Spielen. Auch „beim“ oder „zum“ davor zeigt es: beim Lesen."
  }
 ]

@@ -3958,5 +3958,185 @@
   "hint": "Denk an Wildschweine: Sie fressen Eicheln und auch Würmer.",
   "explanation": "Allesfresser wie Wildschwein, Bär und Mensch essen pflanzliche und tierische Nahrung.",
   "more": "Fleischfresser wie der Löwe haben spitze Reißzähne, Pflanzenfresser wie die Kuh breite Mahlzähne. Allesfresser haben beides."
+ },
+ {
+  "id": "de-sachunterricht-221",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Wie viele Zehen hat ein Mensch an einem Fuß?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": "B",
+  "hint": "Schau auf deinen Fuß und zähle.",
+  "explanation": "An jedem Fuß haben wir fünf Zehen, zusammen also zehn.",
+  "more": "Die große Zehe hilft dir beim Balancieren. Beim Gehen stößt du dich mit ihr vom Boden ab."
+ },
+ {
+  "id": "de-sachunterricht-222",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Wie nennt man das Junge vom Hund?",
+  "options": [
+   "Fohlen",
+   "Küken",
+   "Welpe",
+   "Kalb"
+  ],
+  "answer": "C",
+  "hint": "Das Junge hat vier Pfoten und kann bald bellen.",
+  "explanation": "Hundebabys heißen Welpen. Auch junge Füchse und Wölfe nennt man Welpen.",
+  "more": "Welpen kommen mit geschlossenen Augen zur Welt. Erst nach etwa zwei Wochen öffnen sie sie."
+ },
+ {
+  "id": "de-sachunterricht-223",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Tier ist ein Fisch?",
+  "options": [
+   "Delfin",
+   "Wal",
+   "Robbe",
+   "Forelle"
+  ],
+  "answer": "D",
+  "hint": "Fische atmen mit Kiemen. Die anderen drei müssen zum Atmen auftauchen.",
+  "explanation": "Die Forelle atmet mit Kiemen unter Wasser. Delfin, Wal und Robbe sind Säugetiere.",
+  "more": "Delfine und Wale holen an der Oberfläche Luft und füttern ihre Babys mit Milch. Das machen Fische nie!"
+ },
+ {
+  "id": "de-sachunterricht-224",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wann kann man einen Regenbogen sehen?",
+  "options": [
+   "Wenn die Sonne scheint und es gleichzeitig regnet",
+   "Wenn es dunkel ist und die Sterne scheinen",
+   "Wenn der Wind sehr stark weht",
+   "Wenn es draußen sehr kalt ist"
+  ],
+  "answer": "A",
+  "hint": "Du brauchst Licht und winzige Wassertropfen.",
+  "explanation": "Sonnenlicht wird in den Regentropfen gebrochen und in seine Farben zerlegt. So entsteht der Regenbogen.",
+  "more": "Du siehst einen Regenbogen nur, wenn die Sonne in deinem Rücken steht und vor dir Regentropfen in der Luft sind."
+ },
+ {
+  "id": "de-sachunterricht-225",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was passiert, wenn du einen Löffel Zucker in warmes Wasser rührst?",
+  "options": [
+   "Der Zucker wird zu Eis",
+   "Der Zucker löst sich auf und das Wasser schmeckt süß",
+   "Der Zucker verwandelt sich in Salz",
+   "Das Wasser wird sofort zu Dampf"
+  ],
+  "answer": "B",
+  "hint": "Probiere, wie das Wasser danach schmeckt.",
+  "explanation": "Zucker löst sich in Wasser auf. Man sieht ihn nicht mehr, aber er ist noch da und das Wasser schmeckt süß.",
+  "more": "In warmem Wasser löst sich Zucker schneller als in kaltem. Lässt du das Wasser verdunsten, bleibt der Zucker zurück!"
+ },
+ {
+  "id": "de-sachunterricht-226",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie heißt die Landeshauptstadt von Schleswig-Holstein?",
+  "options": [
+   "Lübeck",
+   "Flensburg",
+   "Kiel",
+   "Schwerin"
+  ],
+  "answer": "C",
+  "hint": "Die Stadt liegt an der Ostsee und hat einen großen Hafen für Fähren.",
+  "explanation": "Kiel ist die Landeshauptstadt von Schleswig-Holstein. Lübeck und Flensburg sind auch große Städte, aber keine Hauptstädte.",
+  "more": "Jedes Jahr im Juni findet in Kiel die Kieler Woche statt – eines der größten Segelsport-Ereignisse der Welt und ein riesiges Sommerfest."
+ },
+ {
+  "id": "de-sachunterricht-227",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Volk baute vor über 4.000 Jahren die großen Pyramiden in Ägypten?",
+  "options": [
+   "Die Römer",
+   "Die Wikinger",
+   "Die Ritter",
+   "Die alten Ägypter"
+  ],
+  "answer": "D",
+  "hint": "Das Volk lebte am Fluss Nil und schrieb mit Hieroglyphen.",
+  "explanation": "Die alten Ägypter bauten die Pyramiden als Gräber für ihre Könige, die Pharaonen.",
+  "more": "Die Cheops-Pyramide bei Gizeh ist rund 4.500 Jahre alt und war ursprünglich etwa 146 Meter hoch."
+ },
+ {
+  "id": "de-sachunterricht-228",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher See ist der größte See, der ganz in Deutschland liegt?",
+  "options": [
+   "Müritz",
+   "Bodensee",
+   "Chiemsee",
+   "Starnberger See"
+  ],
+  "answer": "A",
+  "hint": "Der See liegt im Nordosten Deutschlands in der Mecklenburgischen Seenplatte.",
+  "explanation": "Die Müritz in Mecklenburg-Vorpommern ist mit über 110 km² der größte See, der ganz in Deutschland liegt. Der Bodensee ist größer, gehört aber auch zu Österreich und der Schweiz.",
+  "more": "Der Name Müritz kommt aus dem Slawischen und bedeutet so viel wie „kleines Meer“."
+ },
+ {
+  "id": "de-sachunterricht-229",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Organ bildet den Urin?",
+  "options": [
+   "Die Leber",
+   "Die Nieren",
+   "Die Milz",
+   "Die Lunge"
+  ],
+  "answer": "B",
+  "hint": "Dieses Organ gibt es zweimal im Körper und es liegt im unteren Rücken.",
+  "explanation": "Die Nieren filtern das Blut und scheiden Abfallstoffe mit dem Urin aus.",
+  "more": "Eine Niere ist etwa so groß wie deine Faust. Die beiden Nieren filtern dein Blut rund um die Uhr."
+ },
+ {
+  "id": "de-sachunterricht-230",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man die Anlage, in der schmutziges Abwasser gereinigt wird?",
+  "options": [
+   "Wasserwerk",
+   "Kraftwerk",
+   "Kläranlage",
+   "Müllverbrennungsanlage"
+  ],
+  "answer": "C",
+  "hint": "Dort wird das Wasser aus Toilette und Dusche wieder sauber gemacht.",
+  "explanation": "In der Kläranlage entfernen Filter und kleine Lebewesen den Schmutz aus dem Abwasser. Danach fließt es sauber zurück in den Fluss.",
+  "more": "Ein Wasserwerk macht Trinkwasser aus Grundwasser. Die Kläranlage kümmert sich um das schmutzige Wasser danach. Beide arbeiten Tag und Nacht."
  }
 ]

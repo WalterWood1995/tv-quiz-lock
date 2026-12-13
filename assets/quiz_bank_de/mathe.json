@@ -3076,5 +3076,185 @@
   "hint": "Eine Million schreibt man mit sechs Nullen.",
   "explanation": "1.000 · 1.000 = 1.000.000. Also sind 1.000 Tausender eine Million.",
   "more": "Eine Million Sekunden sind fast 12 Tage. Eine Milliarde Sekunden sind schon über 31 Jahre!"
+ },
+ {
+  "id": "de-mathe-172",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Die Uhr zeigt „Viertel vor drei“. Wie spät ist es?",
+  "options": [
+   "3:15 Uhr",
+   "2:15 Uhr",
+   "2:45 Uhr",
+   "3:45 Uhr"
+  ],
+  "answer": "C",
+  "hint": "Bei „Viertel vor“ fehlt noch eine Viertelstunde bis zur vollen Stunde.",
+  "explanation": "Eine Viertelstunde vor 3:00 Uhr ist es 2:45 Uhr, denn 3:00 Uhr minus 15 Minuten ergibt 2:45 Uhr.",
+  "more": "In Süddeutschland sagen manche Leute „dreiviertel drei“ und meinen dasselbe: Drei Viertel der dritten Stunde sind noch nicht ganz vorbei."
+ },
+ {
+  "id": "de-mathe-173",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 1,
+  "type": "choice",
+  "stem": "Wie viele Finger haben 3 Hände zusammen?",
+  "options": [
+   "15",
+   "10",
+   "13",
+   "18"
+  ],
+  "answer": "A",
+  "hint": "Eine Hand hat fünf Finger. Zähle in Fünferschritten.",
+  "explanation": "5 + 5 + 5 = 15. Drei Hände haben also 15 Finger.",
+  "more": "Wir rechnen im Zehnersystem, vermutlich weil wir zehn Finger haben. Probiere mal, in Fünferschritten bis 50 zu zählen!"
+ },
+ {
+  "id": "de-mathe-174",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Mia hat 5 Zwanzig-Cent-Münzen. Wie viel Geld ist das?",
+  "options": [
+   "50 ct",
+   "1 €",
+   "2 €",
+   "1,50 €"
+  ],
+  "answer": "B",
+  "hint": "Zähle in Zwanzigerschritten: 20, 40, …",
+  "explanation": "5 · 20 ct = 100 ct. Und 100 ct sind 1 €.",
+  "more": "Es gibt Euro-Münzen zu 1, 2, 5, 10, 20 und 50 Cent sowie zu 1 und 2 Euro. Das sind zusammen acht verschiedene Münzen!"
+ },
+ {
+  "id": "de-mathe-175",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Ein Rucksack wiegt 3 kg 250 g. Wie viele Gramm sind das?",
+  "options": [
+   "325 g",
+   "3.025 g",
+   "32.500 g",
+   "3.250 g"
+  ],
+  "answer": "D",
+  "hint": "1 kg sind 1.000 g. Rechne die Kilogramm zuerst in Gramm um.",
+  "explanation": "3 kg sind 3.000 g. Dazu kommen 250 g: 3.000 g + 250 g = 3.250 g.",
+  "more": "Ärzte empfehlen, dass ein Schulranzen höchstens etwa ein Zehntel deines Körpergewichts wiegt. Dein Rücken sagt Danke!"
+ },
+ {
+  "id": "de-mathe-176",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Es ist 3:20 Uhr. Wie viele Minuten sind es noch bis 4:00 Uhr?",
+  "options": [
+   "20 Minuten",
+   "30 Minuten",
+   "40 Minuten",
+   "60 Minuten"
+  ],
+  "answer": "C",
+  "hint": "Eine Stunde hat 60 Minuten. Wie viele davon sind schon vorbei?",
+  "explanation": "Eine Stunde hat 60 Minuten. 60 – 20 = 40 Minuten bis 4:00 Uhr.",
+  "more": "Zeitsprünge rechnest du am besten über die volle Stunde: erst von 3:20 Uhr bis 4:00 Uhr springen, dann den Rest dazu!"
+ },
+ {
+  "id": "de-mathe-177",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl fehlt? 64, 32, 16, __, 4",
+  "options": [
+   "8",
+   "6",
+   "10",
+   "12"
+  ],
+  "answer": "A",
+  "hint": "Vergleiche 64 und 32. Was passiert von Zahl zu Zahl?",
+  "explanation": "Jede Zahl wird halbiert: 16 : 2 = 8 und 8 : 2 = 4.",
+  "more": "Falte ein Blatt Papier: Jede Faltung halbiert die Fläche des Stapels. Nach 3 Faltungen ist nur noch ein Achtel übrig!"
+ },
+ {
+  "id": "de-mathe-178",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welcher Bruch ist genauso groß wie ein halb?",
+  "options": [
+   "1/3",
+   "2/4",
+   "2/3",
+   "3/4"
+  ],
+  "answer": "B",
+  "hint": "Ein Ganzes besteht aus 4 Vierteln. Wie viele davon sind die Hälfte?",
+  "explanation": "Die Hälfte von 4 Vierteln sind 2 Viertel. Deshalb gilt 2/4 = 1/2.",
+  "more": "Auch 3/6 und 4/8 sind genau ein halb. Bei einer Pizza mit 8 Stücken sind 4 Stücke die Hälfte!"
+ },
+ {
+  "id": "de-mathe-179",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie viele Quadratzentimeter (cm²) hat ein Quadratmeter (m²)?",
+  "options": [
+   "100 cm²",
+   "1.000 cm²",
+   "100.000 cm²",
+   "10.000 cm²"
+  ],
+  "answer": "D",
+  "hint": "Ein Quadrat von 1 m Seitenlänge ist 100 cm lang und 100 cm breit.",
+  "explanation": "1 m = 100 cm. Also ist 1 m² = 100 cm · 100 cm = 10.000 cm².",
+  "more": "Bei Flächen springst du nicht in Zehnerschritten: Von m² zu cm² sind es 10.000. Ein Hektar hat sogar 10.000 m²!"
+ },
+ {
+  "id": "de-mathe-180",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Ein Auto verbraucht 6 Liter Benzin auf 100 km. Wie viele Liter braucht es für 250 km?",
+  "options": [
+   "12 Liter",
+   "18 Liter",
+   "15 Liter",
+   "30 Liter"
+  ],
+  "answer": "C",
+  "hint": "250 km sind zweimal 100 km und noch die Hälfte von 100 km.",
+  "explanation": "Für 100 km braucht es 6 l, für 200 km 12 l und für weitere 50 km 3 l. Zusammen sind das 12 l + 3 l = 15 l.",
+  "more": "Weniger Verbrauch bedeutet weniger Abgase. Wer Rad fährt oder zu Fuß geht, braucht gar kein Benzin!"
+ },
+ {
+  "id": "de-mathe-181",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Tim geht um 21:15 Uhr ins Bett und steht um 6:45 Uhr auf. Wie lange schläft er?",
+  "options": [
+   "9 Stunden 30 Minuten",
+   "9 Stunden",
+   "10 Stunden 30 Minuten",
+   "8 Stunden 30 Minuten"
+  ],
+  "answer": "A",
+  "hint": "Rechne erst bis Mitternacht und dann von Mitternacht bis zum Aufstehen.",
+  "explanation": "Von 21:15 Uhr bis 24:00 Uhr sind es 2 Stunden 45 Minuten, bis 6:45 Uhr kommen 6 Stunden 45 Minuten dazu. Zusammen sind das 9 Stunden 30 Minuten.",
+  "more": "Kinder in deinem Alter brauchen etwa 9 bis 11 Stunden Schlaf. Im Schlaf wachsen wir, und das Gehirn sortiert, was wir gelernt haben."
  }
 ]

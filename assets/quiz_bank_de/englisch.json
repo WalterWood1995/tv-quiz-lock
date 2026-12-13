@@ -4498,5 +4498,185 @@
   "hint": "Besitz zeigst du mit einem Apostroph und einem s.",
   "explanation": "Besitz zeigt man mit 's: Tom's bike.",
   "more": "Das gilt auch für Tiere: the dog's ball. Bei Mehrzahlwörtern auf -s steht der Apostroph hinter dem s: the girls' room."
+ },
+ {
+  "id": "de-englisch-251",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „February“?",
+  "options": [
+   "Januar",
+   "August",
+   "Februar",
+   "Juni"
+  ],
+  "answer": "C",
+  "hint": "Es ist der zweite Monat im Jahr.",
+  "explanation": "February heißt Februar. Der Monat hat nur 28 oder 29 Tage.",
+  "more": "Das Wort schreibt man Fe-bru-ary, mit einem r nach dem b. Viele Kinder vergessen das erste r!"
+ },
+ {
+  "id": "de-englisch-252",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Kühlschrank“ auf Englisch?",
+  "options": [
+   "cooker",
+   "table",
+   "sink",
+   "fridge"
+  ],
+  "answer": "D",
+  "hint": "Dort liegen Milch und Käse, damit sie kalt bleiben.",
+  "explanation": "Der Kühlschrank heißt fridge.",
+  "more": "Fridge ist die Kurzform von refrigerator. Den Herd nennt man im britischen Englisch „cooker“."
+ },
+ {
+  "id": "de-englisch-253",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „cloudy“?",
+  "options": [
+   "bewölkt",
+   "sonnig",
+   "windig",
+   "neblig"
+  ],
+  "answer": "A",
+  "hint": "Schau zum Himmel: Da sind viele Wolken.",
+  "explanation": "Cloudy heißt bewölkt, denn cloud bedeutet Wolke.",
+  "more": "Mit der Endung -y wird aus einem Nomen ein Wiewort: sun – sunny, rain – rainy, wind – windy."
+ },
+ {
+  "id": "de-englisch-254",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl ist „ninety“?",
+  "options": [
+   "19",
+   "90",
+   "9",
+   "99"
+  ],
+  "answer": "B",
+  "hint": "Achtung: Die Endung -ty steht für Zehner, -teen für 13 bis 19.",
+  "explanation": "Ninety ist 90. Die Zahl 19 heißt nineteen.",
+  "more": "Hör genau hin: Bei thirTEEN liegt die Betonung hinten, bei THIRty vorne. So unterscheidest du 13 und 30!"
+ },
+ {
+  "id": "de-englisch-255",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Löwe“ auf Englisch?",
+  "options": [
+   "line",
+   "tiger",
+   "lion",
+   "lemon"
+  ],
+  "answer": "C",
+  "hint": "Er brüllt laut und wird König der Tiere genannt.",
+  "explanation": "Löwe heißt lion, gesprochen „Laien“.",
+  "more": "Die Mähne eines männlichen Löwen heißt auf Englisch mane. Eine Löwin nennt man lioness."
+ },
+ {
+  "id": "de-englisch-256",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „Anna is the ___ girl in our class.“ (tall)",
+  "options": [
+   "taller",
+   "more tall",
+   "tall",
+   "tallest"
+  ],
+  "answer": "D",
+  "hint": "Anna ist größer als alle anderen. Du brauchst die höchste Steigerungsstufe.",
+  "explanation": "Bei kurzen Wörtern hängt man für die höchste Stufe -est an: tall – taller – the tallest.",
+  "more": "Bei langen Wörtern nimmt man most: the most beautiful girl. Und Achtung bei good: good – better – the best!"
+ },
+ {
+  "id": "de-englisch-257",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „Yesterday we ___ pizza for dinner.“",
+  "options": [
+   "ate",
+   "eat",
+   "eaten",
+   "eated"
+  ],
+  "answer": "A",
+  "hint": "Es ist gestern passiert, und eat ist ein unregelmäßiges Verb.",
+  "explanation": "Die Vergangenheit von eat ist ate: eat – ate – eaten.",
+  "more": "Viele häufige Verben sind unregelmäßig: go – went, see – saw, have – had. Die lernt man am besten auswendig!"
+ },
+ {
+  "id": "de-englisch-258",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Antwort passt zu „What's the matter?“",
+  "options": [
+   "It's ten past two.",
+   "I've got a stomach ache.",
+   "I like football.",
+   "My name is Sam."
+  ],
+  "answer": "B",
+  "hint": "Die Frage heißt: Was ist los? Du erzählst, was dir fehlt.",
+  "explanation": "„What's the matter?“ fragt, was los ist. Darauf passt, dass dir etwas wehtut.",
+  "more": "Mit „I've got a …“ nennst du viele Wehwehchen: a headache (Kopfschmerzen), a toothache (Zahnschmerzen), a cold (Erkältung)."
+ },
+ {
+  "id": "de-englisch-259",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „Have you got ___ brothers or sisters?“",
+  "options": [
+   "a",
+   "an",
+   "any",
+   "much"
+  ],
+  "answer": "C",
+  "hint": "In Fragen steht meistens ein anderes Wort als „some“.",
+  "explanation": "In Fragen benutzt man meist any: Have you got any …? In bejahten Sätzen steht some: I've got some.",
+  "more": "Auch in verneinten Sätzen steht any: I haven't got any sweets. Mit some bietest du etwas an: Would you like some tea?"
+ },
+ {
+  "id": "de-englisch-260",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was heißt „Ich gehe zu Fuß zur Schule.“?",
+  "options": [
+   "I go to school by bus.",
+   "I walk at school.",
+   "I am going school by foot.",
+   "I walk to school."
+  ],
+  "answer": "D",
+  "hint": "Zu Fuß gehen sagt man mit dem Verb „walk“, ohne „by“.",
+  "explanation": "Walk to school heißt zu Fuß zur Schule gehen. Mit by bus fährst du mit dem Bus.",
+  "more": "Bei Fahrzeugen sagt man by: by bus, by bike, by car. Nur zu Fuß heißt on foot oder einfach walk."
  }
 ]
