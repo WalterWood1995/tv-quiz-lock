@@ -4138,5 +4138,185 @@
   "hint": "Nach „das“ kann aus einem Verb ein Nomen werden. Achte auch auf den Satzanfang.",
   "explanation": "„Das Lesen“ ist ein Nomen aus einem Verb und wird großgeschrieben. „Spaß“ ist auch ein Nomen, und der Satz beginnt mit einem Großbuchstaben.",
   "more": "Solche Nomen erkennst du am Artikel: das Lesen, das Schwimmen, das Spielen. Auch „beim“ oder „zum“ davor zeigt es: beim Lesen."
+ },
+ {
+  "id": "de-deutsch-231",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie heißt die Mehrzahl von „Haus“?",
+  "options": [
+   "Hausen",
+   "Hause",
+   "Häuser",
+   "Hauser"
+  ],
+  "answer": "C",
+  "hint": "In der Mehrzahl ändert sich der Selbstlaut im Wortstamm.",
+  "explanation": "Aus „Haus“ wird „Häuser“: Das au wird zu äu, und die Endung -er kommt dazu.",
+  "more": "Bei Maus – Mäuse und Baum – Bäume ist es genauso. Wenn du äu hörst, such ein verwandtes Wort mit au."
+ },
+ {
+  "id": "de-deutsch-232",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Satzzeichen steht am Ende des Satzes: „Wohin gehst du“?",
+  "options": [
+   "Fragezeichen (?)",
+   "Punkt (.)",
+   "Ausrufezeichen (!)",
+   "Komma (,)"
+  ],
+  "answer": "A",
+  "hint": "Der Satz stellt eine Frage.",
+  "explanation": "Am Ende eines Fragesatzes steht ein Fragezeichen. Die Stimme geht dabei am Satzende nach oben.",
+  "more": "Beim Ausrufezeichen rufst du etwas oder gibst einen Befehl: „Komm her!“ Der Punkt beendet normale Aussagen."
+ },
+ {
+  "id": "de-deutsch-233",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Was ist das Gegenteil von „früh“?",
+  "options": [
+   "leise",
+   "spät",
+   "klein",
+   "kalt"
+  ],
+  "answer": "B",
+  "hint": "Denk an eine Uhrzeit: Wer nicht früh kommt, kommt …",
+  "explanation": "Das Gegenteil von früh ist spät. Wer früh aufsteht, steht zum Beispiel um 6 Uhr auf, wer spät aufsteht, erst gegen Mittag.",
+  "more": "Auch bei Tageszeiten gibt es Gegensätze: Morgen und Abend, Vormittag und Nachmittag, Tag und Nacht."
+ },
+ {
+  "id": "de-deutsch-234",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welcher Artikel passt zu „Mädchen“?",
+  "options": [
+   "der",
+   "die",
+   "den",
+   "das"
+  ],
+  "answer": "D",
+  "hint": "Wörter mit -chen am Ende haben immer denselben Artikel.",
+  "explanation": "Wörter mit der Endung -chen sind sächlich. Deshalb heißt es das Mädchen, das Kätzchen, das Häuschen.",
+  "more": "Mit -chen wird etwas klein gemacht: Aus dem Hund wird das Hündchen. Dabei bekommt der Selbstlaut oft Pünktchen."
+ },
+ {
+  "id": "de-deutsch-235",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz ist richtig? „Gestern habe ich laut ...“",
+  "options": [
+   "gesingt",
+   "gesungen",
+   "gesang",
+   "gesungt"
+  ],
+  "answer": "B",
+  "hint": "Bei „singen“ ändert sich der Selbstlaut: singen, sang, ...",
+  "explanation": "Singen ist ein starkes Verb. Es heißt: ich singe, ich sang, ich habe gesungen.",
+  "more": "Auch trinken (getrunken), springen (gesprungen) und schwimmen (geschwommen) verändern ihren Selbstlaut."
+ },
+ {
+  "id": "de-deutsch-236",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welcher Satz mit einer Aufzählung ist richtig geschrieben?",
+  "options": [
+   "Ich kaufe Äpfel Birnen, und Bananen.",
+   "Ich kaufe, Äpfel Birnen und Bananen.",
+   "Ich kaufe Äpfel Birnen und, Bananen.",
+   "Ich kaufe Äpfel, Birnen und Bananen."
+  ],
+  "answer": "D",
+  "hint": "Zwischen gleichartigen Wörtern steht ein Komma, aber vor „und“ nicht.",
+  "explanation": "In einer Aufzählung trennt man die Wörter mit Kommas. Vor „und“ steht kein Komma.",
+  "more": "Das Wort „und“ ersetzt das Komma. Du schreibst also nie „Äpfel, und Birnen“, wenn es nur um eine Aufzählung geht."
+ },
+ {
+  "id": "de-deutsch-237",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort ist ein Nomen (Namenwort)?",
+  "options": [
+   "Freude",
+   "freuen",
+   "froh",
+   "freundlich"
+  ],
+  "answer": "A",
+  "hint": "Nomen schreibt man groß, auch wenn man sie nicht anfassen kann.",
+  "explanation": "Freude ist ein Nomen, auch wenn man es nicht anfassen kann. Freuen ist ein Verb, froh und freundlich sind Adjektive.",
+  "more": "Auch Gefühle und Gedanken sind Nomen: Mut, Angst, Glück, Idee. Du kannst sie nicht sehen, aber schreibst sie groß."
+ },
+ {
+  "id": "de-deutsch-238",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet die Nachsilbe -los in „sorglos“?",
+  "options": [
+   "mit viel",
+   "ein bisschen",
+   "ohne",
+   "nach"
+  ],
+  "answer": "C",
+  "hint": "Wer sorglos ist, hat keine Sorgen.",
+  "explanation": "Die Nachsilbe -los bedeutet „ohne“. Sorglos heißt also ohne Sorgen.",
+  "more": "Das Gegenstück ist -voll: sorgenvoll, hoffnungsvoll. Hoffnungslos und hoffnungsvoll sind dann Gegensätze."
+ },
+ {
+  "id": "de-deutsch-239",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Was ist das Gegenteil von „leer“?",
+  "options": [
+   "laut",
+   "alt",
+   "voll",
+   "hell"
+  ],
+  "answer": "C",
+  "hint": "Denk an ein Glas Wasser, das bis zum Rand gefüllt ist.",
+  "explanation": "Das Gegenteil von leer ist voll. Ein volles Glas ist bis oben gefüllt, ein leeres hat nichts darin.",
+  "more": "Voll und leer kannst du auch als Wortbaustein benutzen: Ein vollgeschriebenes Heft hat keine leeren Seiten mehr."
+ },
+ {
+  "id": "de-deutsch-240",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie nennt man eine kurze Geschichte, in der Tiere sprechen und die eine Lehre hat?",
+  "options": [
+   "Fabel",
+   "Rätsel",
+   "Brief",
+   "Wetterbericht"
+  ],
+  "answer": "A",
+  "hint": "Die Tiere in dieser Geschichte verhalten sich wie Menschen.",
+  "explanation": "In einer Fabel handeln Tiere wie Menschen. Am Ende steht meist eine Lehre.",
+  "more": "Berühmte Fabeln sind „Der Fuchs und die Trauben“ und „Der Hase und der Igel“. Sie sind schon sehr alt."
  }
 ]

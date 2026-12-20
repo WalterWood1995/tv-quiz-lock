@@ -3256,5 +3256,185 @@
   "hint": "Rechne erst bis Mitternacht und dann von Mitternacht bis zum Aufstehen.",
   "explanation": "Von 21:15 Uhr bis 24:00 Uhr sind es 2 Stunden 45 Minuten, bis 6:45 Uhr kommen 6 Stunden 45 Minuten dazu. Zusammen sind das 9 Stunden 30 Minuten.",
   "more": "Kinder in deinem Alter brauchen etwa 9 bis 11 Stunden Schlaf. Im Schlaf wachsen wir, und das Gehirn sortiert, was wir gelernt haben."
+ },
+ {
+  "id": "de-mathe-182",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Ein Eis kostet 1,40 €. Wie viel kosten 4 Eis?",
+  "options": [
+   "5,40 €",
+   "5,60 €",
+   "4,40 €",
+   "6,40 €"
+  ],
+  "answer": "B",
+  "hint": "Rechne 4-mal den Preis für ein Eis.",
+  "explanation": "4 · 1,40 € = 5,60 €. Du kannst auch erst 4 · 1 € und dann 4 · 40 ct rechnen: 4 € + 1,60 €.",
+  "more": "Bei Preisen hilft Aufteilen: erst die Euro, dann die Cent rechnen. Das geht im Kopf oft schneller!"
+ },
+ {
+  "id": "de-mathe-183",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Monate eines Jahres haben genau 30 Tage?",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "D",
+  "hint": "Zähle die Monate mit 31 Tagen und den Februar ab.",
+  "explanation": "April, Juni, September und November haben 30 Tage. Sieben Monate haben 31 Tage, und der Februar hat 28 oder 29 Tage.",
+  "more": "Mit der Knöchelregel merkst du dir das: Die Berge der Faust sind Monate mit 31 Tagen, die Täler mit 30 oder weniger."
+ },
+ {
+  "id": "de-mathe-184",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Ein Rechteck ist 12 cm lang und halb so breit. Wie groß ist sein Flächeninhalt?",
+  "options": [
+   "72 cm²",
+   "36 cm²",
+   "144 cm²",
+   "18 cm²"
+  ],
+  "answer": "A",
+  "hint": "Finde zuerst die Breite heraus, dann rechne Länge mal Breite.",
+  "explanation": "Halb so breit wie 12 cm sind 6 cm. Der Flächeninhalt ist 12 cm · 6 cm = 72 cm².",
+  "more": "Verdoppelst du beide Seiten eines Rechtecks, wird die Fläche sogar viermal so groß. Probier es mal mit Karopapier aus!"
+ },
+ {
+  "id": "de-mathe-185",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Zahl bedeutet die römische Zahl XIX?",
+  "options": [
+   "21",
+   "11",
+   "19",
+   "14"
+  ],
+  "answer": "C",
+  "hint": "X ist 10. Vor dem X steht eine Zahl, die abgezogen wird.",
+  "explanation": "XIX heißt 10 + (10 − 1) = 19: erst X für 10, dann IX für 9.",
+  "more": "Römische Zahlen siehst du auf Uhren und alten Gebäuden. Steht eine kleinere Zahl vor einer größeren, wird sie abgezogen."
+ },
+ {
+  "id": "de-mathe-186",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Mia spart jede Woche 3 €. Nach wie vielen Wochen hat sie 24 €?",
+  "options": [
+   "7",
+   "9",
+   "12",
+   "8"
+  ],
+  "answer": "D",
+  "hint": "Wie oft passt die 3 in die 24?",
+  "explanation": "24 € : 3 € = 8. Nach 8 Wochen hat Mia 24 € gespart.",
+  "more": "Regelmäßig sparen lohnt sich: Wer jede Woche 3 € weglegt, hat nach einem Jahr mit 52 Wochen schon 156 €."
+ },
+ {
+  "id": "de-mathe-187",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Ein Eierkarton hat Platz für 10 Eier. Wie viele Eier sind in 6 vollen Kartons?",
+  "options": [
+   "16",
+   "60",
+   "50",
+   "600"
+  ],
+  "answer": "B",
+  "hint": "Zähle in Zehnerschritten: 10, 20, 30 ...",
+  "explanation": "6 Kartons mit je 10 Eiern sind 6 · 10 = 60 Eier.",
+  "more": "Mal 10 ist ganz leicht: Du hängst einfach eine Null an. Aus 6 wird so 60, aus 7 wird 70."
+ },
+ {
+  "id": "de-mathe-188",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Zahl kommt als Nächstes? 1, 4, 9, 16, …",
+  "options": [
+   "20",
+   "24",
+   "25",
+   "36"
+  ],
+  "answer": "C",
+  "hint": "Schau, wie groß der Abstand zwischen den Zahlen wird: erst 3, dann 5, dann 7.",
+  "explanation": "Die Abstände wachsen um 2: 3, 5, 7, und als Nächstes 9. Also 16 + 9 = 25.",
+  "more": "Das sind Quadratzahlen, weil man sie als Quadrat aus Plättchen legen kann: 9 Plättchen ergeben 3 mal 3."
+ },
+ {
+  "id": "de-mathe-189",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Es ist 9:20 Uhr. Wie spät war es vor 45 Minuten?",
+  "options": [
+   "8:35 Uhr",
+   "8:25 Uhr",
+   "8:45 Uhr",
+   "8:15 Uhr"
+  ],
+  "answer": "A",
+  "hint": "Gehe erst 20 Minuten zurück bis zur vollen Stunde und dann den Rest.",
+  "explanation": "9:20 Uhr minus 20 Minuten ist 9:00 Uhr, minus weitere 25 Minuten ist 8:35 Uhr.",
+  "more": "Rückwärts über die volle Stunde zu rechnen ist ein guter Trick, auch für Busfahrpläne oder den Wecker."
+ },
+ {
+  "id": "de-mathe-190",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Das Thermometer zeigt −3 °C. Dann wird es 5 Grad wärmer. Wie viel Grad zeigt es dann?",
+  "options": [
+   "8 °C",
+   "−8 °C",
+   "−2 °C",
+   "2 °C"
+  ],
+  "answer": "D",
+  "hint": "Stell dir ein Thermometer vor und geh von −3 fünf Striche nach oben.",
+  "explanation": "Von −3 °C geht es 3 Grad hoch bis 0 °C und noch 2 Grad weiter. Das sind 2 °C.",
+  "more": "Unter 0 °C gefriert Wasser zu Eis. Darum streut man bei Minusgraden Salz auf die Straße."
+ },
+ {
+  "id": "de-mathe-191",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Eine Radtour ist 2,5 km lang. Wie viele Meter sind das?",
+  "options": [
+   "250 m",
+   "2.500 m",
+   "25.000 m",
+   "2.050 m"
+  ],
+  "answer": "B",
+  "hint": "Ein Kilometer hat 1.000 Meter, und ein halber Kilometer 500 Meter.",
+  "explanation": "1 km sind 1.000 m. Also sind 2 km gleich 2.000 m, und 0,5 km sind 500 m. Zusammen sind es 2.500 m.",
+  "more": "Mit dem Fahrrad schaffst du in einer Stunde ungefähr 10 bis 15 Kilometer. Für 2,5 km brauchst du also nur etwa 10 Minuten."
  }
 ]

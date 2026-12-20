@@ -4138,5 +4138,185 @@
   "hint": "Dort wird das Wasser aus Toilette und Dusche wieder sauber gemacht.",
   "explanation": "In der Kläranlage entfernen Filter und kleine Lebewesen den Schmutz aus dem Abwasser. Danach fließt es sauber zurück in den Fluss.",
   "more": "Ein Wasserwerk macht Trinkwasser aus Grundwasser. Die Kläranlage kümmert sich um das schmutzige Wasser danach. Beide arbeiten Tag und Nacht."
+ },
+ {
+  "id": "de-sachunterricht-231",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "In welchem Jahr fiel die Berliner Mauer?",
+  "options": [
+   "1949",
+   "1961",
+   "1990",
+   "1989"
+  ],
+  "answer": "D",
+  "hint": "Das war ein Herbst, kurz vor der Wiedervereinigung.",
+  "explanation": "Am 9. November 1989 wurde die Grenze zwischen Ost- und West-Berlin geöffnet. Die Mauer war 1961 gebaut worden.",
+  "more": "Am 3. Oktober 1990 wurde Deutschland wieder ein Land. Dieser Tag ist heute der Tag der Deutschen Einheit."
+ },
+ {
+  "id": "de-sachunterricht-232",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Stadt ist die Landeshauptstadt von Hessen?",
+  "options": [
+   "Frankfurt",
+   "Kassel",
+   "Wiesbaden",
+   "Darmstadt"
+  ],
+  "answer": "C",
+  "hint": "Es ist nicht die größte Stadt des Landes.",
+  "explanation": "Wiesbaden ist die Landeshauptstadt von Hessen. Frankfurt ist zwar größer, aber nicht die Hauptstadt.",
+  "more": "Frankfurt hat viele Hochhäuser und einen der größten Flughäfen Europas. Trotzdem sitzt die Landesregierung in Wiesbaden."
+ },
+ {
+  "id": "de-sachunterricht-233",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welcher Fluss fließt durch Bremen?",
+  "options": [
+   "die Elbe",
+   "die Weser",
+   "der Rhein",
+   "die Isar"
+  ],
+  "answer": "B",
+  "hint": "Der Fluss mündet bei Bremerhaven in die Nordsee.",
+  "explanation": "Bremen liegt an der Weser. Die Elbe fließt durch Hamburg, der Rhein durch Köln und die Isar durch München.",
+  "more": "Die Weser entsteht bei Hannoversch Münden, wo sich die Flüsse Werra und Fulda treffen. Dort beginnt ihr Name."
+ },
+ {
+  "id": "de-sachunterricht-234",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welcher Teil des Skeletts schützt dein Gehirn?",
+  "options": [
+   "der Schädel",
+   "der Brustkorb",
+   "die Wirbelsäule",
+   "das Becken"
+  ],
+  "answer": "A",
+  "hint": "Es ist der Knochen im Kopf.",
+  "explanation": "Der Schädel besteht aus festen Knochen und umgibt das Gehirn wie ein Helm.",
+  "more": "Der Brustkorb schützt Herz und Lunge. Die Rippen bilden einen Käfig, der beim Atmen trotzdem ein bisschen beweglich bleibt."
+ },
+ {
+  "id": "de-sachunterricht-235",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Lebensmittel wird aus Milch gemacht?",
+  "options": [
+   "Brot",
+   "Käse",
+   "Nudeln",
+   "Marmelade"
+  ],
+  "answer": "B",
+  "hint": "Dieses Lebensmittel gibt es in vielen Sorten und mit Löchern oder ohne.",
+  "explanation": "Käse entsteht, wenn man Milch dick werden lässt und dann reift. Brot und Nudeln werden aus Mehl gemacht, Marmelade aus Früchten.",
+  "more": "Auch Joghurt, Butter und Quark kommen von der Milch. Für ein Kilo Hartkäse braucht man etwa zehn Liter Milch."
+ },
+ {
+  "id": "de-sachunterricht-236",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wo wohnt ein Fuchs?",
+  "options": [
+   "im Bau",
+   "im Nest",
+   "im Stall",
+   "im Horst"
+  ],
+  "answer": "A",
+  "hint": "Das Zuhause ist eine Höhle unter der Erde.",
+  "explanation": "Füchse leben in einem Bau, den sie in die Erde graben oder von Dachsen übernehmen. Ein Nest haben Vögel, einen Horst Greifvögel.",
+  "more": "Auch Dachse und Kaninchen wohnen im Bau. Ein Adler dagegen baut einen riesigen Horst hoch oben in den Bäumen."
+ },
+ {
+  "id": "de-sachunterricht-237",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Mit welchem Gerät misst man die Temperatur?",
+  "options": [
+   "Waage",
+   "Lineal",
+   "Messbecher",
+   "Thermometer"
+  ],
+  "answer": "D",
+  "hint": "Das Gerät zeigt dir, wie warm oder kalt es ist.",
+  "explanation": "Mit einem Thermometer misst man die Temperatur in Grad Celsius. Die Waage misst das Gewicht, das Lineal die Länge.",
+  "more": "Ein Fieberthermometer zeigt, ob du krank bist. Normal sind bei Menschen etwa 36,5 bis 37,5 °C."
+ },
+ {
+  "id": "de-sachunterricht-238",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie viele Zähne hat das Milchgebiss eines Kindes?",
+  "options": [
+   "16",
+   "28",
+   "20",
+   "32"
+  ],
+  "answer": "C",
+  "hint": "Es sind weniger als beim Gebiss eines Erwachsenen.",
+  "explanation": "Das Milchgebiss hat 20 Zähne. Erwachsene haben bis zu 32 Zähne, wenn die Weisheitszähne dazukommen.",
+  "more": "Die Milchzähne fallen aus, weil darunter schon die bleibenden Zähne wachsen. Die neuen Zähne müssen ein Leben lang halten."
+ },
+ {
+  "id": "de-sachunterricht-239",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Bundesland ist der Fläche nach das kleinste?",
+  "options": [
+   "Bremen",
+   "Berlin",
+   "Hamburg",
+   "das Saarland"
+  ],
+  "answer": "A",
+  "hint": "Es ist ein Stadtstaat im Nordwesten Deutschlands.",
+  "explanation": "Bremen ist mit etwa 420 Quadratkilometern das kleinste Bundesland. Berlin und Hamburg sind größer, das Saarland noch viel mehr.",
+  "more": "Zu Bremen gehört auch die Stadt Bremerhaven an der Nordsee. Das Land besteht also aus zwei Städten."
+ },
+ {
+  "id": "de-sachunterricht-240",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Tier legt Eier?",
+  "options": [
+   "die Kuh",
+   "das Schaf",
+   "das Pferd",
+   "das Huhn"
+  ],
+  "answer": "D",
+  "hint": "Dieses Tier lebt oft auf dem Bauernhof und gackert.",
+  "explanation": "Hühner legen Eier. Kuh, Schaf und Pferd sind Säugetiere, ihre Jungen kommen lebend zur Welt.",
+  "more": "Eine Legehenne legt fast jeden Tag ein Ei. Auf dem Frühstückstisch landet es oft schon am nächsten Tag."
  }
 ]

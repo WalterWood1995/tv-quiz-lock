@@ -4678,5 +4678,185 @@
   "hint": "Zu Fuß gehen sagt man mit dem Verb „walk“, ohne „by“.",
   "explanation": "Walk to school heißt zu Fuß zur Schule gehen. Mit by bus fährst du mit dem Bus.",
   "more": "Bei Fahrzeugen sagt man by: by bus, by bike, by car. Nur zu Fuß heißt on foot oder einfach walk."
+ },
+ {
+  "id": "de-englisch-261",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Ellbogen“ auf Englisch?",
+  "options": [
+   "elbow",
+   "knee",
+   "shoulder",
+   "wrist"
+  ],
+  "answer": "A",
+  "hint": "Das Wort beginnt mit einem e und endet auf -bow.",
+  "explanation": "Elbow heißt Ellbogen. Knee ist das Knie, shoulder die Schulter und wrist das Handgelenk.",
+  "more": "Die Silbe -bow in elbow hat nichts mit dem Wort für Schleife zu tun. Beim Vokabeln-Lernen hilft ein kleines Bild im Kopf."
+ },
+ {
+  "id": "de-englisch-262",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie sagt man „Ich habe Hunger.“ auf Englisch?",
+  "options": [
+   "I have hungry.",
+   "I am hunger.",
+   "I am hungry.",
+   "I have hunger."
+  ],
+  "answer": "C",
+  "hint": "Im Englischen ist man hungrig und hat nicht Hunger.",
+  "explanation": "Man sagt I am hungry, wörtlich „ich bin hungrig“. Das Wort hunger ist ein Nomen, hungry das Adjektiv.",
+  "more": "Auch bei Durst heißt es I am thirsty. Und wenn du müde bist: I am tired."
+ },
+ {
+  "id": "de-englisch-263",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „She ___ apples.“",
+  "options": [
+   "like",
+   "liking",
+   "is like",
+   "likes"
+  ],
+  "answer": "D",
+  "hint": "Bei „she“ bekommt das Verb eine besondere Endung.",
+  "explanation": "Bei he, she und it hängt man im Present Simple ein s an das Verb: she likes.",
+  "more": "Das gilt für alle Verben: he plays, she reads, it runs. Nur bei I, you, we und they bleibt das Verb gleich."
+ },
+ {
+  "id": "de-englisch-264",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „My mum ___ in a bank.“",
+  "options": [
+   "work",
+   "works",
+   "working",
+   "is work"
+  ],
+  "answer": "B",
+  "hint": "Bei „mum“ ist es eine Person, also he/she/it.",
+  "explanation": "Bei he, she und it hängt man im Present Simple ein s an das Verb: my mum works.",
+  "more": "Mum ist die britische Schreibweise. In den USA schreibt man mom. Beide bedeuten Mama."
+ },
+ {
+  "id": "de-englisch-265",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl ist „thirteen“?",
+  "options": [
+   "30",
+   "3",
+   "13",
+   "31"
+  ],
+  "answer": "C",
+  "hint": "Die Endung -teen hört man bei den Zahlen von 13 bis 19.",
+  "explanation": "Thirteen ist 13. Die Zahl 30 heißt thirty und endet auf -ty.",
+  "more": "Beim Hören hilft die Betonung: thirTEEN ist hinten betont, THIRty vorn. So verwechselst du die beiden nicht mehr."
+ },
+ {
+  "id": "de-englisch-266",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Die Sonne scheint. Was sagst du auf Englisch?",
+  "options": [
+   "It's sunny.",
+   "It's rainy.",
+   "It's snowy.",
+   "It's windy."
+  ],
+  "answer": "A",
+  "hint": "Das Wort für Sonne heißt „sun“.",
+  "explanation": "Sunny heißt sonnig. It's rainy ist regnerisch, snowy verschneit und windy windig.",
+  "more": "Das Wetter in Großbritannien ist oft wechselhaft. Deshalb reden Briten so gern darüber, zum Beispiel beim Small Talk."
+ },
+ {
+  "id": "de-englisch-267",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „Where do you live?“",
+  "options": [
+   "Wie alt bist du?",
+   "Wo wohnst du?",
+   "Woher kommst du?",
+   "Wo bist du?"
+  ],
+  "answer": "B",
+  "hint": "Das Fragewort „where“ heißt wo, und „live“ bedeutet wohnen.",
+  "explanation": "Where do you live? heißt Wo wohnst du? Du antwortest zum Beispiel: I live in Hamburg.",
+  "more": "Willst du fragen, woher jemand kommt, sagst du: Where are you from? Die Antwort ist dann: I'm from Germany."
+ },
+ {
+  "id": "de-englisch-268",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie sagt man „Sein Geburtstag ist im Mai.“ auf Englisch?",
+  "options": [
+   "He birthday is on May.",
+   "His birthday are in May.",
+   "Him birthday is in May.",
+   "His birthday is in May."
+  ],
+  "answer": "D",
+  "hint": "„Sein“ als Besitz heißt „his“.",
+  "explanation": "His heißt sein, und bei Monaten sagt man in: in May. Birthday ist ein Wort im Singular, deshalb is.",
+  "more": "Bei einem genauen Tag sagt man on: on the fifth of May. Bei Monaten und Jahreszeiten sagt man in: in July, in winter."
+ },
+ {
+  "id": "de-englisch-269",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie bildet man die Mehrzahl von „potato“ (Kartoffel)?",
+  "options": [
+   "potatos",
+   "potatois",
+   "potatoies",
+   "potatoes"
+  ],
+  "answer": "D",
+  "hint": "Bei Wörtern auf -o hängt man oft -es an.",
+  "explanation": "Die Mehrzahl von potato ist potatoes. Bei manchen Wörtern auf -o kommt es statt s zu -es.",
+  "more": "Auch tomato wird zu tomatoes. Bei photo und piano hängt man nur ein s an: photos, pianos."
+ },
+ {
+  "id": "de-englisch-270",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie sagt man „Ich kann gut singen.“ auf Englisch?",
+  "options": [
+   "I can well sing.",
+   "I can sing well.",
+   "I sing can well.",
+   "I can good sing."
+  ],
+  "answer": "B",
+  "hint": "Nach „can“ kommt das Verb, danach „well“.",
+  "explanation": "Der Satz heißt I can sing well. Nach can steht das Verb ohne to, und well kommt danach.",
+  "more": "Good ist ein Adjektiv (a good singer), well ein Adverb. Man sagt also: She is a good singer. She sings well."
  }
 ]
