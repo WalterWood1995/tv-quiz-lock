@@ -4318,5 +4318,185 @@
   "hint": "Dieses Tier lebt oft auf dem Bauernhof und gackert.",
   "explanation": "Hühner legen Eier. Kuh, Schaf und Pferd sind Säugetiere, ihre Jungen kommen lebend zur Welt.",
   "more": "Eine Legehenne legt fast jeden Tag ein Ei. Auf dem Frühstückstisch landet es oft schon am nächsten Tag."
+ },
+ {
+  "id": "de-sachunterricht-241",
+  "subject": "sachunterricht",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welche Jahreszeit kommt nach dem Winter?",
+  "options": [
+   "Frühling",
+   "Sommer",
+   "Herbst",
+   "Winter"
+  ],
+  "answer": "A",
+  "hint": "Dann beginnen Blumen wieder zu blühen und die Tage werden länger.",
+  "explanation": "Die Jahreszeiten folgen so aufeinander: Frühling, Sommer, Herbst, Winter. Nach dem Winter kommt wieder der Frühling.",
+  "more": "Im Frühling kommen viele Zugvögel zurück, zum Beispiel Störche und Schwalben."
+ },
+ {
+  "id": "de-sachunterricht-242",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie nennt man es, wenn Eis zu Wasser wird?",
+  "options": [
+   "gefrieren",
+   "verdunsten",
+   "kondensieren",
+   "schmelzen"
+  ],
+  "answer": "D",
+  "hint": "Das passiert zum Beispiel, wenn ein Schneemann in der Sonne steht.",
+  "explanation": "Wird es wärmer als 0 °C, wird festes Eis wieder flüssig. Das nennt man schmelzen.",
+  "more": "Salz senkt die Temperatur, bei der Wasser gefriert. Deshalb streut man im Winter Salz auf vereiste Straßen."
+ },
+ {
+  "id": "de-sachunterricht-243",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was nehmen Pflanzen mit ihren Wurzeln aus dem Boden auf?",
+  "options": [
+   "Sonnenlicht",
+   "Kohlenstoffdioxid",
+   "Wasser und Nährstoffe",
+   "Vogelfutter"
+  ],
+  "answer": "C",
+  "hint": "Die Wurzeln sind ganz unten in der Erde, wo es dunkel ist.",
+  "explanation": "Wurzeln saugen Wasser mit gelösten Nährstoffen aus dem Boden. Außerdem halten sie die Pflanze fest.",
+  "more": "Manche Bäume haben Wurzeln, die weit in die Erde reichen. So finden sie auch in trockenen Zeiten noch Wasser."
+ },
+ {
+  "id": "de-sachunterricht-244",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Hochgebirge liegt im Süden von Deutschland?",
+  "options": [
+   "die Alpen",
+   "der Harz",
+   "die Eifel",
+   "der Schwarzwald"
+  ],
+  "answer": "A",
+  "hint": "Es liegt an der Grenze zu Österreich und hat viele hohe Gipfel.",
+  "explanation": "Die Alpen sind ein Hochgebirge im Süden Deutschlands. Harz, Eifel und Schwarzwald sind niedrigere Mittelgebirge.",
+  "more": "Die Zugspitze in den Alpen ist mit 2.962 Metern der höchste Berg Deutschlands. Im Winter gibt es dort Skifahrer."
+ },
+ {
+  "id": "de-sachunterricht-245",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie heißt die Regierungschefin oder der Regierungschef in Deutschland?",
+  "options": [
+   "Bundespräsident",
+   "Bundeskanzler",
+   "Bürgermeister",
+   "Landrat"
+  ],
+  "answer": "B",
+  "hint": "Diese Person leitet die Regierung des ganzen Landes.",
+  "explanation": "Der Bundeskanzler oder die Bundeskanzlerin leitet die Bundesregierung. Der Bundestag wählt diese Person.",
+  "more": "Der Bundespräsident ist das Staatsoberhaupt. Er hat weniger Macht, aber er hält wichtige Reden und unterschreibt Gesetze."
+ },
+ {
+  "id": "de-sachunterricht-246",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Womit atmen Fische im Wasser?",
+  "options": [
+   "mit Lungen",
+   "mit Flossen",
+   "mit Schuppen",
+   "mit Kiemen"
+  ],
+  "answer": "D",
+  "hint": "Fische besitzen am Kopf eine besondere Atemhilfe.",
+  "explanation": "Fische nehmen den im Wasser gelösten Sauerstoff mit ihren Kiemen auf.",
+  "more": "Ein Fisch auf dem Trockenen kann nicht atmen, weil die Kiemen ohne Wasser zusammenkleben."
+ },
+ {
+  "id": "de-sachunterricht-247",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Aus welchem Rohstoff wird Papier hergestellt?",
+  "options": [
+   "aus Stein",
+   "aus Eisen",
+   "aus Holz",
+   "aus Sand"
+  ],
+  "answer": "C",
+  "hint": "Der Rohstoff wächst im Wald.",
+  "explanation": "Für neues Papier werden Holzfasern von Bäumen verwendet. Altpapier kann man wiederverwerten.",
+  "more": "Aus Altpapier entsteht Recyclingpapier. Das spart Bäume und viel Wasser."
+ },
+ {
+  "id": "de-sachunterricht-248",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Beine hat ein Insekt?",
+  "options": [
+   "vier",
+   "sechs",
+   "acht",
+   "zehn"
+  ],
+  "answer": "B",
+  "hint": "Eine Spinne hat acht Beine, aber sie ist gar kein Insekt.",
+  "explanation": "Alle Insekten haben sechs Beine, zum Beispiel Käfer, Ameisen und Schmetterlinge.",
+  "more": "Spinnen gehören nicht zu den Insekten. Sie sind Spinnentiere und haben acht Beine."
+ },
+ {
+  "id": "de-sachunterricht-249",
+  "subject": "sachunterricht",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Meerestier ist ein Säugetier?",
+  "options": [
+   "der Delfin",
+   "der Hai",
+   "die Forelle",
+   "die Qualle"
+  ],
+  "answer": "A",
+  "hint": "Es atmet Luft und säugt seine Jungen mit Milch.",
+  "explanation": "Delfine atmen mit Lungen und füttern ihre Jungen mit Milch, wie alle Säugetiere. Hai, Forelle und Qualle sind keine Säugetiere.",
+  "more": "Delfine müssen zum Atmen regelmäßig an die Wasseroberfläche. Sie schlafen immer nur mit einer Gehirnhälfte."
+ },
+ {
+  "id": "de-sachunterricht-250",
+  "subject": "sachunterricht",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Meer grenzt im Nordosten an Deutschland?",
+  "options": [
+   "die Nordsee",
+   "das Mittelmeer",
+   "die Ostsee",
+   "das Schwarze Meer"
+  ],
+  "answer": "C",
+  "hint": "Dieses Meer liegt östlich von Schleswig-Holstein und Mecklenburg-Vorpommern.",
+  "explanation": "Die Ostsee liegt im Nordosten Deutschlands. Die Nordsee liegt im Nordwesten, das Mittelmeer und das Schwarze Meer liegen weit entfernt.",
+  "more": "In der Ostsee gibt es kaum Ebbe und Flut. An der Nordsee dagegen ändert sich der Wasserstand zweimal am Tag."
  }
 ]

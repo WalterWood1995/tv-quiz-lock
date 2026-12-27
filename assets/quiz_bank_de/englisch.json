@@ -4858,5 +4858,185 @@
   "hint": "Nach „can“ kommt das Verb, danach „well“.",
   "explanation": "Der Satz heißt I can sing well. Nach can steht das Verb ohne to, und well kommt danach.",
   "more": "Good ist ein Adjektiv (a good singer), well ein Adverb. Man sagt also: She is a good singer. She sings well."
+ },
+ {
+  "id": "de-englisch-271",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was heißt „Pferd“ auf Englisch?",
+  "options": [
+   "house",
+   "hose",
+   "horn",
+   "horse"
+  ],
+  "answer": "D",
+  "hint": "Das Tier macht „wieher“ und man kann darauf reiten.",
+  "explanation": "Pferd heißt auf Englisch „horse“. Verwechsle es nicht mit „house“, das bedeutet Haus.",
+  "more": "Ein junges Pferd heißt „foal“. Ein Pony ist auf Englisch „pony“."
+ },
+ {
+  "id": "de-englisch-272",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was bedeutet „swimming pool“?",
+  "options": [
+   "Schwimmbad",
+   "Schwimmbrille",
+   "Schwimmlehrer",
+   "Badehose"
+  ],
+  "answer": "A",
+  "hint": "Dort kannst du im Wasser planschen.",
+  "explanation": "„Swimming“ heißt Schwimmen, „pool“ heißt Becken. Zusammen bedeutet es Schwimmbad oder Schwimmbecken.",
+  "more": "Eine Badehose heißt „swimming trunks“ und ein Badeanzug „swimming costume“."
+ },
+ {
+  "id": "de-englisch-273",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Schulfach heißt „science“?",
+  "options": [
+   "Kunst",
+   "Naturwissenschaften",
+   "Musik",
+   "Sport"
+  ],
+  "answer": "B",
+  "hint": "In diesem Fach untersucht man Pflanzen, Tiere und Experimente.",
+  "explanation": "„Science“ sind Naturwissenschaften, zum Beispiel Pflanzen und Tiere erforschen. Kunst heißt „art“, Musik „music“.",
+  "more": "Das Fach Sport heißt auf Englisch „PE“ (physical education). Das hört man oft an britischen Schulen."
+ },
+ {
+  "id": "de-englisch-274",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was ist das Gegenteil von „full“?",
+  "options": [
+   "tall",
+   "slow",
+   "empty",
+   "dry"
+  ],
+  "answer": "C",
+  "hint": "Ein Glas ohne Getränk ist so.",
+  "explanation": "Das Gegenteil von „full“ (voll) ist „empty“ (leer).",
+  "more": "Das Wort „full“ kennst du auch aus „I'm full“. Das sagt man, wenn man nach dem Essen satt ist und nichts mehr essen möchte."
+ },
+ {
+  "id": "de-englisch-275",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Zahl ist „seventeen“?",
+  "options": [
+   "7",
+   "17",
+   "70",
+   "71"
+  ],
+  "answer": "B",
+  "hint": "Die Zahl endet auf „teen“ und liegt zwischen 16 und 18.",
+  "explanation": "„Seventeen“ ist 17. Die Endung -teen steht für Zahlen von 13 bis 19. „Seventy“ wäre 70.",
+  "more": "Auf dem Zahlenstrahl hört man bei „-teen“ die 10 mit. „Seventeen“ ist 7 plus 10."
+ },
+ {
+  "id": "de-englisch-276",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort passt? „Last week we ___ a picnic in the park.“",
+  "options": [
+   "had",
+   "have",
+   "has",
+   "having"
+  ],
+  "answer": "A",
+  "hint": "„Last week“ zeigt dir, dass es schon vorbei ist.",
+  "explanation": "Weil „last week“ in der Vergangenheit liegt, braucht man die Vergangenheitsform „had“ vom Verb „have“.",
+  "more": "Das Verb „have“ ist unregelmäßig: have – had – had. Die meisten anderen Verben bekommen einfach -ed."
+ },
+ {
+  "id": "de-englisch-277",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Du stehst am Straßenrand und ein Auto kommt. Dein Freund ruft „Look out!“. Was bedeutet das?",
+  "options": [
+   "Schau raus!",
+   "Guck mal!",
+   "Beeil dich!",
+   "Pass auf!"
+  ],
+  "answer": "D",
+  "hint": "Es soll dich vor Gefahr warnen.",
+  "explanation": "„Look out!“ ist ein Warnruf und bedeutet „Pass auf!“ oder „Vorsicht!“.",
+  "more": "Auch „Watch out!“ heißt „Pass auf!“. Beide Ausdrücke rufst du, wenn schnell etwas passieren kann."
+ },
+ {
+  "id": "de-englisch-278",
+  "subject": "englisch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Du bist in Großbritannien und möchtest eine Tüte Kartoffelchips kaufen. Was sagst du?",
+  "options": [
+   "a packet of chips",
+   "a packet of fries",
+   "a packet of crisps",
+   "a packet of chocolate"
+  ],
+  "answer": "C",
+  "hint": "Im britischen Englisch hat das Wort einen anderen Namen als im amerikanischen.",
+  "explanation": "In Großbritannien heißen Kartoffelchips „crisps“. „Chips“ sind dort dicke Pommes frites.",
+  "more": "In den USA ist es umgekehrt: Dort sind „chips“ Kartoffelchips und „fries“ Pommes."
+ },
+ {
+  "id": "de-englisch-279",
+  "subject": "englisch",
+  "difficulty": "easy",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Antwort passt zu „Thank you.“?",
+  "options": [
+   "You're welcome.",
+   "Good morning.",
+   "I'm sorry.",
+   "See you."
+  ],
+  "answer": "A",
+  "hint": "Du antwortest freundlich auf einen Dank.",
+  "explanation": "Auf „Thank you.“ antwortet man „You're welcome.“, das bedeutet „Gern geschehen“.",
+  "more": "Auch „No problem“ oder „My pleasure“ sind in England häufig. „Cheers“ sagt man unter Freunden zum Dank."
+ },
+ {
+  "id": "de-englisch-280",
+  "subject": "englisch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie fragst du auf Englisch „Wo ist mein Stift?“",
+  "options": [
+   "What is my pen?",
+   "Where is my pen?",
+   "Who is my pen?",
+   "When is my pen?"
+  ],
+  "answer": "B",
+  "hint": "Du fragst nach dem Ort, wo etwas ist.",
+  "explanation": "„Where“ fragt nach dem Ort, „what“ nach einer Sache, „who“ nach einer Person und „when“ nach der Zeit.",
+  "more": "Das Fragewort „where“ gehört zu den W-Fragen: what, where, when, who, why und how."
  }
 ]

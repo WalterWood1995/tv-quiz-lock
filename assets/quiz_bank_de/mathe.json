@@ -3436,5 +3436,185 @@
   "hint": "Ein Kilometer hat 1.000 Meter, und ein halber Kilometer 500 Meter.",
   "explanation": "1 km sind 1.000 m. Also sind 2 km gleich 2.000 m, und 0,5 km sind 500 m. Zusammen sind es 2.500 m.",
   "more": "Mit dem Fahrrad schaffst du in einer Stunde ungefähr 10 bis 15 Kilometer. Für 2,5 km brauchst du also nur etwa 10 Minuten."
+ },
+ {
+  "id": "de-mathe-192",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Ein Verkäufer packt 50 Stifte in Päckchen zu je 6 Stück. Wie viele volle Päckchen werden das?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": "B",
+  "hint": "Teile 50 durch 6 und achte darauf, dass nur ganze Päckchen zählen.",
+  "explanation": "6 · 8 = 48, das passt in 50 hinein. Für ein neuntes Päckchen fehlen 4 Stifte, es werden also 8 volle Päckchen. Zwei Stifte bleiben übrig.",
+  "more": "Der Rest bei einer Division heißt auch „Rest“. Bei 50 : 6 = 8 Rest 2 bleiben genau 2 Stifte übrig."
+ },
+ {
+  "id": "de-mathe-193",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Mia bezahlt ein Buch für 12,75 € mit einem 20-€-Schein. Wie viel Wechselgeld bekommt sie?",
+  "options": [
+   "8,25 €",
+   "7,75 €",
+   "7,25 €",
+   "8,75 €"
+  ],
+  "answer": "C",
+  "hint": "Rechne vom Preis aus nach oben bis zu 20 €: erst bis 13 €, dann bis 20 €.",
+  "explanation": "Von 12,75 € bis 13 € fehlen 0,25 €, von 13 € bis 20 € sind es 7 €. Zusammen sind das 7,25 €.",
+  "more": "Kassierer rechnen oft so: Sie zählen das Wechselgeld vom Preis aus nach oben, bis die gegebene Summe erreicht ist."
+ },
+ {
+  "id": "de-mathe-194",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Zahl hat 2 Zehntausender, 5 Tausender, 0 Hunderter, 3 Zehner und 8 Einer?",
+  "options": [
+   "25.038",
+   "20.538",
+   "25.308",
+   "2.538"
+  ],
+  "answer": "A",
+  "hint": "Schreibe die Stellen von links nach rechts auf: ZT, T, H, Z, E.",
+  "explanation": "Zehntausender 2, Tausender 5, Hunderter 0, Zehner 3, Einer 8. Das ergibt 25.038.",
+  "more": "Die Null ist ein wichtiger Platzhalter: Ohne sie würde aus 25.038 plötzlich 2.538 – das ist viel weniger!"
+ },
+ {
+  "id": "de-mathe-195",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Runde die Zahl 7.642 auf Tausender.",
+  "options": [
+   "7.000",
+   "7.600",
+   "7.700",
+   "8.000"
+  ],
+  "answer": "D",
+  "hint": "Schau dir die Hunderterstelle an: Ist sie 5 oder mehr, rundet man auf.",
+  "explanation": "Die Hunderterstelle ist 6, also wird aufgerundet. 7.642 liegt näher an 8.000 als an 7.000.",
+  "more": "Beim Runden gilt: 0 bis 4 abrunden, 5 bis 9 aufrunden. Im Alltag sagt man oft „fast 8.000“ statt „7.642“."
+ },
+ {
+  "id": "de-mathe-196",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viel ist ein Viertel von 36 €?",
+  "options": [
+   "6 €",
+   "9 €",
+   "12 €",
+   "18 €"
+  ],
+  "answer": "B",
+  "hint": "Ein Viertel bekommst du, wenn du durch 4 teilst.",
+  "explanation": "36 € geteilt durch 4 sind 9 €. Vier Viertel ergeben wieder das Ganze: 4 · 9 € = 36 €.",
+  "more": "Ein Viertel einer Stunde sind 15 Minuten. Deshalb heißt 14:15 Uhr „Viertel nach zwei“."
+ },
+ {
+  "id": "de-mathe-197",
+  "subject": "mathe",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welche Zahl kommt als Nächstes? 1, 3, 6, 10, 15, …",
+  "options": [
+   "20",
+   "25",
+   "21",
+   "18"
+  ],
+  "answer": "C",
+  "hint": "Schau, um wie viel die Zahlen jedes Mal mehr wachsen: erst +2, dann +3, …",
+  "explanation": "Der Abstand wächst jedes Mal um 1: +2, +3, +4, +5. Danach kommt +6, also 15 + 6 = 21.",
+  "more": "Solche Zahlen heißen Dreieckszahlen: Man kann damit Dreiecke aus Punkten legen, wie beim Kegeln mit 10 Pins."
+ },
+ {
+  "id": "de-mathe-198",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Symmetrieachsen hat ein Rechteck, das kein Quadrat ist?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": "A",
+  "hint": "Falte das Rechteck in Gedanken: einmal der Länge nach, einmal der Breite nach.",
+  "explanation": "Ein Rechteck lässt sich längs und quer so falten, dass beide Hälften genau aufeinanderliegen. Die Diagonalen sind keine Symmetrieachsen.",
+  "more": "Ein Quadrat hat sogar 4 Symmetrieachsen, die zwei Diagonalen kommen noch dazu."
+ },
+ {
+  "id": "de-mathe-199",
+  "subject": "mathe",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Ein Paket Kekse enthält 10 Kekse. Wie viele Kekse sind in 4 Paketen?",
+  "options": [
+   "14",
+   "30",
+   "44",
+   "40"
+  ],
+  "answer": "D",
+  "hint": "Jedes Paket hat gleich viele Kekse, du kannst die Zehnerreihe aufsagen.",
+  "explanation": "4 Pakete mit je 10 Keksen sind 4 · 10 = 40 Kekse.",
+  "more": "Mit der Zehnerreihe kannst du schnell rechnen: Du hängst einfach eine Null an. 4 · 10 ergibt 40."
+ },
+ {
+  "id": "de-mathe-200",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Die Sommerferien dauern 6 Wochen. Wie viele Tage sind das?",
+  "options": [
+   "36",
+   "48",
+   "42",
+   "60"
+  ],
+  "answer": "C",
+  "hint": "Eine Woche hat 7 Tage. Wie oft kommt die 7 vor?",
+  "explanation": "6 Wochen sind 6 · 7 = 42 Tage.",
+  "more": "Die Woche hat 7 Tage, das ist schon sehr lange so. In manchen Ländern beginnt die Woche am Montag, in anderen am Sonntag."
+ },
+ {
+  "id": "de-mathe-201",
+  "subject": "mathe",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Wie viele Millimeter sind 4 cm 5 mm?",
+  "options": [
+   "405 mm",
+   "45 mm",
+   "450 mm",
+   "9 mm"
+  ],
+  "answer": "B",
+  "hint": "Ein Zentimeter besteht aus 10 Millimetern.",
+  "explanation": "4 cm sind 40 mm. Dazu kommen noch 5 mm, also 45 mm.",
+  "more": "Auf deinem Lineal ist jeder kleine Strich genau ein Millimeter. Zwischen zwei Zahlen liegen immer 10 Striche."
  }
 ]

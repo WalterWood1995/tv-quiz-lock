@@ -4318,5 +4318,185 @@
   "hint": "Die Tiere in dieser Geschichte verhalten sich wie Menschen.",
   "explanation": "In einer Fabel handeln Tiere wie Menschen. Am Ende steht meist eine Lehre.",
   "more": "Berühmte Fabeln sind „Der Fuchs und die Trauben“ und „Der Hase und der Igel“. Sie sind schon sehr alt."
+ },
+ {
+  "id": "de-deutsch-241",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was ist die Mehrzahl von „Kind“?",
+  "options": [
+   "die Kinden",
+   "die Kinds",
+   "die Kinder",
+   "die Kindern"
+  ],
+  "answer": "C",
+  "hint": "Die Mehrzahl endet hier auf -er.",
+  "explanation": "Man sagt ein Kind, aber zwei Kinder. Die Endung -er zeigt hier die Mehrzahl.",
+  "more": "Auch bei „Ei“ hängt man -er an: ein Ei, viele Eier. Und bei „Buch“ wird der Vokal zum Umlaut: Bücher."
+ },
+ {
+  "id": "de-deutsch-242",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Was ist das Gegenteil von „hell“?",
+  "options": [
+   "dunkel",
+   "laut",
+   "kalt",
+   "klein"
+  ],
+  "answer": "A",
+  "hint": "Denke an einen Raum, in dem du das Licht ausschaltest.",
+  "explanation": "Hell und dunkel sind Gegensätze. Ist es nicht hell, ist es dunkel.",
+  "more": "Auch Farben nennt man hell oder dunkel: Hellblau und Dunkelblau sind zwei Töne derselben Farbe."
+ },
+ {
+  "id": "de-deutsch-243",
+  "subject": "deutsch",
+  "difficulty": "easy",
+  "grade": 2,
+  "type": "choice",
+  "stem": "Welches Wort hat den Artikel „das“?",
+  "options": [
+   "Tasche",
+   "Schiff",
+   "Tisch",
+   "Hose"
+  ],
+  "answer": "B",
+  "hint": "Sprich laut: „___ Tasche“, „___ Tisch“, „___ Hose“ – und dann das gesuchte Wort.",
+  "explanation": "Es heißt „das Schiff“. Die Wörter Tasche und Hose haben „die“, Tisch hat „der“.",
+  "more": "In anderen Sprachen sind die Artikel anders verteilt. Auf Französisch ist die Sonne männlich und der Mond weiblich."
+ },
+ {
+  "id": "de-deutsch-244",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Wie nennt man einen Abschnitt eines Gedichts, der aus mehreren Zeilen besteht?",
+  "options": [
+   "Absatz",
+   "Kapitel",
+   "Spalte",
+   "Strophe"
+  ],
+  "answer": "D",
+  "hint": "Ein Lied hat die gleichen Abschnitte, die sich oft wiederholen.",
+  "explanation": "Ein Gedicht besteht aus Zeilen, die Verse heißen. Mehrere Verse zusammen bilden eine Strophe.",
+  "more": "Viele Strophen reimen sich. Die Reimform „aabb“ heißt Paarreim, weil sich immer zwei Zeilen hintereinander reimen."
+ },
+ {
+  "id": "de-deutsch-245",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was bedeutet die Redewendung „Schwein haben“?",
+  "options": [
+   "hungrig sein",
+   "Glück haben",
+   "schmutzig sein",
+   "faul sein"
+  ],
+  "answer": "B",
+  "hint": "Früher war es etwas Besonderes, ein Schwein zu besitzen.",
+  "explanation": "„Schwein haben“ heißt Glück haben. Der Ausdruck wird oft mit Glück und Wohlstand verbunden.",
+  "more": "Zu Silvester verschenken viele Menschen ein Glücksschwein aus Marzipan oder Schokolade. Es soll im neuen Jahr Glück bringen."
+ },
+ {
+  "id": "de-deutsch-246",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Was ist das Bestimmungswort in „Gartentür“?",
+  "options": [
+   "Tür",
+   "Gartentür",
+   "Garten",
+   "Tor"
+  ],
+  "answer": "C",
+  "hint": "Das Bestimmungswort steht vorne und sagt, um was für eine Tür es geht.",
+  "explanation": "Zusammengesetzte Nomen bestehen aus Bestimmungswort (vorn) und Grundwort (hinten). In „Gartentür“ ist „Garten“ das Bestimmungswort und „Tür“ das Grundwort.",
+  "more": "Das Grundwort bestimmt den Artikel: Es heißt „die Gartentür“ wie „die Tür“, obwohl „der Garten“ männlich ist."
+ },
+ {
+  "id": "de-deutsch-247",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welches Wort passt zum Wortfeld „sehen“?",
+  "options": [
+   "blicken",
+   "hören",
+   "riechen",
+   "laufen"
+  ],
+  "answer": "A",
+  "hint": "Du benutzt dafür deine Augen.",
+  "explanation": "Blicken, schauen, gucken und betrachten gehören zum Wortfeld „sehen“. Hören, riechen und laufen bedeuten etwas anderes.",
+  "more": "Durch Wörter aus dem Wortfeld machst du Texte lebendig: Statt „Ich sehe den Vogel“ kannst du sagen „Ich beobachte den Vogel“."
+ },
+ {
+  "id": "de-deutsch-248",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Welche Form passt? „Ihr ___ heute sehr leise.“",
+  "options": [
+   "seit",
+   "sind",
+   "bist",
+   "seid"
+  ],
+  "answer": "D",
+  "hint": "Hier ist das Verb „sein“ gemeint, nicht eine Zeitangabe wie „seit gestern“.",
+  "explanation": "Zu „ihr“ passt die Form „seid“ vom Verb „sein“. Das Wort „seit“ mit t sagt etwas über die Zeit, zum Beispiel „seit gestern“.",
+  "more": "Eselsbrücke: Bei „seid“ kannst du „ihr seid“ sagen. Wenn du „seit wann?“ fragen kannst, schreibst du es ohne d."
+ },
+ {
+  "id": "de-deutsch-249",
+  "subject": "deutsch",
+  "difficulty": "hard",
+  "grade": 4,
+  "type": "choice",
+  "stem": "Welches Wort hat zwei Bedeutungen: Man kann darauf sitzen, und dort kann man auch Geld abheben?",
+  "options": [
+   "Tisch",
+   "Kasse",
+   "Bank",
+   "Stuhl"
+  ],
+  "answer": "C",
+  "hint": "Solche Wörter nennt man auch Teekesselchen.",
+  "explanation": "Das Wort „Bank“ hat zwei Bedeutungen: eine Sitzbank im Park und ein Geldinstitut. Die anderen Wörter haben nur eine Bedeutung.",
+  "more": "Beim Spiel „Teekesselchen“ beschreibt man abwechselnd beide Bedeutungen. Auch „Schloss“ und „Hahn“ gehören dazu."
+ },
+ {
+  "id": "de-deutsch-250",
+  "subject": "deutsch",
+  "difficulty": "medium",
+  "grade": 3,
+  "type": "choice",
+  "stem": "Was schreibt man in einem Brief nach Ort und Datum an den Anfang?",
+  "options": [
+   "die Grußformel",
+   "die Anrede",
+   "die Unterschrift",
+   "die Briefmarke"
+  ],
+  "answer": "B",
+  "hint": "Du schreibst zum Beispiel „Liebe Oma,“ als Erstes.",
+  "explanation": "Nach Ort und Datum beginnt der Brief mit der Anrede, zum Beispiel „Liebe Oma,“. Am Ende stehen Grußformel und Unterschrift.",
+  "more": "Nach der Anrede mit Komma schreibt man klein weiter. „Liebe Oma, ich habe dich lange nicht gesehen.“"
  }
 ]
